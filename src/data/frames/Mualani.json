@@ -60,7 +60,7 @@
         "dash": 72,
         "jump": 73,
         "swap": 71,
-        "notes": "Add 13f of windup to all values when CA is used from Idle, Dash, Jump, Walk, or Swap"
+        "notes": "Add ~13f of windup to all values when CA is used from Idle"
     },
     "Skill": [{
         "name": "Cast",
