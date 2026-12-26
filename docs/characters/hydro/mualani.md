@@ -95,7 +95,7 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 | Nightsoul Point Consumption | 10/s, +10 per dash, +16/s while holding sprint, +2 per jump, +24 per dash jump |
 | CD                          | 6s, starts when Nightsoul's Blessing ends                                      |
 
-<!-- Snapshot (Shark Missile) still needs in-game testing -->
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -122,7 +122,7 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 | Poise Damage   | 200                         |
 | Impulse Type   | 7                           |
 
-<!-- Snapshot still needs in-game testing -->
+<!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
 </div>
 
@@ -137,8 +137,6 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 
 import charFrames from '@site/src/data/frames/Mualani.json'
 import Frames from '@site/src/components/char/Frames'
-
-<!-- CA windup from Dash, Jump, Walk, and Swap still needs in-game testing. Only Idle (~13f) has been measured -->
 
 <Frames data={charFrames} />
 
