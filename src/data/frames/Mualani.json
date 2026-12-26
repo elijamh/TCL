@@ -5,7 +5,8 @@
         "hitlag": 0,
         "next_na": 23,
         "ca": 22,
-        "walk": 33
+        "walk": 33,
+        "notes": "N1 is ~5f longer when used after N3"
     },
     {
         "name": "N2",
@@ -84,7 +85,7 @@
     }],
     "Burst": {
         "name": "Cast",
-        "release": 108,
+        "hitmark": 185,
         "n1": 167,
         "ca": 180,
         "skill": 166,
@@ -97,7 +98,7 @@
     },
     "Other": [{
         "name": "Dash",
-        "default": 20
+        "default": 19
     },
     {
         "name": "Jump",

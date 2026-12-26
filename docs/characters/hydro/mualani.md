@@ -77,23 +77,23 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute      | Sharky's Bite                                  | Sharky's Surging Bite        | Shark Missile                |
-| :------------- | :--------------------------------------------- | :--------------------------- | :--------------------------- |
-| DMG \(T9%\)    | 14.76% Max HP + 7.38% Max HP per Wave Momentum | 73.78% Max HP                | Equal to the triggering Bite |
-| Particles      | 4~5 \(1:1\), once per Skill use                | Shared with Bite             | -                            |
-| GU             | 1U                                             | 1U                           | 1U                           |
-| ICD            | None                                           | None                         | None                         |
-| Damage Element | Hydro                                          | Hydro                        | Hydro                        |
-| Damage Type    | Normal \(Nightsoul-aligned\)                   | Normal \(Nightsoul-aligned\) | Normal \(Nightsoul-aligned\) |
-| CD             | 1.8s                                           | 1.8s                         | -                            |
-| Poise Damage   | 80                                             | 150                          | Equal to the triggering Bite |
-| Impulse Type   | 2                                              | 2                            | 2                            |
+| Attribute      | Sharky's Bite                                  | Sharky's Surging Bite        | Shark Missile                | Surfing Collision |
+| :------------- | :--------------------------------------------- | :--------------------------- | :--------------------------- | :---------------- |
+| DMG \(T9%\)    | 14.76% Max HP + 7.38% Max HP per Wave Momentum | 73.78% Max HP                | Equal to the triggering Bite | No DMG            |
+| Particles      | 4~5 \(1:1\), once per Skill use                | Shared with Bite             | -                            | -                 |
+| GU             | 1U                                             | 1U                           | 1U                           | -                 |
+| ICD            | None                                           | None                         | None                         | None              |
+| Damage Element | Hydro                                          | Hydro                        | Hydro                        | -                 |
+| Damage Type    | Normal \(Nightsoul-aligned\)                   | Normal \(Nightsoul-aligned\) | Normal \(Nightsoul-aligned\) | -                 |
+| CD             | 1.8s                                           | 1.8s                         | -                            | 0.7s per enemy    |
+| Poise Damage   | 80                                             | 150                          | 80 / 150 \(Surging\)         | 25                |
+| Impulse Type   | 2                                              | 2                            | 2                            | 3                 |
 
-| Attribute                   | Nightsoul's Blessing                               |
-| :-------------------------- | :------------------------------------------------- |
-| Nightsoul Points            | 60                                                 |
-| Nightsoul Point Consumption | 10/s, +10 per dash, +2 per jump, +24 per dash jump |
-| CD                          | 6s, starts when Nightsoul's Blessing ends          |
+| Attribute                   | Nightsoul's Blessing                                                           |
+| :-------------------------- | :----------------------------------------------------------------------------- |
+| Nightsoul Points            | 60                                                                             |
+| Nightsoul Point Consumption | 10/s, +10 per dash, +16/s while holding sprint, +2 per jump, +24 per dash jump |
+| CD                          | 6s, starts when Nightsoul's Blessing ends                                      |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
