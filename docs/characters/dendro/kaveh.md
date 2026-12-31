@@ -38,34 +38,34 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 
-| String | Talent 9% | Frames | MV/s    | Poise Damage | Impulse Type  |
-| :----- | :-------- | :----- | :------ | :----------- | :------------ |
-| 1-Hit  |   140.0%  |   45   | 186.67% |   107.738    |      3        |
-| 2-Hit  |   127.9%  |   45   | 170.53% |   98.524     |      3        |
-| 3-Hit  |   154.8%  |   52   | 178.62% |   123.542    |      3        |
-| 4-Hit  |   188.7%  |   77   | 147.04% |   148.118    | Air, 200, 600 |
+| String | Talent 9% | Frames | MV/s    |
+| :----- | :-------- | :----- | :------ |
+| 1-Hit  | 140.0%    | 45     | 186.67% |
+| 2-Hit  | 127.9%    | 45     | 170.53% |
+| 3-Hit  | 154.8%    | 52     | 178.62% |
+| 4-Hit  | 188.7%    | 77     | 147.04% |
 
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type         | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Spinning DMG | 97.60%    | ?      | ?         | 60           | 3            |
-| Final DMG    | 177.00%   | ?      | ?         | 120          | 6            |
-| Stamina Cost | 40/s      | -      | -         | -            | -            |
+| Type         | Talent 9% | Frames | MV/s |
+| :----------- | :-------- | :----- | :--- |
+| Spinning DMG | 97.60%    | ?      | ?    |
+| Final DMG    | 177.00%   | ?      | ?    |
+| Stamina Cost | 40/s      | -      | -    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |  137.0%   |      35      |      2       |
-| Low Plunge DMG  |  274.0%   |      150     |      4       |
-| High Plunge DMG |  342.0%   |      200     |      7       |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.0%    |
+| Low Plunge DMG  | 274.0%    |
+| High Plunge DMG | 342.0%    |
 
 
 </div>
@@ -82,19 +82,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='e' />
 
 
-| Attribute      | Skill       | 
-| :------------- | :---------- |  
-| DMG \(T9%\)    |  346.8%     |           
-| Particles      |   2         |           
-| GU             |   1U        |           
-| ICD            |  None       |           
-| Snapshot       |  Dynamic    |           
-| Damage Element |  Dendro     |           
-| Damage Type    |  Skill      |           
-| Duration       |   -         |           
-| CD             |   6s        |           
-| Poise Damage   |   75        |           
-| Impulse Type   | Air, 0, 600 |           
+| Attribute      | Skill   |
+| :------------- | :------ |
+| DMG \(T9%\)    | 346.8%  |
+| Particles      | 2       |
+| GU             | 1U      |
+| ICD            | None    |
+| Snapshot       | Dynamic |
+| Damage Element | Dendro  |
+| Damage Type    | Skill   |
+| Duration       | -       |
+| CD             | 6s      |
 
 
 </div>
@@ -107,19 +105,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='q'/>
 
 
-| Attribute         | Burst     |  
-| :---------------- | :-------- | 
-| DMG \(T9%\)       |  272.0%   |           
-| GU                |  2U       |           
-| ICD               |  None     |           
-| Snapshot          |  Dynamic  |           
-| Damage Element    |  Dendro   |           
-| Damage Type       |  Burst    |           
-| Energy Cost       |  80       |           
-| Duration          |  12s      |           
-| Cooldown          |  20s      |           
-| Poise Damage      |  100      |           
-| Impulse Type      |  3        |           
+| Attribute      | Burst   |
+| :------------- | :------ |
+| DMG \(T9%\)    | 272.0%  |
+| GU             | 2U      |
+| ICD            | None    |
+| Snapshot       | Dynamic |
+| Damage Element | Dendro  |
+| Damage Type    | Burst   |
+| Energy Cost    | 80      |
+| Duration       | 12s     |
+| Cooldown       | 20s     |
 
 
 </div>

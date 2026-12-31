@@ -51,11 +51,11 @@ import AetherCA from '../_common/aether_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -87,11 +87,11 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={lumine} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -109,7 +109,6 @@ import LumineCA from '../_common/lumine_ca.md'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1AiGd5rDlKE22InFTKiRyqAKXMDg4qfvginvzWf_BwnA/edit for what it does not have
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Ice_Fog_Piercer
 -->
 
 | Attribute      | Skill DMG | Ice Crystal                                                                        |
@@ -123,8 +122,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Interval       | -         | 2 hits every 2.9s <br/> Stellar-Conduct: 0.2s, triggered by the Traveler's attacks |
 | Duration       | -         | 12s                                                                                |
 | CD             | 15s       | -                                                                                  |
-| Poise Damage   | 25        | 15                                                                                 |
-| Impulse Type   | 4         | 0                                                                                  |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -152,8 +149,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type                           | Burst                         | Stellar-Conduct                 | Stellar Swirl                 |
 | Energy Cost                           | 60                            | 60                              | 60                            |
 | Cooldown                              | 15s                           | 15s                             | 15s                           |
-| Poise Damage                          | 20                            | 20                              | 20                            |
-| Impulse Type                          | 4                             | 4                               | 4                             |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

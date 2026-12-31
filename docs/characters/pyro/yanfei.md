@@ -32,33 +32,33 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 99.18%    | 26     | 228.88%/s | 10.94        | 2            |
-| 2-Hit  | 88.61%    | 28     | 189.88%/s | 9.77         | 2            |
-| 3-Hit  | 129.22%   | 72     | 107.68%/s | 14.25        | 2            |
-| GU     | 1U        | ~      | ~         | -            | -            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 99.18%    | 26     | 228.88%/s |
+| 2-Hit  | 88.61%    | 28     | 189.88%/s |
+| 3-Hit  | 129.22%   | 72     | 107.68%/s |
+| GU     | 1U        | ~      | ~         |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String         | Talent 9%             | Frames | MV/s                  | GU  | Poise Damage | Impulse Type |
-| :------------- | :-------------------- | :----- | :-------------------- | :-- | :----------- | :----------- |
-| Charged Attack | 152.34% + 26.89%/Seal | 79     | 115.70%/s             | 1U  | 120          | 3            |
-| N1C            | 251.52% + 26.89%/Seal | 100    | 164.36%/s \(1 Seal\)  | 1U  | 120          | 3            |
-| N2C            | 340.13% + 26.89%/Seal | 95     | 180.49%/s \(2 Seals\) | 1U  | 120          | 4            |
-| N3C            | 469.35% + 26.89%/Seal | 121    | 172.95%/s \(3 Seals\) | 1U  | 120          | 5            |
+| String         | Talent 9%             | Frames | MV/s                  | GU  |
+| :------------- | :-------------------- | :----- | :-------------------- | :-- |
+| Charged Attack | 152.34% + 26.89%/Seal | 79     | 115.70%/s             | 1U  |
+| N1C            | 251.52% + 26.89%/Seal | 100    | 164.36%/s \(1 Seal\)  | 1U  |
+| N2C            | 340.13% + 26.89%/Seal | 95     | 180.49%/s \(2 Seals\) | 1U  |
+| N3C            | 469.35% + 26.89%/Seal | 121    | 172.95%/s \(3 Seals\) | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -86,8 +86,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Pyro     |
 | Damage Type       | Skill    |
 | CD                | 9s       |
-| Poise Damage      | 120      |
-| Impulse Type      | 3        |
 
 </div>
 
@@ -115,8 +113,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost                 | 80       |
 | Duration                    | 15s      |
 | CD                          | 20s      |
-| Poise Damage                | 200      |
-| Impulse Type                | 3        |
 
 </div>
 </TabItem>
@@ -156,8 +152,6 @@ import Passive from '@site/src/components/char/Passive'
 | GU             | 1U             |
 | Damage Element | Pyro           |
 | Damage Type    | Charged Attack |
-| Poise Damage   | 50             |
-| Impulse Type   | 2              |
 
 **Notes**
 

@@ -34,26 +34,26 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%      | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 75.37%         | 21     | 215.34%/s | 38.7         | 3            |
-| 2-Hit  | 75.37%         | 22     | 205.55%/s | 38.7         | 3            |
-| 3-Hit  | 100.01%        | 35     | 171.45%/s | 51.3         | 3            |
-| 4-Hit  | 57.83% + 63.2% | 37     | 196.26%/s | 31.05 x2     | 3 x2         |
-| 5-Hit  | 123.08%        | 66     | 111.89%/s | 64.8         | 7            |
+| String | Talent 9%      | Frames | MV/s      |
+| :----- | :------------- | :----- | :-------- |
+| 1-Hit  | 75.37%         | 21     | 215.34%/s |
+| 2-Hit  | 75.37%         | 22     | 205.55%/s |
+| 3-Hit  | 100.01%        | 35     | 171.45%/s |
+| 4-Hit  | 57.83% + 63.2% | 37     | 196.26%/s |
+| 5-Hit  | 123.08%        | 66     | 111.89%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 <div>
 
-| String         | Talent 9%      | Frames | MV/s      | Poise Damage | Impulse Type |
-| :------------- | :------------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack | 141.09% + 158% | 36     | 498.48%/s | 47.3 x2      | 2 + 6        |
-| N1C            | 374.46%        | 57     | 394.17%/s | -            | -            |
-| N2C            | 449.83%        | 81     | 333.21%/s | -            | -            |
-| N3C            | 549.84%        | 117    | 281.97%/s | -            | -            |
-| N4C            | 670.87%        | 172    | 234.02%/s | -            | -            |
+| String         | Talent 9%      | Frames | MV/s      |
+| :------------- | :------------- | :----- | :-------- |
+| Charged Attack | 141.09% + 158% | 36     | 498.48%/s |
+| N1C            | 374.46%        | 57     | 394.17%/s |
+| N2C            | 449.83%        | 81     | 333.21%/s |
+| N3C            | 549.84%        | 117    | 281.97%/s |
+| N4C            | 670.87%        | 172    | 234.02%/s |
 
 </div>
 
@@ -61,11 +61,11 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -83,20 +83,18 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                       | Lightning Stiletto                              | Thunderclap Slash |
-| :------------------------------ | :---------------------------------------------- | :---------------- |
-| Lightning Stiletto \(T9%\)      | 85.68%                                          | -                 |
-| Stiletto Mark Secondary \(T9%\) | 285.6%                                          | 142.8% x 2        |
-| Particles                       | 2~3 \(1:1\)                                     | -                 |
-| GU                              | Lightning Stiletto: 1U<br />Slashing: 2U        | 2U                |
-| ICD                             | None                                            | -                 |
-| ICD Secondary                   | Standard                                        | -                 |
-| Snapshot                        | Snapshot                                        | -                 |
-| Damage Element                  | Electro                                         | -                 |
-| Damage Type                     | Skill                                           | -                 |
-| CD                              | 7.5s                                            | -                 |
-| Poise Damage                    | Lightning Stiletto: 50<br/>Slashing: 100        | 50 x2             |
-| Impulse Type                    | Lightning Stiletto: 3<br/>Slashing: Air, 0, 600 | 2 x2              |
+| Attribute                       | Lightning Stiletto                       | Thunderclap Slash |
+| :------------------------------ | :--------------------------------------- | :---------------- |
+| Lightning Stiletto \(T9%\)      | 85.68%                                   | -                 |
+| Stiletto Mark Secondary \(T9%\) | 285.6%                                   | 142.8% x 2        |
+| Particles                       | 2~3 \(1:1\)                              | -                 |
+| GU                              | Lightning Stiletto: 1U<br />Slashing: 2U | 2U                |
+| ICD                             | None                                     | -                 |
+| ICD Secondary                   | Standard                                 | -                 |
+| Snapshot                        | Snapshot                                 | -                 |
+| Damage Element                  | Electro                                  | -                 |
+| Damage Type                     | Skill                                    | -                 |
+| CD                              | 7.5s                                     | -                 |
 
 </div>
 
@@ -123,20 +121,18 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute                     | Burst                                                                                        |
-| :---------------------------- | :------------------------------------------------------------------------------------------- |
-| Cast DMG \(T9%\)              | 149.6%                                                                                       |
-| Consecutive Slash DMG \(T9%\) | 40.8% x 8                                                                                    |
-| Last Attack DMG \(T9%\)       | 320.96%                                                                                      |
-| GU                            | 1U                                                                                           |
-| ICD                           | Standard                                                                                     |
-| Snapshot                      | Dynamic                                                                                      |
-| Damage Element                | Electro                                                                                      |
-| Damage Type                   | Burst                                                                                        |
-| Energy Cost                   | 40                                                                                           |
-| CD                            | 12s                                                                                          |
-| Poise Damage                  | Cast: 100 <br/> Consecutive Slashes: 25 <br/> Final hit: 200                                 |
-| Impulse Type                  | Cast: 1 <br/> 1st, 3rd, 6th, 8th hits: 3 <br/> 2nd, 4th, 5th, 7th hits: 1 <br/> Final hit: 7 |
+| Attribute                     | Burst     |
+| :---------------------------- | :-------- |
+| Cast DMG \(T9%\)              | 149.6%    |
+| Consecutive Slash DMG \(T9%\) | 40.8% x 8 |
+| Last Attack DMG \(T9%\)       | 320.96%   |
+| GU                            | 1U        |
+| ICD                           | Standard  |
+| Snapshot                      | Dynamic   |
+| Damage Element                | Electro   |
+| Damage Type                   | Burst     |
+| Energy Cost                   | 40        |
+| CD                            | 12s       |
 
 </div>
 
@@ -206,8 +202,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | GU               | 1U                                      |
 | ICD              | Shared with Lightning Stiletto (recast) |
 | Damage Type      | -                                       |
-| Poise Damage     | 50                                      |
-| Impulse Type     | 1                                       |
 
 **Notes**
 
@@ -220,10 +214,6 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} />
-
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 50           | 1            |
 
 </TabItem>
 

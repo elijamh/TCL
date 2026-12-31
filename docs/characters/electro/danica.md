@@ -53,37 +53,34 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Canon_of_Cleanliness
 Storm Anchor Normal Attack ICD is standard in the datamine and KQMsim, 2.5s/1 hit on the wiki
-Physical Normal Attack poise damage is from KQMsim, the wiki has 84.914, 77.678, 50.606 ×2 and 124.132
-The 3rd attack is 2 hits in game but KQMsim has it as one hit of 115.34 poise, so poise damage per hit is unknown (each of the 2 hits is 50.606 in the datamine for the Storm Anchor version)
 -->
 
-| String | Talent 9% | Poise Damage | Impulse Type  |
-| :----- | :-------- | :----------- | :------------ |
-| 1-Hit  | 116.66%   | 105.80       | 3             |
-| 2-Hit  | 106.72%   | 98.10        | 3             |
-| 3-Hit  | 69.60% ×2 | ?            | 4             |
-| 4-Hit  | 170.55%   | 151.68       | Air, 400, 800 |
+| String | Talent 9% |
+| :----- | :-------- |
+| 1-Hit  | 116.66%   |
+| 2-Hit  | 106.72%   |
+| 3-Hit  | 69.60% ×2 |
+| 4-Hit  | 170.55%   |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String       | Talent 9% | Stamina Cost | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----------- | :----------- | :----------- |
-| Spinning DMG | 114.87%   | 40/s         | 60           | 3            |
-| Final DMG    | 207.77%   | -            | 120          | 6            |
+| String       | Talent 9% | Stamina Cost |
+| :----------- | :-------- | :----------- |
+| Spinning DMG | 114.87%   | 40/s         |
+| Final DMG    | 207.77%   | -            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -109,15 +106,13 @@ The 3rd attack is 2 hits in game but KQMsim has it as one hit of 115.34 poise, s
 | Interval       | -                   | -               | -               | 1.5s               |
 | Duration       | Storm Anchor: 25s   | -               | -               | -                  |
 | CD             | 18s                 | 16s             | -               | -                  |
-| Poise Damage   | 50                  | 100             | 100             | 30                 |
-| Impulse Type   | 3                   | 5               | 5               | 2                  |
 
-| Storm Anchor | Talent 9% | GU  | ICD      | Poise Damage | Impulse Type |
-| :----------- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit        | 125.24%   | 1U  | Standard | 84.91        | 3            |
-| 2-Hit        | 114.57%   | 1U  | Standard | 77.68        | 3            |
-| 3-Hit        | 74.71% ×2 | 1U  | Standard | 50.61 ×2     | 3            |
-| 4-Hit        | 183.09%   | 1U  | Standard | 124.13       | 5            |
+| Storm Anchor | Talent 9% | GU  | ICD      |
+| :----------- | :-------- | :-- | :------- |
+| 1-Hit        | 125.24%   | 1U  | Standard |
+| 2-Hit        | 114.57%   | 1U  | Standard |
+| 3-Hit        | 74.71% ×2 | 1U  | Standard |
+| 4-Hit        | 183.09%   | 1U  | Standard |
 
 | Attribute                 | Royal Aegis        |
 | :------------------------ | :----------------- |
@@ -148,8 +143,6 @@ The 3rd attack is 2 hits in game but KQMsim has it as one hit of 115.34 poise, s
 | Damage Type                 | Burst \(Stellar-Conduct\)  | Burst                               | Burst \(Stellar-Conduct\)  |
 | Energy Cost                 | 60                         | 60                                  | 60                         |
 | Cooldown                    | 18s                        | 18s                                 | 18s                        |
-| Poise Damage                | 60 \(Stellar-Conduct: 20\) | 10                                  | 90 \(Stellar-Conduct: 20\) |
-| Impulse Type                | 5                          | 2                                   | Air, 100, 900              |
 
 | Attribute                          | Maid: Royal Guard               | Maid: Cleaner |
 | :--------------------------------- | :------------------------------ | :------------ |

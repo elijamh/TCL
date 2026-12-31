@@ -32,29 +32,29 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 64.42%    | 16     | 252.83%/s | 7.436        | 1            |
-| 2-Hit  | 65.48%    | 36     | 109.13%/s | 7.222        | 1            |
-| 3-Hit  | 96.71%    | 79     | 73.45%/s  | 10.667       | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 64.42%    | 16     | 252.83%/s |
+| 2-Hit  | 65.48%    | 36     | 109.13%/s |
+| 3-Hit  | 96.71%    | 79     | 73.45%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String             | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----------------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack DMG | 242.92%   | 96     | 151.83%/s | 80           | 2            |
+| String             | Talent 9% | Frames | MV/s      |
+| :----------------- | :-------- | :----- | :-------- |
+| Charged Attack DMG | 242.92%   | 96     | 151.83%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -86,8 +86,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type               | Skill          |
 | Duration                  | 14             |
 | CD                        | 4              |
-| Poise Damage              | 25             |
-| Impulse Type              | 2              |
 
 </div>
 
@@ -107,19 +105,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q' buffedTitle="Witch's Revelation"/>
 
-| Attribute                     | Burst                               |
-| :---------------------------- | :---------------------------------- |
-| Skill DMG \(T9%\)             | 442%                                |
-| Tenko Thunderbolt DMG \(T9%\) | 567.49%                             |
-| GU                            | 1U                                  |
-| ICD                           | None                                |
-| Snapshot                      | Dynamic                             |
-| Damage Element                | Electro                             |
-| Damage Type                   | Burst                               |
-| Energy Cost                   | 90                                  |
-| CD                            | 22                                  |
-| Poise Damage                  | 75                                  |
-| Impulse Type                  | Burst: 3 <br/> Tenko Thunderbolt: 2 |
+| Attribute                     | Burst   |
+| :---------------------------- | :------ |
+| Skill DMG \(T9%\)             | 442%    |
+| Tenko Thunderbolt DMG \(T9%\) | 567.49% |
+| GU                            | 1U      |
+| ICD                           | None    |
+| Snapshot                      | Dynamic |
+| Damage Element                | Electro |
+| Damage Type                   | Burst   |
+| Energy Cost                   | 90      |
+| CD                            | 22      |
 
 </div>
 

@@ -51,11 +51,11 @@ import AetherCA from '../_common/aether_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -87,11 +87,11 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={lumine} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -109,7 +109,6 @@ import LumineCA from '../_common/lumine_ca.md'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1H-AkUNbvgXf4gkk6vUGZXieEVNV72mvmBnDAkFyEbhI/edit and https://github.com/KQM-git/kqmsim
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Flowfire_Blade
 Nightsoul Point Consumption is 7/s in the datamine and KQMsim, 7.5/s on the wiki, needs in-game testing
 -->
 
@@ -124,8 +123,6 @@ Nightsoul Point Consumption is 7/s in the datamine and KQMsim, 7.5/s on the wiki
 | Interval       | 1.1s                        | -                           | 3s                           |
 | Duration       | 12s \(maximum\)             | -                           | 12s \(maximum\)              |
 | CD             | 18s                         | 18s                         | -                            |
-| Poise Damage   | 25                          | 60                          | 40                           |
-| Impulse Type   | 2                           | 2                           | 2                            |
 
 | Attribute                   | Nightsoul's Blessing       |
 | :-------------------------- | :------------------------- |
@@ -157,8 +154,6 @@ Nightsoul Point Consumption is 7/s in the datamine and KQMsim, 7.5/s on the wiki
 | Nightsoul Points Gained | 7/s for 4s                  |
 | Energy Cost             | 70                          |
 | Cooldown                | 18s                         |
-| Poise Damage            | 100                         |
-| Impulse Type            | 3                           |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

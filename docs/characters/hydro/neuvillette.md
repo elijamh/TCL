@@ -39,19 +39,19 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | GU  | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :-- |:----------- | :----------- |
-| 1-Hit  | 92.78%    | 29     | 191.96%/s | 1U  | 10.233       | 1            |
-| 2-Hit  | 78.62%    | 31     | 152.17%/s | 1U  | 8.67         | 1            |
-| 3-Hit  | 122.97%   | 62     | 119.00%/s | 1U  | 13.563       | 1            |
+| String | Talent 9% | Frames | MV/s | GU |
+| :----- | :-------- | :----- | :-------- | :-- |
+| 1-Hit | 92.78% | 29 | 191.96%/s | 1U |
+| 2-Hit | 78.62% | 31 | 152.17%/s | 1U |
+| 3-Hit | 122.97% | 62 | 119.00%/s | 1U |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String     | Talent 9% | Frames | MV/s          | Stamina Cost | Poise Damage | Impulse Type |
-| :--------- | :-------- | :----- | :------------ | :----------- | :----------- | :----------- |
-| CA         | 232.56%   | 94     | 148.44%/s     | 50           | 80           | 5            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost |
+| :----- | :-------- | :----- | :-------- | :----------- |
+| CA     | 232.56%   | 94     | 148.44%/s | 50           |
 
 </div>
 <div class='talent-columns'>
@@ -72,22 +72,22 @@ Let me know/ping me if this is not should not be the case. -->
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack: Equitable Judgment' />
 
-| String                          | Talent 9%       | Frames | MV/s     | Poise Damage | Impulse Type |
-| :-------------                  | :-------------- | :----- | :------- | :----------- | :----------- |
-| Equitable Judgement (1st Tick)  | 13.45% Max HP   | 9      | 89.67%/s | 25           | 2            |
-| 2nd Tick                        | 13.45% Max HP   | 21     | 38.43%/s | 25           | 2            |
-| 3rd - 7th Tick                  | 13.45% Max HP   | 25     | 32.28%/s | 25           | 2            |
-| 8th Tick                        | 13.45% Max HP   | 19     | 42.47%/s | 25           | 2            |
+| String                         | Talent 9%     | Frames | MV/s     |
+| :----------------------------- | :------------ | :----- | :------- |
+| Equitable Judgement (1st Tick) | 13.45% Max HP | 9      | 89.67%/s |
+| 2nd Tick                       | 13.45% Max HP | 21     | 38.43%/s |
+| 3rd - 7th Tick                 | 13.45% Max HP | 25     | 32.28%/s |
+| 8th Tick                       | 13.45% Max HP | 19     | 42.47%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -109,19 +109,17 @@ Let me know/ping me if this is not should not be the case. -->
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                         | Skill         | Spiritbreath Thorn |
-| :-------------------------------- | :-----------  | :----------------- |
-| Skill DMG \(T9%\)                 | 21.87% Max HP | 35.36%             |
-| Particles                         | 4             | 0                  |
-| GU (Skill DMG)                    | 1U            | 0U                 |
-| ICD                               | None          | None               |
-| Snapshot                          | Dynamic       | Dynamic            |
-| Damage Element                    | Hydro         | Hydro              |
-| Damage Type                       | Skill         | Pneuma             |
-| Sourcewater Droplet Duration      | 15s           | -                  |
-| CD                                | 12s           | 10s                |
-| Poise Damage                      | 100           | 20                 |
-| Impulse Type (Activation)         | 3             | 3                  |
+| Attribute                    | Skill         | Spiritbreath Thorn |
+| :--------------------------- | :------------ | :----------------- |
+| Skill DMG \(T9%\)            | 21.87% Max HP | 35.36%             |
+| Particles                    | 4             | 0                  |
+| GU (Skill DMG)               | 1U            | 0U                 |
+| ICD                          | None          | None               |
+| Snapshot                     | Dynamic       | Dynamic            |
+| Damage Element               | Hydro         | Hydro              |
+| Damage Type                  | Skill         | Pneuma             |
+| Sourcewater Droplet Duration | 15s           | -                  |
+| CD                           | 12s           | 10s                |
 
 </div>
 
@@ -142,18 +140,16 @@ Let me know/ping me if this is not should not be the case. -->
 
 <!-- take snapshot details from https://docs.google.com/spreadsheets/d/1M2nTLogzYd2o4ZLkYEkzfovwiTznQOB5ujWuMlQbE0k/edit?usp=sharing -->
 
-| Attribute         | Activation      | Waterfall       |
-| :---------------- | :-------------  | :-------------- |
-| DMG \(T9%\)       | 37.84% Max HP   | 15.48% Max HP   |
-| GU                | 1U              | 1U              |
-| ICD               | 2.5s/3 Hits     | 2.5s/3 Hits     |
-| Snapshot          | Dynamic         | Dynamic         |
-| Damage Element    | Hydro           | Hydro           |
-| Damage Type       | Elemental Burst | Elemental Burst |
-| Energy Cost       | 70              | -               |
-| Cooldown          | 18s             | -               |
-| Poise Damage      | 100             | 50              |
-| Impulse Type      | Air, 50, 800    | 2               |
+| Attribute      | Activation      | Waterfall       |
+| :------------- | :-------------- | :-------------- |
+| DMG \(T9%\)    | 37.84% Max HP   | 15.48% Max HP   |
+| GU             | 1U              | 1U              |
+| ICD            | 2.5s/3 Hits     | 2.5s/3 Hits     |
+| Snapshot       | Dynamic         | Dynamic         |
+| Damage Element | Hydro           | Hydro           |
+| Damage Type    | Elemental Burst | Elemental Burst |
+| Energy Cost    | 70              | -               |
+| Cooldown       | 18s             | -               |
 
 </div>
 </TabItem>

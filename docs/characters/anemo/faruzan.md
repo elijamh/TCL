@@ -32,32 +32,32 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 82.18%    | 26     | 189.65%/s | 15.60        | 1            |
-| 2-Hit  | 77.51%    | 21     | 221.46%/s | 14.72        | 1            |
-| 3-Hit  | 97.67%    | 39     | 150.26%/s | 18.55        | 1            |
-| 4-Hit  | 129.74%   | 86     | 90.52%/s  | 24.64        | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 82.18%    | 26     | 189.65%/s |
+| 2-Hit  | 77.51%    | 21     | 221.46%/s |
+| 3-Hit  | 97.67%    | 39     | 150.26%/s |
+| 4-Hit  | 129.74%   | 86     | 90.52%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type            | Talent 9% | Frames | MV/s | GU  | Poise Damage        | Impulse Type      |
-| :-------------- | :-------- | :----- | :--- | :-- | :------------------ | :---------------- |
-| Aimed Shot      | 80.58%    |        |      | -   | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully Charged   | 210.8%    | 96     |      | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
-| Hurricane Arrow | 210.8%    | 60     |      | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Type            | Talent 9% | Frames | MV/s | GU  |
+| :-------------- | :-------- | :----- | :--- | :-- |
+| Aimed Shot      | 80.58%    |        |      | -   |
+| Fully Charged   | 210.8%    | 96     |      | 1U  |
+| Hurricane Arrow | 210.8%    | 60     |      | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -73,19 +73,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute      | Skill   | Pressurized Collapse Vortex<br />(on enemies / on characters) |
+| Attribute | Skill | Pressurized Collapse Vortex<br />(on enemies / on characters) |
 | :------------- | :------ | :------------------------------------------------------------ |
-| DMG \(T9%\)    | 252.96% | 183.6% / 0%                                                   |
-| Particles      | -       | 2 (-) / 0% (5.5s ICD)                                                   |
-| GU             | 1U      | 1U / 2U                                                       |
-| ICD            | None    | None / None                                                   |
-| Snapshot       | -       | Dynamic                                                       |
-| Damage Element | Anemo   | Anemo / Anemo                                                 |
-| Damage Type    | Skill   | Skill / Skill                                                 |
-| Duration       | 18s     | -                                                             |
-| CD             | 6s      | -                                                             |
-| Poise Damage   | 200     | 150 / 110                                                     |
-| Impulse Type   | 3       | 7 / 7                                                         |
+| DMG \(T9%\) | 252.96% | 183.6% / 0% |
+| Particles | - | 2 (-) / 0% (5.5s ICD) |
+| GU | 1U | 1U / 2U |
+| ICD | None | None / None |
+| Snapshot | - | Dynamic |
+| Damage Element | Anemo | Anemo / Anemo |
+| Damage Type | Skill | Skill / Skill |
+| Duration | 18s | - |
+| CD | 6s | - |
 
 </div>
 
@@ -114,8 +112,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost    | 80      | -                 | -               |
 | Duration       | 12s     | 4s                | 4s              |
 | Cooldown       | 20s     | -                 | -               |
-| Poise Damage   | 200     | -                 | -               |
-| Impulse Type   | 3       | -                 | -               |
 
 </div>
 

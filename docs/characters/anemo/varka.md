@@ -47,35 +47,34 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1UVYs8kvZzwubh1BhsWSd63uW7RJVh7jlbLU5FEFFTAA/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Favonius_Bladework:_Dancing_Radiance
 Four Winds' Ascension to walk is 65f and to swap is 68f in KQMsim, the frame sheet has 68f and 65f
 -->
 
-| String | Talent 9%        | Frames | MV/s      | Poise Damage  | Impulse Type |
-| :----- | :--------------- | :----- | :-------- | :------------ | :----------- |
-| 1-Hit  | 120.26%          | 23     | 313.72%/s | 87.53         | 3            |
-| 2-Hit  | 44.07% + 81.85%  | 29     | 260.52%/s | 32.08 + 59.57 | 2 + 3        |
-| 3-Hit  | 59.59% + 110.67% | 55     | 185.74%/s | 43.37 + 80.55 | 2 + 3        |
-| 4-Hit  | 101.84% + 54.84% | 40     | 235.02%/s | 74.12 + 39.91 | 2 + 3        |
-| 5-Hit  | 128.15% + 69.00% | 73     | 162.04%/s | 93.27 + 50.22 | 6            |
+| String | Talent 9%        | Frames | MV/s      |
+| :----- | :--------------- | :----- | :-------- |
+| 1-Hit  | 120.26%          | 23     | 313.72%/s |
+| 2-Hit  | 44.07% + 81.85%  | 29     | 260.52%/s |
+| 3-Hit  | 59.59% + 110.67% | 55     | 185.74%/s |
+| 4-Hit  | 101.84% + 54.84% | 40     | 235.02%/s |
+| 5-Hit  | 128.15% + 69.00% | 73     | 162.04%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9%        | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :--------------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 157.34% + 84.72% | 58     | 250.41%/s | 50           | 78 + 42      | 6            |
+| String | Talent 9%        | Frames | MV/s      | Stamina Cost |
+| :----- | :--------------- | :----- | :-------- | :----------- |
+| CA     | 157.34% + 84.72% | 58     | 250.41%/s | 50           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -100,21 +99,19 @@ Four Winds' Ascension to walk is 65f and to swap is 68f in KQMsim, the frame she
 | Damage Type    | Skill                   | Skill                           |
 | Duration       | Sturm und Drang: 12s    | -                               |
 | CD             | Tap: 16s <br/> Hold: 8s | 11s, shared with Azure Devour   |
-| Poise Damage   | 100                     | 65 + 35                         |
-| Impulse Type   | 5                       | Air, 0, 600                     |
 
-| Sturm und Drang | Talent 9%         | Frames | MV/s      | Damage Element                  | Poise Damage  | Impulse Type |
-| :-------------- | :---------------- | :----- | :-------- | :------------------------------ | :------------ | :----------- |
-| 1-Hit           | 150.33%           | 23     | 392.17%/s | Pyro/Hydro/Electro/Cryo         | 87.53         | 3            |
-| 2-Hit           | 55.09% + 102.31%  | 29     | 325.66%/s | Anemo + Pyro/Hydro/Electro/Cryo | 32.08 + 59.57 | 2 + 3        |
-| 3-Hit           | 74.49% + 138.34%  | 55     | 232.18%/s | Anemo + Pyro/Hydro/Electro/Cryo | 43.37 + 80.55 | 2 + 3        |
-| 4-Hit           | 127.30% + 68.55%  | 40     | 293.77%/s | Pyro/Hydro/Electro/Cryo + Anemo | 74.12 + 39.91 | 2 + 3        |
-| 5-Hit           | 160.18% + 86.25%  | 73     | 202.55%/s | Pyro/Hydro/Electro/Cryo + Anemo | 93.27 + 50.22 | 6            |
-| CA              | 196.67% + 105.90% | 58     | 313.00%/s | Pyro/Hydro/Electro/Cryo + Anemo | 78 + 42       | 6            |
+| Sturm und Drang | Talent 9%         | Frames | MV/s      | Damage Element                  |
+| :-------------- | :---------------- | :----- | :-------- | :------------------------------ |
+| 1-Hit           | 150.33%           | 23     | 392.17%/s | Pyro/Hydro/Electro/Cryo         |
+| 2-Hit           | 55.09% + 102.31%  | 29     | 325.66%/s | Anemo + Pyro/Hydro/Electro/Cryo |
+| 3-Hit           | 74.49% + 138.34%  | 55     | 232.18%/s | Anemo + Pyro/Hydro/Electro/Cryo |
+| 4-Hit           | 127.30% + 68.55%  | 40     | 293.77%/s | Pyro/Hydro/Electro/Cryo + Anemo |
+| 5-Hit           | 160.18% + 86.25%  | 73     | 202.55%/s | Pyro/Hydro/Electro/Cryo + Anemo |
+| CA              | 196.67% + 105.90% | 58     | 313.00%/s | Pyro/Hydro/Electro/Cryo + Anemo |
 
-| Special CA   | Talent 9%              | Frames | MV/s      | Damage Element                  | Poise Damage  | Impulse Type                                 |
-| :----------- | :--------------------- | :----- | :-------- | :------------------------------ | :------------ | :------------------------------------------- |
-| Azure Devour | 159.12% ×2 + 85.68% ×2 | 64     | 459.00%/s | Pyro/Hydro/Electro/Cryo + Anemo | 39 ×2 + 21 ×2 | 1st slash: 7 <br/> 2nd slash: Air, 200, -600 |
+| Special CA   | Talent 9%              | Frames | MV/s      | Damage Element                  |
+| :----------- | :--------------------- | :----- | :-------- | :------------------------------ |
+| Azure Devour | 159.12% ×2 + 85.68% ×2 | 64     | 459.00%/s | Pyro/Hydro/Electro/Cryo + Anemo |
 
 | Attribute           | Normal Attacks                                           | Charged Attacks and Azure Devour                         |
 | :------------------ | :------------------------------------------------------- | :------------------------------------------------------- |
@@ -145,8 +142,6 @@ Four Winds' Ascension to walk is 65f and to swap is 68f in KQMsim, the frame she
 | Damage Type    | Burst                                                            | Burst   |
 | Energy Cost    | 60                                                               | 60      |
 | Cooldown       | 15s                                                              | 15s     |
-| Poise Damage   | 130                                                              | 70      |
-| Impulse Type   | Air, 0, 600                                                      | 4       |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

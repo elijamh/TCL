@@ -52,35 +52,34 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1aHOBC33Q8ML4GTMPlgcmqc5TdkbZJk8pBtK3kgr_ALk/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Golden_Blade's_Petaled_Touch
 Skill particles are 1 (2s ICD) in the datamine and on the wiki, KQMsim has a 67% chance of 1
 N2 to CA is 36f and N2 to walk is 29f in KQMsim, the frame sheet has 30f and 36f
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 92.88%    | 18     | 309.60%/s | 52.90        | 3            |
-| 2-Hit  | 85.53%    | 18     | 285.10%/s | 48.70        | 3            |
-| 3-Hit  | 56.75% ×2 | 40     | 170.25%/s | 32.30 ×2     | 3            |
-| 4-Hit  | 143.11%   | 57     | 150.64%/s | 81.50        | 5            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 92.88%    | 18     | 309.60%/s |
+| 2-Hit  | 85.53%    | 18     | 285.10%/s |
+| 3-Hit  | 56.75% ×2 | 40     | 170.25%/s |
+| 4-Hit  | 143.11%   | 57     | 150.64%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9%  | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :--------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 135.33% ×2 | 72     | 225.55%/s | 20           | 60 ×2        | 2 + 5        |
+| String | Talent 9%  | Frames | MV/s      | Stamina Cost |
+| :----- | :--------- | :----- | :-------- | :----------- |
+| CA     | 135.33% ×2 | 72     | 225.55%/s | 20           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -105,17 +104,15 @@ N2 to CA is 36f and N2 to walk is 29f in KQMsim, the frame sheet has 30f and 36f
 | Damage Type    | Skill                                               | Lunar-Crystallize                                   |
 | Duration       | Lunar Phase Shift: 15s                              | Lunar Phase Shift: 15s                              |
 | CD             | 18s                                                 | 18s                                                 |
-| Poise Damage   | 75                                                  | 50                                                  |
-| Impulse Type   | 3                                                   | 0                                                   |
 
-| Lunar Phase Shift                      | Talent 9%      | Frames | MV/s          | GU  | ICD      | Poise Damage | Impulse Type |
-| :------------------------------------- | :------------- | :----- | :------------ | :-- | :------- | :----------- | :----------- |
-| 1-Hit                                  | 96.18% DEF     | 18     | 320.60%/s DEF | 1U  | Standard | 52.90        | 3            |
-| 2-Hit                                  | 88.57% DEF     | 18     | 295.23%/s DEF | 1U  | Standard | 48.70        | 3            |
-| 3-Hit                                  | 58.77% ×2 DEF  | 40     | 176.31%/s DEF | 1U  | Standard | 32.30 ×2     | 3            |
-| 4-Hit                                  | 148.20% DEF    | 57     | 156.00%/s DEF | 1U  | Standard | 81.50        | 5            |
-| 4-Hit Additional \(Lunar-Crystallize\) | 50.08% DEF     | -      | -             | 0U  | None     | 30           | 2            |
-| CA                                     | 112.12% ×2 DEF | 72     | 186.87%/s DEF | 1U  | Standard | 60 ×2        | 2 + 5        |
+| Lunar Phase Shift                      | Talent 9%      | Frames | MV/s          | GU  | ICD      |
+| :------------------------------------- | :------------- | :----- | :------------ | :-- | :------- |
+| 1-Hit                                  | 96.18% DEF     | 18     | 320.60%/s DEF | 1U  | Standard |
+| 2-Hit                                  | 88.57% DEF     | 18     | 295.23%/s DEF | 1U  | Standard |
+| 3-Hit                                  | 58.77% ×2 DEF  | 40     | 176.31%/s DEF | 1U  | Standard |
+| 4-Hit                                  | 148.20% DEF    | 57     | 156.00%/s DEF | 1U  | Standard |
+| 4-Hit Additional \(Lunar-Crystallize\) | 50.08% DEF     | -      | -             | 0U  | None     |
+| CA                                     | 112.12% ×2 DEF | 72     | 186.87%/s DEF | 1U  | Standard |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -141,8 +138,6 @@ N2 to CA is 36f and N2 to walk is 29f in KQMsim, the frame sheet has 30f and 36f
 | Damage Type    | Burst       | Lunar-Crystallize |
 | Energy Cost    | 60          | 60                |
 | Cooldown       | 15s         | 15s               |
-| Poise Damage   | 75          | 100               |
-| Impulse Type   | 5           | 0                 |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

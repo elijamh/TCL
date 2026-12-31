@@ -33,12 +33,12 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 
-| String | Talent 9%  | Frames | MV/s      | Poise Damage | Impulse Type  |
-| :----- | :--------- | :----- | :-------- | :----------- | :------------ |
-| 1-Hit  |   114.12%  |   41   | 167%/s    |    93.33     |       3       |
-| 2-Hit  |   113.37%  |   44   | 154.6%/s  |    92.72     |       3       |
-| 3-Hit  |   140.79%  |   53   | 159.38%/s |    115.14    |       4       |
-| 4-Hit  |   175.07%  |   96   | 109.42%/s |    143.17    | Air, 400, 800 |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 114.12%   | 41     | 167%/s    |
+| 2-Hit  | 113.37%   | 44     | 154.6%/s  |
+| 3-Hit  | 140.79%   | 53     | 159.38%/s |
+| 4-Hit  | 175.07%   | 96     | 109.42%/s |
 
 
 </div>
@@ -48,11 +48,11 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
 
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |  103.49%  |    ?   |   ?  | 60           | 3            |
-| Final DMG    |  187.07%  |    ?   |   ?  | 120          | 6            |
-| Stamina Cost |    40/s   | -      | -    | -            | -            |
+| String       | Talent 9% | Frames | MV/s |
+| :----------- | :-------- | :----- | :--- |
+| Spinning DMG | 103.49%   | ?      | ?    |
+| Final DMG    | 187.07%   | ?      | ?    |
+| Stamina Cost | 40/s      | -      | -    |
 
 
 </div>
@@ -60,11 +60,11 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |   137.03  |     35       |       2      |
-| Low Plunge DMG  |   274.01  |     150      |       4      |
-| High Plunge DMG |   342.25  |     200      |       7      |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03    |
+| Low Plunge DMG  | 274.01    |
+| High Plunge DMG | 342.25    |
 
 
 </div>
@@ -82,19 +82,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='e' />
 
 
-| Attribute      | Indomitable Flame       | Ranging Flame      | Fiery Sanctum Field         |
-| :------------- | :---------------------- | :----------------- | :-------------------------- |
-| DMG \(T9%\)    |         191.90%         |      225.76%       | 102.34% ATK + 1.75% Max HP  | 
-| Particles      |         -               |      -             |         1 (-) per tick      |
-| GU             |         1U              |      1U            |         1U                  |
-| ICD            |         None            |      None          |         None                |
-| Snapshot       |         Snapshot        |      Snapshot      |         Snapshot            |
-| Damage Element |         Pyro            |      Pyro          |         Pyro                |
-| Damage Type    |         Skill           |      Skill         |         Skill               |
-| Duration       |         -               |      -             |         12s                 |
-| CD             |         20s             |      20s           |         20s                 |
-| Poise Damage   |         50              |      50            |         50                  |
-| Impulse Type   |         4               |      Air, 100, 600 |         2                   |
+| Attribute      | Indomitable Flame | Ranging Flame | Fiery Sanctum Field        |
+| :------------- | :---------------- | :------------ | :------------------------- |
+| DMG \(T9%\)    | 191.90%           | 225.76%       | 102.34% ATK + 1.75% Max HP |
+| Particles      | -                 | -             | 1 (-) per tick             |
+| GU             | 1U                | 1U            | 1U                         |
+| ICD            | None              | None          | None                       |
+| Snapshot       | Snapshot          | Snapshot      | Snapshot                   |
+| Damage Element | Pyro              | Pyro          | Pyro                       |
+| Damage Type    | Skill             | Skill         | Skill                      |
+| Duration       | -                 | -             | 12s                        |
+| CD             | 20s               | 20s           | 20s                        |
 
 
 </div>
@@ -121,19 +119,17 @@ import Skill from '@site/src/components/char/Skill'
 
 
 
-| Attribute         | Flame-Mane's Fist        | Incineration Drive       |
-| :---------------- | :----------------------- | :----------------------  |
-| DMG \(T9%\)       | 167.79% ATK+2.88% Max HP | 236.81% ATK+4.06% Max HP |
-| GU                |     1U                   |       1U                 |
-| ICD               |     3 hits/2.5s          |       None               |
-| Snapshot          |     Dynamic              |       Dynamic            |
-| Damage Element    |     Pyro                 |       Pyro               |
-| Damage Type       |     Burst                |       Burst              |
-| Energy Cost       |     70                   |       70                 |
-| Duration          |     4s                   |       -                  |
-| Cooldown          |     18s                  |       18s                |
-| Poise Damage      |     50                   |       100                |
-| Impulse Type      |     Heavy, 250, 0        |       Air, 100, 900      |
+| Attribute      | Flame-Mane's Fist        | Incineration Drive       |
+| :------------- | :----------------------- | :----------------------- |
+| DMG \(T9%\)    | 167.79% ATK+2.88% Max HP | 236.81% ATK+4.06% Max HP |
+| GU             | 1U                       | 1U                       |
+| ICD            | 3 hits/2.5s              | None                     |
+| Snapshot       | Dynamic                  | Dynamic                  |
+| Damage Element | Pyro                     | Pyro                     |
+| Damage Type    | Burst                    | Burst                    |
+| Energy Cost    | 70                       | 70                       |
+| Duration       | 4s                       | -                        |
+| Cooldown       | 18s                      | 18s                      |
 
 
 </div>

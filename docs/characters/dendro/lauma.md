@@ -53,24 +53,23 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1fXUE-XpBd3EE3AIjH5flz0KRCG2PfueslfCZWqck_mk/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Peregrination_of_Linnunrata
 Skill hitmarks are from KQMsim, the frame sheet has 31f for Tap and 38f for Hold
 KQMsim lists Hold Skill to Burst as both 59f and 58f and has no dash, by the frame sheet 59f is Burst and 58f is dash
 -->
 
-| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit  | 57.29%    | 29     | 118.53%/s | 1U  | Standard | 7.40         | 2            |
-| 2-Hit  | 54.07%    | 33     | 98.31%/s  | 1U  | Standard | 7.32         | 2            |
-| 3-Hit  | 75.64%    | 38     | 119.43%/s | 1U  | Standard | 10.00        | 2            |
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      |
+| :----- | :-------- | :----- | :-------- | :-- | :------- |
+| 1-Hit  | 57.29%    | 29     | 118.53%/s | 1U  | Standard |
+| 2-Hit  | 54.07%    | 33     | 98.31%/s  | 1U  | Standard |
+| 3-Hit  | 75.64%    | 38     | 119.43%/s | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String            | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  | Poise Damage | Impulse Type |
-| :---------------- | :-------- | :----- | :-------- | :----------- | :-- | :--- | :----------- | :----------- |
-| Spiritcall Prayer | 219.37%   | 67     | 196.45%/s | 50           | 1U  | None | 80           | 2            |
+| String            | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  |
+| :---------------- | :-------- | :----- | :-------- | :----------- | :-- | :--- |
+| Spiritcall Prayer | 219.37%   | 67     | 196.45%/s | 50           | 1U  | None |
 
 | Attribute    | Spirit Envoy      |
 | :----------- | :---------------- |
@@ -82,11 +81,11 @@ KQMsim lists Hold Skill to Burst as both 59f and 58f and has no dash, by the fra
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -112,8 +111,6 @@ KQMsim lists Hold Skill to Burst as both 59f and 58f and has no dash, by the fra
 | Interval       | -       | -          | -                          | 1.95s                    |
 | Duration       | -       | -          | -                          | 15s                      |
 | CD             | 12s     | 12s        | -                          | -                        |
-| Poise Damage   | 50      | 50         | 30                         | 30                       |
-| Impulse Type   | 3       | 3          | 1                          | 1                        |
 
 | Attribute                             | RES Shred |
 | :------------------------------------ | :-------- |

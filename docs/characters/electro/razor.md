@@ -33,31 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage \(no Q/with Q\) | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :--------------------------- | :----------- |
-| 1-Hit  | 161.32%   | 54     | 179.24%/s | 112.93 / 88.23               | 3            |
-| 2-Hit  | 138.97%   | 43     | 193.91%/s | 97.29 / 76.12                | 3            |
-| 3-Hit  | 173.75%   | 57     | 182.89%/s | 121.67 / 95.15               | 3            |
-| 4-Hit  | 228.81%   | 129    | 106.42%/s | 160.19 / 124.26              | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 161.32%   | 54     | 179.24%/s |
+| 2-Hit  | 138.97%   | 43     | 193.91%/s |
+| 3-Hit  | 173.75%   | 57     | 182.89%/s |
+| 4-Hit  | 228.81%   | 129    | 106.42%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String           | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :--------------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Spinning DMG     | 114.9%    | ?      | ?         | 60           | 3            |
-| Final Attack DMG | 207.77%   | ?      | ?         | 120          | 6            |
+| String           | Talent 9% | Frames | MV/s |
+| :--------------- | :-------- | :----- | :--- |
+| Spinning DMG     | 114.9%    | ?      | ?    |
+| Final Attack DMG | 207.77%   | ?      | ?    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 150.74%   | 35           | 2            |
-| Low Plunge DMG  | 301.41%   | 150          | 4            |
-| High Plunge DMG | 376.48%   | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 150.74%   |
+| Low Plunge DMG  | 301.41%   |
+| High Plunge DMG | 376.48%   |
 
 </div>
 
@@ -74,18 +74,16 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute         | Skill (Tap) | Skill (Hold)                |
-| :---------------- | :---------- | :-------------------------- |
-| Skill DMG \(T9%\) | 338.64%     | 501.84%                     |
-| Particles         | 3 \(-\)     | 4 \(-\)                     |
-| GU                | 2U          | 2U                          |
-| ICD               | None        | None                        |
-| Snapshot          | Dynamic     | Dynamic                     |
-| Damage Element    | Electro     | Electro                     |
-| Damage Type       | Skill       | Skill                       |
-| CD                | 6s          | 10s                         |
-| Poise Damage      | 140         | 300                         |
-| Impulse Type      | 3           | Normal: 3 <br/> During Q: 5 |
+| Attribute         | Skill (Tap) | Skill (Hold) |
+| :---------------- | :---------- | :----------- |
+| Skill DMG \(T9%\) | 338.64%     | 501.84%      |
+| Particles         | 3 \(-\)     | 4 \(-\)      |
+| GU                | 2U          | 2U           |
+| ICD               | None        | None         |
+| Snapshot          | Dynamic     | Dynamic      |
+| Damage Element    | Electro     | Electro      |
+| Damage Type       | Skill       | Skill        |
+| CD                | 6s          | 10s          |
 
 </div>
 
@@ -107,22 +105,20 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute            | Burst   | Echo        |
+| Attribute | Burst | Echo |
 | :------------------- | :------ | :---------- |
-| Skill DMG \(T9%\)    | 272%    | 40.8%       |
-| Attack Speed \(T9%\) | 39%     | -           |
-| Electro RES Bonus    | 80%     |
-| CD Frame             | 2       | -           |
-| GU                   | 2U      | 1U          |
-| ICD                  | -       | 3 hits/2.5s |
-| Snapshot             | Dynamic | Dynamic     |
-| Damage Element       | Electro | Electro     |
-| Damage Type          | Burst   | Burst       |
-| Energy Cost          | 80      | -           |
-| Duration             | 15s     | 15s         |
-| CD                   | 20s     | -           |
-| Poise Damage         | 51.75   | -           |
-| Impulse Type         | 3       | -           |
+| Skill DMG \(T9%\) | 272% | 40.8% |
+| Attack Speed \(T9%\) | 39% | - |
+| Electro RES Bonus | 80% |
+| CD Frame | 2 | - |
+| GU | 2U | 1U |
+| ICD | - | 3 hits/2.5s |
+| Snapshot | Dynamic | Dynamic |
+| Damage Element | Electro | Electro |
+| Damage Type | Burst | Burst |
+| Energy Cost | 80 | - |
+| Duration | 15s | 15s |
+| CD | 20s | - |
 
 </div>
 
@@ -206,10 +202,6 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c6' label='C6'>
 <Constellation char={char} constellation={6} buffedTitle='Hexerei'/>
-
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 69           | 2            |
 
 **Notes**
 

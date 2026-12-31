@@ -55,33 +55,32 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1vxUU9xUugiqNoZAF3YQe2gg7tqscHfAsPkHl2M3OuRA/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Bish-Bash-Bosh_Repair
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 122.17%   | 32     | 229.07%/s | 88.92        | 3            |
-| 2-Hit  | 121.61%   | 43     | 169.69%/s | 88.51        | 3            |
-| 3-Hit  | 90.42% ×2 | 62     | 175.01%/s | 48.30 ×2     | 3 + 4        |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 122.17%   | 32     | 229.07%/s |
+| 2-Hit  | 121.61%   | 43     | 169.69%/s |
+| 3-Hit  | 90.42% ×2 | 62     | 175.01%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String       | Talent 9% | Stamina Cost | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----------- | :----------- | :----------- |
-| Spinning DMG | 114.87%   | 40/s         | 60           | 2            |
-| Final DMG    | 207.77%   | -            | 120          | 5            |
+| String       | Talent 9% | Stamina Cost |
+| :----------- | :-------- | :----------- |
+| Spinning DMG | 114.87%   | 40/s         |
+| Final DMG    | 207.77%   | -            |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -105,8 +104,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Element | Hydro            | Hydro            |
 | Damage Type    | Skill            | Skill            |
 | CD             | 10s              | 10s              |
-| Poise Damage   | 30               | 60               |
-| Impulse Type   | 2                | Air, 100, 600    |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -134,8 +131,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Energy Cost    | 50         | 50                                       |
 | Duration       | 14s        | 14s                                      |
 | Cooldown       | 13.5s      | 13.5s                                    |
-| Poise Damage   | 25         | 25                                       |
-| Impulse Type   | 2          | 2                                        |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

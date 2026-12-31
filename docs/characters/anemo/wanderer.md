@@ -32,29 +32,29 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 126.24%         | 26     | 291.32%/s | 13.92        | 2            |
-| 2-Hit  | 119.45%         | 18     | 398.17%/s | 12.14        | 2            |
-| 3-Hit  | 87.53% + 87.53% | 64     | 164.12%/s | 9.05 ×2      | 2 ×2         |
+| String | Talent 9%       | Frames | MV/s      |
+| :----- | :-------------- | :----- | :-------- |
+| 1-Hit  | 126.24%         | 26     | 291.32%/s |
+| 2-Hit  | 119.45%         | 18     | 398.17%/s |
+| 3-Hit  | 87.53% + 87.53% | 64     | 164.12%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| CA     | 224.54%   | 51     | 279.69%/s | 100          | Air, 0, 400  |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 224.54%   | 51     | 279.69%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -73,28 +73,26 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                 | Skill   | Kuugo: Fushoudan            | Kuugo: Toufukai            |
-| :------------------------ | :------ | :-------------------------- | :------------------------- |
-| DMG \(T9%\)               | 161.84% | 151.15% Normal Attack DMG   | 140.92% Charged Attack DMG |
-| Particles                 | -       | 1 (-) per hit (2s ICD)      | 1 (-) per hit (2s ICD)     |
-| GU                        | 1U      | 1U                          | 1U                         |
-| ICD                       | None    | Standard                    | None                       |
-| Snapshot                  |         | Dynamic                     | Dynamic                    |
-| Damage Element            | Anemo   | Anemo                       | Anemo                      |
-| Damage Type               | Skill   | Normal Attack               | Charged Attack             |
-| Initial Kuugoryoku Points | 100     | -                           | -                          |
-| CD                        | 6s      | -                           | -                          |
-| Poise Damage              | 100     | 13.9164 / 12.1365 / 9.05 ×2 | 100                        |
-| Impulse Type              | 3       | 3 / 3 / 3 ×2                | Air, 0, 600                |
+| Attribute                 | Skill   | Kuugo: Fushoudan          | Kuugo: Toufukai            |
+| :------------------------ | :------ | :------------------------ | :------------------------- |
+| DMG \(T9%\)               | 161.84% | 151.15% Normal Attack DMG | 140.92% Charged Attack DMG |
+| Particles                 | -       | 1 (-) per hit (2s ICD)    | 1 (-) per hit (2s ICD)     |
+| GU                        | 1U      | 1U                        | 1U                         |
+| ICD                       | None    | Standard                  | None                       |
+| Snapshot                  |         | Dynamic                   | Dynamic                    |
+| Damage Element            | Anemo   | Anemo                     | Anemo                      |
+| Damage Type               | Skill   | Normal Attack             | Charged Attack             |
+| Initial Kuugoryoku Points | 100     | -                         | -                          |
+| CD                        | 6s      | -                         | -                          |
 
 </div>
 
-| String                             | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :--------------------------------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Kuugo: Fushoudan 1-Hit DMG         | 126.24%   | 30     | 252.48%/s | 13.9164      | 3            |
-| Kuugo: Fushoudan 2-Hit DMG         | 119.45%   | 17     | 421.59%/s | 12.1365      | 3            |
-| Kuugo: Fushoudan 3-Hit DMG         | 175.06%   | 54     | 194.51%/s | 9.05 x2      | 3 x2         |
-| Kuugo: Toufukai Charged Attack DMG | 237.74%   | 54     | 264.16%/s | 100          | Air, 0, 600  |
+| String                             | Talent 9% | Frames | MV/s      |
+| :--------------------------------- | :-------- | :----- | :-------- |
+| Kuugo: Fushoudan 1-Hit DMG         | 126.24%   | 30     | 252.48%/s |
+| Kuugo: Fushoudan 2-Hit DMG         | 119.45%   | 17     | 421.59%/s |
+| Kuugo: Fushoudan 3-Hit DMG         | 175.06%   | 54     | 194.51%/s |
+| Kuugo: Toufukai Charged Attack DMG | 237.74%   | 54     | 264.16%/s |
 
 **Notes**
 * Interruption Resistance is highly increased while in Elemental Skill activation.
@@ -121,18 +119,16 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute         | Burst       |
-| :---------------- | :---------- |
-| Burst DMG \(T9%\) | 250.24% ×5  |
-| GU                | 1U          |
-| ICD               | Standard    |
-| Snapshot          | Snapshot    |
-| Damage Element    | Anemo       |
-| Damage Type       | Burst       |
-| Energy Cost       | 60          |
-| Cooldown          | 15s         |
-| Poise Damage      | 50          |
-| Impulse Type      | Air, 0, 600 |
+| Attribute         | Burst      |
+| :---------------- | :--------- |
+| Burst DMG \(T9%\) | 250.24% ×5 |
+| GU                | 1U         |
+| ICD               | Standard   |
+| Snapshot          | Snapshot   |
+| Damage Element    | Anemo      |
+| Damage Type       | Burst      |
+| Energy Cost       | 60         |
+| Cooldown          | 15s        |
 
 </div>
 
@@ -177,8 +173,6 @@ import Passive from '@site/src/components/char/Passive'
 | Snapshot       | Snapshot   |
 | Damage Element | Anemo      |
 | Damage Type    | Wind Arrow |
-| Poise Damage   | 15         |
-| Impulse Type   | 1          |
 
 **Notes**
 * Wanderer's A4 passive trigger and point consumption is client-side. The check for when Wanderer runs out of points is server-side.
@@ -223,8 +217,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | Snapshot       |               |
 | Damage Element | Anemo         |
 | Damage Type    | Normal Attack |
-| Poise Damage   | 15            |
-| Impulse Type   | 1             |
 
 </TabItem>
 </Tabs>

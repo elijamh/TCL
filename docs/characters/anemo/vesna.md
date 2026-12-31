@@ -53,36 +53,34 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/The_Art_of_Victory
-Lv. 2 Spirit Blade poise damage and impulse type, and Stellar Swirl poise damage and impulse type for Spirit Blades from the Skill, are left out: the sources do not clearly say, needs in-game testing
 -->
 
-| String | Talent 9% | Poise Damage | Impulse Type |
-| :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 74.26%    | 42.30        | 2            |
-| 2-Hit  | 89.43%    | 51.00        | 3            |
-| 3-Hit  | 51.59% ×2 | 29.40 ×2     | 2            |
-| 4-Hit  | 108.70%   | 61.90        | 3            |
-| 5-Hit  | 114.71%   | 65.30        | 3            |
-| 6-Hit  | 132.72%   | 75.60        | 3            |
+| String | Talent 9% |
+| :----- | :-------- |
+| 1-Hit  | 74.26%    |
+| 2-Hit  | 89.43%    |
+| 3-Hit  | 51.59% ×2 |
+| 4-Hit  | 108.70%   |
+| 5-Hit  | 114.71%   |
+| 6-Hit  | 132.72%   |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 244.43%   | 20           | 120          | 3            |
+| String | Talent 9% | Stamina Cost |
+| :----- | :-------- | :----------- |
+| CA     | 244.43%   | 20           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -107,8 +105,6 @@ Lv. 2 Spirit Blade poise damage and impulse type, and Stellar Swirl poise damage
 | Damage Type    | Skill                              | Skill                              | Skill                              | Skill                              |
 | Duration       | Armed for Action: 15s              | -                                  | -                                  | -                                  |
 | CD             | 18s                                | -                                  | -                                  | -                                  |
-| Poise Damage   | 50                                 | 50                                 | 30                                 | 20                                 |
-| Impulse Type   | 3                                  | 3                                  | 3                                  | 2                                  |
 
 | Attribute      | Lv. 2 Spirit Blade                                         | Lv. 3 Spirit Blade                                         | Lv. 3 Spirit Blade Final Hit                               |
 | :------------- | :--------------------------------------------------------- | :--------------------------------------------------------- | :--------------------------------------------------------- |
@@ -117,8 +113,6 @@ Lv. 2 Spirit Blade poise damage and impulse type, and Stellar Swirl poise damage
 | ICD            | 2s, shared with Windborne Sword \(None for Stellar Swirl\) | 2s, shared with Windborne Sword \(None for Stellar Swirl\) | 2s, shared with Windborne Sword \(None for Stellar Swirl\) |
 | Damage Element | Anemo                                                      | Anemo                                                      | Anemo                                                      |
 | Damage Type    | Skill or Stellar Swirl                                     | Skill or Stellar Swirl                                     | Skill or Stellar Swirl                                     |
-| Poise Damage   | ?                                                          | 30 \(Stellar Swirl: ?\)                                    | 40 \(Stellar Swirl: ?\)                                    |
-| Impulse Type   | ?                                                          | 1 \(Stellar Swirl: ?\)                                     | 3 \(Stellar Swirl: ?\)                                     |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -135,17 +129,15 @@ Lv. 2 Spirit Blade poise damage and impulse type, and Stellar Swirl poise damage
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute      | Spirit Blade  | Spirit Blade \(Stellar Swirl\) |
-| :------------- | :------------ | :----------------------------- |
-| DMG \(T9%\)    | 447.44%       | 447.44%                        |
-| GU             | 1U            | 0U                             |
-| ICD            | None          | None                           |
-| Damage Element | Anemo         | Anemo                          |
-| Damage Type    | Burst         | Stellar Swirl                  |
-| Energy Cost    | 60            | 60                             |
-| Cooldown       | 15s           | 15s                            |
-| Poise Damage   | 125           | 150                            |
-| Impulse Type   | Air, 250, 600 | Air, 250, 600                  |
+| Attribute      | Spirit Blade | Spirit Blade \(Stellar Swirl\) |
+| :------------- | :----------- | :----------------------------- |
+| DMG \(T9%\)    | 447.44%      | 447.44%                        |
+| GU             | 1U           | 0U                             |
+| ICD            | None         | None                           |
+| Damage Element | Anemo        | Anemo                          |
+| Damage Type    | Burst        | Stellar Swirl                  |
+| Energy Cost    | 60           | 60                             |
+| Cooldown       | 15s          | 15s                            |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

@@ -33,12 +33,12 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 
-| String | Talent 9%      | Frames | MV/s    | Poise Damage | Impulse Type |
-| :----- | :------------- | :----- | :-------| :----------- | :----------- |
-| 1-Hit  |  88.01%        |   26   | 203.1%  |    50.1      |     3        |
-| 2-Hit  |  85.16%        |   35   | 145.99% |    48.51     |     3        |
-| 3-Hit  | 46.7% + 70.06% |   65   | 107.78% |    33.25 x2  |     3, 3     |
-| 4-Hit  | 134.62%        |   68   | 118.78% |    76.72%    |     5        |
+| String | Talent 9%      | Frames | MV/s    |
+| :----- | :------------- | :----- | :------ |
+| 1-Hit  | 88.01%         | 26     | 203.1%  |
+| 2-Hit  | 85.16%         | 35     | 145.99% |
+| 3-Hit  | 46.7% + 70.06% | 65     | 107.78% |
+| 4-Hit  | 134.62%        | 68     | 118.78% |
 
 
 </div>
@@ -47,9 +47,9 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
 
-| String | Talent 9%         | Frames | MV/s   | Poise Damage | Impulse Type |
-| :----- | :---------------- | :----- | :----- | :----------- | :----------- |
-| CA     | 41.11% + 82.22%*2 |   53   | 232/7% |              |   2, 2, 6    |
+| String | Talent 9%         | Frames | MV/s   |
+| :----- | :---------------- | :----- | :----- |
+| CA     | 41.11% + 82.22%*2 | 53     | 232/7% |
 
 
 
@@ -58,11 +58,11 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |  117.46%  |     25       |       2      |
-| Low Plunge DMG  |  234.86%  |     100      |       4      |
-| High Plunge DMG |  293.36%  |     150      |       7      |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 
 </div>
@@ -79,19 +79,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='e' />
 
 
-| Attribute      | Tap (Tail-Flicking Flying Kick)   | Hold                                                                       |
-| :------------- | :-------------------------------- | :------------------------------------------------------------------------- |
-| DMG \(T9%\)    | 176.8%                            | Urgent Neko Parcel Hit: 57.12% <br/> Flipclaw Strike: 244.8%               |
-| Particles      | 3 (-)                             | Urgent Neko Parcel Hit: 1 (-) per hit (4s ICD) <br/> Flipclaw Strike: 3 (-)|
-| GU             | 1U                                | Urgent Neko Parcel Hit: 1U <br/> Flipclaw Strike: 1U                       |
-| ICD            | None                              | Urgent Neko Parcel Hit: 3-hits/2.5s <br/> Flipclaw Strike: None            |
-| Snapshot       | Dynamic                           | Urgent Neko Parcel Hit: Snapshot <br/> Flipclaw Strike: Dynamic            |
-| Damage Element | Dendro                            | Dendro                                                                     |
-| Damage Type    | -                                 | Urgent Neko Parcel Hit: Skill <br/> Flipclaw Strike: -                     |
-| Duration       | Shield duration: 12s              | Max Urgent Neko Parcel Duration: 10s <br/> Shield duration: 12s            |
-| CD             | 8s                                | 8-12s                                                                      |
-| Poise Damage   | 100                               | Urgent Neko Parcel Hit: 25 <br/> Flipclaw Strike: 200                      |
-| Impulse Type   | Air, 100, 800                     | Urgent Neko Parcel Hit: Heavy, 250, 0 <br/> Flipclaw Strike: Air, 100, 800 |
+| Attribute      | Tap (Tail-Flicking Flying Kick) | Hold                                                                        |
+| :------------- | :------------------------------ | :-------------------------------------------------------------------------- |
+| DMG \(T9%\)    | 176.8%                          | Urgent Neko Parcel Hit: 57.12% <br/> Flipclaw Strike: 244.8%                |
+| Particles      | 3 (-)                           | Urgent Neko Parcel Hit: 1 (-) per hit (4s ICD) <br/> Flipclaw Strike: 3 (-) |
+| GU             | 1U                              | Urgent Neko Parcel Hit: 1U <br/> Flipclaw Strike: 1U                        |
+| ICD            | None                            | Urgent Neko Parcel Hit: 3-hits/2.5s <br/> Flipclaw Strike: None             |
+| Snapshot       | Dynamic                         | Urgent Neko Parcel Hit: Snapshot <br/> Flipclaw Strike: Dynamic             |
+| Damage Element | Dendro                          | Dendro                                                                      |
+| Damage Type    | -                               | Urgent Neko Parcel Hit: Skill <br/> Flipclaw Strike: -                      |
+| Duration       | Shield duration: 12s            | Max Urgent Neko Parcel Duration: 10s <br/> Shield duration: 12s             |
+| CD             | 8s                              | 8-12s                                                                       |
 
 
 </div>
@@ -114,19 +112,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='q'/>
 
 
-| Attribute         | Burst     | Cat Grass Cardamom Explosion |
-| :---------------- | :-------- | :--------------------------- |
-| DMG \(T9%\)       |  969.41%  |  60.59%                      |
-| GU                |  2U       |  1U                          |
-| ICD               |  None     |  3-hits/2.5s                 |
-| Snapshot          |  Dynamic  |  Snapshot                    |
-| Damage Element    |  Dendro   |  Dendro                      |
-| Damage Type       |  -        |  Burst                       |
-| Energy Cost       |  60       |  60                          |
-| Duration          |  -        |  12s                         |
-| Cooldown          |  15s      |  15s                         |
-| Poise Damage      |  200      |  25                          |
-| Impulse Type      |  1        |  2                           |
+| Attribute      | Burst   | Cat Grass Cardamom Explosion |
+| :------------- | :------ | :--------------------------- |
+| DMG \(T9%\)    | 969.41% | 60.59%                       |
+| GU             | 2U      | 1U                           |
+| ICD            | None    | 3-hits/2.5s                  |
+| Snapshot       | Dynamic | Snapshot                     |
+| Damage Element | Dendro  | Dendro                       |
+| Damage Type    | -       | Burst                        |
+| Energy Cost    | 60      | 60                           |
+| Duration       | -       | 12s                          |
+| Cooldown       | 15s     | 15s                          |
 
 
 </div>

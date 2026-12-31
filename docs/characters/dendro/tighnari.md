@@ -32,23 +32,23 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 82%       | 26     | 189.23%/s | 16.5         | 1            |
-| 2-Hit  | 77.1%     | 23     | 201.13%/s | 15.9         | 1            |
-| 3-Hit  | 48.59% ×2 | 37     | 157.59%/s | 9.75 ×2      | 1            |
-| 4-Hit  | 126.08%   | 68     | 111.25%/s | 25.5         | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 82%       | 26     | 189.23%/s |
+| 2-Hit  | 77.1%     | 23     | 201.13%/s |
+| 3-Hit  | 48.59% ×2 | 37     | 157.59%/s |
+| 4-Hit  | 126.08%   | 68     | 111.25%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type                                     | Talent 9%        | Frames | MV/s      | GU  | Poise Damage             | Impulse Type          |
-| :--------------------------------------- | :--------------- | :----- | :-------- | :-- | :----------------------- | :-------------------- |
-| Aimed Shot                               | 80.58%           | ?      | ?         | -   | 10 \(Headshot: 30\)      | 2 \(Headshot: 5\)     |
-| Charge Level 1                           | 210.8%           | 94     | 134.55%/s | 1U  | 20 \(Headshot: 60\)      | 2 \(Headshot: 5\)     |
-| Wreath Arrow + Clusterbloom Arrow        | 148.24% + 65.62% | 183    | 70.12%/s  | 1U  | 20 \(Headshot: 60\) + 20 | 2 \(Headshot: 5\) + 3 |
-| Wreath Arrow + Clusterbloom Arrow (in E) | 148.24% + 65.62% | 41     | 312.97%/s | 1U  | 20 \(Headshot: 60\) + 20 | 2 \(Headshot: 5\) + 3 |
+| Type                                     | Talent 9%        | Frames | MV/s      | GU  |
+| :--------------------------------------- | :--------------- | :----- | :-------- | :-- |
+| Aimed Shot                               | 80.58%           | ?      | ?         | -   |
+| Charge Level 1                           | 210.8%           | 94     | 134.55%/s | 1U  |
+| Wreath Arrow + Clusterbloom Arrow        | 148.24% + 65.62% | 183    | 70.12%/s  | 1U  |
+| Wreath Arrow + Clusterbloom Arrow (in E) | 148.24% + 65.62% | 41     | 312.97%/s | 1U  |
 
 </div>
   
@@ -60,11 +60,11 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -91,8 +91,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type    | Skill                       |
 | Duration       | Field: 8s <br/> Effect: 12s |
 | CD             | 12s                         |
-| Poise Damage   | 50                          |
-| Impulse Type   | 2                           |
 
 </div>
 
@@ -113,8 +111,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type    | Burst    | Burst     |
 | Energy Cost    | 40       | -         |
 | Cooldown       | 12s      | -         |
-| Poise Damage   | 30       | 30        |
-| Impulse Type   | 3        | 3         |
 
 </div>
 

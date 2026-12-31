@@ -53,36 +53,34 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Chain_Reaction
 Gradient Detonation ICD is standard in the datamine and on the wiki, KQMsim has none
-Gradient Detonation Stellar-Conduct impulse type is left out: the datamine and wiki have both 3 and Heavy, 100, 600 without saying which hits use which, needs in-game testing
 -->
 
-| String | Talent 9% | GU  | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit  | 99.96%    | 1U  | Standard | 11.00        | 2            |
-| 2-Hit  | 82.11%    | 1U  | Standard | 9.10         | 2            |
-| 3-Hit  | 117.34%   | 1U  | Standard | 12.90        | 2            |
+| String | Talent 9% | GU  | ICD      |
+| :----- | :-------- | :-- | :------- |
+| 1-Hit  | 99.96%    | 1U  | Standard |
+| 2-Hit  | 82.11%    | 1U  | Standard |
+| 3-Hit  | 117.34%   | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String                                      | Talent 9%  | Stamina Cost | GU  | ICD      | Damage Type     | Poise Damage | Impulse Type |
-| :------------------------------------------ | :--------- | :----------- | :-- | :------- | :-------------- | :----------- | :----------- |
-| CA                                          | 232.70%    | 50           | 1U  | None     | Charged         | 80           | 2            |
-| Gradient Detonation                         | 285.60%    | -            | 1U  | Standard | Charged         | 30           | 2            |
-| Gradient Detonation \(per Gradient Beacon\) | 380.80% EM | -            | 0U  | None     | Stellar-Conduct | 40           | ?            |
+| String                                      | Talent 9%  | Stamina Cost | GU  | ICD      | Damage Type     |
+| :------------------------------------------ | :--------- | :----------- | :-- | :------- | :-------------- |
+| CA                                          | 232.70%    | 50           | 1U  | None     | Charged         |
+| Gradient Detonation                         | 285.60%    | -            | 1U  | Standard | Charged         |
+| Gradient Detonation \(per Gradient Beacon\) | 380.80% EM | -            | 0U  | None     | Stellar-Conduct |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -107,8 +105,6 @@ Gradient Detonation Stellar-Conduct impulse type is left out: the datamine and w
 | Damage Type    | Skill               | Skill               |
 | Duration       | Detection Core: 25s | Detection Core: 25s |
 | CD             | 18s                 | 18s                 |
-| Poise Damage   | 75                  | 100                 |
-| Impulse Type   | Light, 100, 600     | Light, 100, 600     |
 
 | Attribute      | Steady State Core | Gradient Beacon Consumption | Core Detonation                |
 | :------------- | :---------------- | :-------------------------- | :----------------------------- |
@@ -117,8 +113,6 @@ Gradient Detonation Stellar-Conduct impulse type is left out: the datamine and w
 | ICD            | Standard          | None                        | None                           |
 | Damage Element | Electro           | Electro                     | Electro                        |
 | Damage Type    | Skill             | Stellar-Conduct             | Stellar-Conduct                |
-| Poise Damage   | 20                | 35                          | 35                             |
-| Impulse Type   | Light, 100, 600   | Heavy, 100, 600             | Heavy, 100, 600                |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -145,8 +139,6 @@ Gradient Detonation Stellar-Conduct impulse type is left out: the datamine and w
 | Damage Type                | Burst                     |
 | Energy Cost                | 60                        |
 | Cooldown                   | 15s                       |
-| Poise Damage               | 150                       |
-| Impulse Type               | Air, 100, 600             |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

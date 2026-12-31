@@ -44,15 +44,14 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1B8aZztSooNweTLe5VXG9KALMEGRn_xJHhAmRoC1v4pc/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Phantom_Feather_Flurry
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 88.20%    | 17     | 311.29%/s | 16.7         | 1            |
-| 2-Hit  | 81.92%    | 19     | 258.69%/s | 15.6         | 1            |
-| 3-Hit  | 54.56% ×2 | 36     | 181.87%/s | 10.35 ×2     | 1            |
-| 4-Hit  | 46.79% ×3 | 73     | 115.37%/s | 8.9 ×3       | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 88.20%    | 17     | 311.29%/s |
+| 2-Hit  | 81.92%    | 19     | 258.69%/s |
+| 3-Hit  | 54.56% ×2 | 36     | 181.87%/s |
+| 4-Hit  | 46.79% ×3 | 73     | 115.37%/s |
 
 </div>
 <div class='talent-columns'>
@@ -60,20 +59,20 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 <!-- Aimed Shot frames are Aimed Shot -> Walk, Aimed Shot -> N1 is not in the sheet -->
 
-| Type                     | Talent 9% | Frames | MV/s      | GU  | ICD  | Poise Damage        | Impulse Type      |
-| :----------------------- | :-------- | :----- | :-------- | :-- | :--- | :------------------ | :---------------- |
-| Aimed Shot               | 80.58%    | 26     | 185.95%/s | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully-Charged Aimed Shot | 210.80%   | 96     | 131.75%/s | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Type                     | Talent 9% | Frames | MV/s      | GU  | ICD  |
+| :----------------------- | :-------- | :----- | :-------- | :-- | :--- |
+| Aimed Shot               | 80.58%    | 26     | 185.95%/s | -   | -    |
+| Fully-Charged Aimed Shot | 210.80%   | 96     | 131.75%/s | 1U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -96,8 +95,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | ICD            | None                        | Standard                     | 1.5s                          | 1.5s/2 Hits                            |
 | Damage Element | Anemo                       | Anemo                        | Anemo                         | Pyro/Hydro/Cryo/Electro                |
 | Damage Type    | Skill \(Nightsoul-aligned\) | Normal \(Nightsoul-aligned\) | Charged \(Nightsoul-aligned\) | Charged \(Nightsoul-aligned\)          |
-| Poise Damage   | 50                          | 20                           | 20                            | 20                                     |
-| Impulse Type   | 2                           | 2                            | 2                             | 2                                      |
 
 | Attribute                   | Nightsoul's Blessing                                                                                                                            |
 | :-------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -129,8 +126,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type    | Burst \(Nightsoul-aligned\)    | Burst \(Nightsoul-aligned\) | Burst \(Nightsoul-aligned\) |
 | Energy Cost    | 60                             | -                           | -                           |
 | Cooldown       | 15s                            | -                           | -                           |
-| Poise Damage   | 100                            | 30                          | 30                          |
-| Impulse Type   | Air, 0, 500                    | 2                           | 2                           |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

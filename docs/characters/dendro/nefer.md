@@ -54,33 +54,32 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames and mv/s are left out: KQMsim does not have this character yet
 everything else is from https://genshin-impact.fandom.com/wiki/Nefer and datamined ability data
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Striking_Serpent
 -->
 
-| String | Talent 9% | GU  | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit  | 64.72%    | 1U  | Standard | 39.40        | 3            |
-| 2-Hit  | 63.86%    | 1U  | Standard | 40.90        | 3            |
-| 3-Hit  | 42.91% ×2 | 1U  | Standard | 26.35 ×2     | 3            |
-| 4-Hit  | 103.69%   | 1U  | Standard | 63.40        | 4            |
+| String | Talent 9% | GU  | ICD      |
+| :----- | :-------- | :-- | :------- |
+| 1-Hit  | 64.72%    | 1U  | Standard |
+| 2-Hit  | 63.86%    | 1U  | Standard |
+| 3-Hit  | 42.91% ×2 | 1U  | Standard |
+| 4-Hit  | 103.69%   | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Stamina Cost                                      | GU  | ICD  | Poise Damage | Impulse Type |
-| :----- | :-------- | :------------------------------------------------ | :-- | :--- | :----------- | :----------- |
-| CA     | 222.50%   | 50 \(25 in Shadow Dance\), 18.15/s while charging | 1U  | None | 100          | 7            |
+| String | Talent 9% | Stamina Cost                                      | GU  | ICD  |
+| :----- | :-------- | :------------------------------------------------ | :-- | :--- |
+| CA     | 222.50%   | 50 \(25 in Shadow Dance\), 18.15/s while charging | 1U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -105,16 +104,14 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type    | Skill                    |
 | Duration       | Shadow Dance: 9s         |
 | CD             | 9s \(2 charges\)         |
-| Poise Damage   | 50                       |
-| Impulse Type   | 3                        |
 
-| Phantasm Performance | Talent 9%               | GU  | ICD              | Damage Type | Poise Damage | Impulse Type  |
-| :------------------- | :---------------------- | :-- | :--------------- | :---------- | :----------- | :------------ |
-| Nefer 1-Hit          | 41.89% ATK + 83.78% EM  | 1U  | Standard, shared | Charged     | 20           | 2             |
-| Nefer 2-Hit          | 54.45% ATK + 108.91% EM | 1U  | Standard, shared | Charged     | 30           | Heavy, 240, 0 |
-| Shades 1-Hit         | 163.20% EM              | 0U  | None             | Lunar-Bloom | 20           | Heavy, 140, 0 |
-| Shades 2-Hit         | 163.20% EM              | 0U  | None             | Lunar-Bloom | 20           | Heavy, 140, 0 |
-| Shades 3-Hit         | 217.60% EM              | 0U  | None             | Lunar-Bloom | 30           | Heavy, 240, 0 |
+| Phantasm Performance | Talent 9%               | GU  | ICD              | Damage Type |
+| :------------------- | :---------------------- | :-- | :--------------- | :---------- |
+| Nefer 1-Hit          | 41.89% ATK + 83.78% EM  | 1U  | Standard, shared | Charged     |
+| Nefer 2-Hit          | 54.45% ATK + 108.91% EM | 1U  | Standard, shared | Charged     |
+| Shades 1-Hit         | 163.20% EM              | 0U  | None             | Lunar-Bloom |
+| Shades 2-Hit         | 163.20% EM              | 0U  | None             | Lunar-Bloom |
+| Shades 3-Hit         | 217.60% EM              | 0U  | None             | Lunar-Bloom |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -141,8 +138,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type                                   | Burst                    | Burst                     |
 | Energy Cost                                   | 60                       | 60                        |
 | Cooldown                                      | 15s                      | 15s                       |
-| Poise Damage                                  | 50                       | 100                       |
-| Impulse Type                                  | Heavy, 400, 0            | Air, 100, 700             |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

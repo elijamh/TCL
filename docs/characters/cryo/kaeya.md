@@ -32,33 +32,33 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 98.75%    | 27     | 219.44%/s | 27.3         | 3            |
-| 2-Hit  | 94.96%    | 27     | 211.02%/s | 23.4         | 3            |
-| 3-Hit  | 119.92%   | 47     | 153.09%/s | 44.1         | 3            |
-| 4-Hit  | 130.19%   | 46     | 169.81%/s | 56.7         | 3            |
-| 5-Hit  | 162.11%   | 74     | 131.44%/s | 110.6        | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 98.75%    | 27     | 219.44%/s |
+| 2-Hit  | 94.96%    | 27     | 211.02%/s |
+| 3-Hit  | 119.92%   | 47     | 153.09%/s |
+| 4-Hit  | 130.19%   | 46     | 169.81%/s |
+| 5-Hit  | 162.11%   | 74     | 131.44%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 <div>
 
-| String         | Talent 9%        | Frames | MV/s      | Poise Damage | Impulse Type |
-| :------------- | :--------------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack | 101.12% + 134.3% | 55     | 256.82%/s | 45 x2        | 2 + 6        |
+| String         | Talent 9%        | Frames | MV/s      |
+| :------------- | :--------------- | :----- | :-------- |
+| Charged Attack | 101.12% + 134.3% | 55     | 256.82%/s |
 
 </div>
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -83,8 +83,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Cryo        |
 | Damage Type       | Skill       |
 | Cooldown          | 6s          |
-| Poise Damage      | 140         |
-| Impulse Type      | 4           |
 
 </div>
 
@@ -100,21 +98,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute           | Burst    |
-| :------------------ | :------- |
-| Skill DMG \(T9%\)   | 131.92%  |
-| GU                  | 1U       |
-| ICD                 | Standard |
-| Snapshot            | Snapshot |
-| Damage Element      | Cryo     |
-| Damage Type         | Burst    |
-| Energy Cost         | 60       |
-| Duration            | 8s       |
-| Cooldown            | 15s      |
-| Cast Poise Damage   | 400      |
-| Cast Impulse Type   | 4        |
-| Icicle Poise Damage | 25       |
-| Icicle Impulse Type | 2        |
+| Attribute         | Burst    |
+| :---------------- | :------- |
+| Skill DMG \(T9%\) | 131.92%  |
+| GU                | 1U       |
+| ICD               | Standard |
+| Snapshot          | Snapshot |
+| Damage Element    | Cryo     |
+| Damage Type       | Burst    |
+| Energy Cost       | 60       |
+| Duration          | 8s       |
+| Cooldown          | 15s      |
 
 </div>
 

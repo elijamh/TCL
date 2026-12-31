@@ -34,31 +34,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 164.79%   | 42     | 235.41%/s | 108.1        | 3            |
-| 2-Hit  | 161%      | 56     | 172.50%/s | 105.57       | 3            |
-| 3-Hit  | 181.54%   | 44     | 247.55%/s | 119.03       | 3            |
-| 4-Hit  | 246.16%   | 111    | 133.06%/s | 161.46       | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 164.79%   | 42     | 235.41%/s |
+| 2-Hit  | 161%      | 56     | 172.50%/s |
+| 3-Hit  | 181.54%   | 44     | 247.55%/s |
+| 4-Hit  | 246.16%   | 111    | 133.06%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String      | Talent 9% | Frames | MV/s     | Poise Damage | Impulse Type |
-| :---------- | :-------- | :----- | :------- | :----------- | :----------- |
-| Slash       | 126.4%    | ?      | ?        | 60           | 3            |
-| Final Slash | 229.1%    | ?      | ?        | 120          | 6            |
+| String      | Talent 9% | Frames | MV/s |
+| :---------- | :-------- | :----- | :--- |
+| Slash       | 126.4%    | ?      | ?    |
+| Final Slash | 229.1%    | ?      | ?    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 164.44%   | 35           | 2            |
-| Low Plunge DMG  | 328.81%   | 150          | 4            |
-| High Plunge DMG | 410.7%    | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 164.44%   |
+| Low Plunge DMG  | 328.81%   |
+| High Plunge DMG | 410.7%    |
 
 </div>
 
@@ -84,8 +84,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Pyro          | Pyro          | Pyro          |
 | Damage Type       | Skill         | Skill         | Skill         |
 | Cooldown          | 10s           | -             | -             |
-| Poise Damage      | 120           | 120           | 120           |
-| Impulse Type      | 4             | 5             | 6             |
 
 </div>
 
@@ -109,20 +107,18 @@ import Skill from '@site/src/components/char/Skill'
 | Infuse GU | 1U    |
 | Duration  | 8s    |
 
-| Attribute         | Slashing DMG                                      | DoT DMG       | Explosion DMG |
-| :---------------- | :------------------------------------------------ | :------------ | :------------ |
-| Skill DMG \(T9%\) | 346.8%                                            | 102%          | 346.8%        |
-| MV/s              | 413.63%/s                                         | -             | -             |
-| GU                | 2U                                                | 2U            | 2U            |
-| ICD               | 5 hits/5s\*                                       | 5 hits/5s\*   | 5 hits/5s\*   |
-| Snapshot          | Dynamic                                           | Snapshot      | Snapshot      |
-| Damage Element    | Pyro                                              | Pyro          | Pyro          |
-| Damage Type       | Burst                                             | Burst         | Burst         |
-| Energy Cost       | 40                                                | -             | -             |
-| Duration          | 12s                                               | -             | -             |
-| CD                | 12s                                               | -             | -             |
-| Poise Damage      | Cast: 400 <br/> 1st Part: 100 <br/> 2nd Part: 100 | 100           | 100           |
-| Impulse Type      | Cast: 3 <br/> 1st Part: 4 <br/> 2nd Part: 5       | Heavy, 900, 0 | 8             |
+| Attribute         | Slashing DMG | DoT DMG     | Explosion DMG |
+| :---------------- | :----------- | :---------- | :------------ |
+| Skill DMG \(T9%\) | 346.8%       | 102%        | 346.8%        |
+| MV/s              | 413.63%/s    | -           | -             |
+| GU                | 2U           | 2U          | 2U            |
+| ICD               | 5 hits/5s\*  | 5 hits/5s\* | 5 hits/5s\*   |
+| Snapshot          | Dynamic      | Snapshot    | Snapshot      |
+| Damage Element    | Pyro         | Pyro        | Pyro          |
+| Damage Type       | Burst        | Burst       | Burst         |
+| Energy Cost       | 40           | -           | -             |
+| Duration          | 12s          | -           | -             |
+| CD                | 12s          | -           | -             |
 
 </div>
 </div>

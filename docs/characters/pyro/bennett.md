@@ -33,31 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 81.84%    | 26     | 188.86%/s | 38.7         | 3            |
-| 2-Hit  | 78.53%    | 23     | 204.86%/s | 37.8         | 3            |
-| 3-Hit  | 100.33%   | 45     | 133.77%/s | 47.7         | 3            |
-| 4-Hit  | 109.65%   | 54     | 121.83%/s | 52.2         | 3            |
-| 5-Hit  | 132.09%   | 72     | 110.08%/s | 62.1         | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 81.84%    | 26     | 188.86%/s |
+| 2-Hit  | 78.53%    | 23     | 204.86%/s |
+| 3-Hit  | 100.33%   | 45     | 133.77%/s |
+| 4-Hit  | 109.65%   | 54     | 121.83%/s |
+| 5-Hit  | 132.09%   | 72     | 110.08%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9%        | Frames | MV/s       | Poise Damage | Impulse Type |
-| :----- | :--------------- | :----- | :--------- | :----------- | :----------- |
-| CA     | 102.7% + 111.55% | 54     | 238.06%/s  | 45 x2        | 2 + 6        |
+| String | Talent 9%        | Frames | MV/s      |
+| :----- | :--------------- | :----- | :-------- |
+| CA     | 102.7% + 111.55% | 54     | 238.06%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -73,19 +73,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute         | Skill Press | Skill Hold \(Level 1\) | Skill Hold \(Level 2\)                                        |
-| :---------------- | :---------- | :--------------------- | :------------------------------------------------------------ |
-| Skill DMG \(T9%\) | 233.92%     | 142.8% + 156.4%        | 149.6% + 163.2% + 224.4%                                      |
-| MV/s \(T9%\)      | 269.91%/s   | 160.29%/s              | 163.61%/s                                                     |
-| Particles         | 2~3 \(3:1\) | 3 \(-\)                | 3 \(-\)                                                       |
-| GU                | 2U          | 2x 1U                  | 3x 1U                                                         |
-| ICD               | None        | None                   | None                                                          |
-| Snapshot          | Dynamic     | Dynamic                | Dynamic                                                       |
-| Damage Element    | Pyro        | Pyro                   | Pyro                                                          |
-| Damage Type       | Skill       | Skill                  | Skill                                                         |
-| CD                | 5s          | 7.5s                   | 10s                                                           |
-| Poise Damage      | 100         | 100 x2                 | Hit: 100 x2 + 250 <br/> Explosion: 250                        |
-| Impulse Type      | 4           | 3 + \(Air, 300, 900\)  | Hit: 3 + \(Air, 300, 900\) + 8 <br/> Explosion: Air, 650, 950 |
+| Attribute         | Skill Press | Skill Hold \(Level 1\) | Skill Hold \(Level 2\)   |
+| :---------------- | :---------- | :--------------------- | :----------------------- |
+| Skill DMG \(T9%\) | 233.92%     | 142.8% + 156.4%        | 149.6% + 163.2% + 224.4% |
+| MV/s \(T9%\)      | 269.91%/s   | 160.29%/s              | 163.61%/s                |
+| Particles         | 2~3 \(3:1\) | 3 \(-\)                | 3 \(-\)                  |
+| GU                | 2U          | 2x 1U                  | 3x 1U                    |
+| ICD               | None        | None                   | None                     |
+| Snapshot          | Dynamic     | Dynamic                | Dynamic                  |
+| Damage Element    | Pyro        | Pyro                   | Pyro                     |
+| Damage Type       | Skill       | Skill                  | Skill                    |
+| CD                | 5s          | 7.5s                   | 10s                      |
 
 </div>
 
@@ -113,8 +111,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type       | Burst    |
 | Energy Cost       | 60       |
 | CD                | 15s      |
-| Poise Damage      | 200      |
-| Impulse Type      | 4        |
 
 </div>
 <div class='talent-columns'>
@@ -202,8 +198,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | Damage Element    | Pyro                                   |
 | Damage Type       | Skill                                  |
 | CD                | 7.5s                                   |
-| Poise Damage      | 100                                    |
-| Impulse Type      | 6                                      |
 
 </TabItem>
 

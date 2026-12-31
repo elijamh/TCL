@@ -49,11 +49,11 @@ import AetherCA from '../_common/aether_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -85,11 +85,11 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={lumine} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -105,21 +105,19 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                           | Torrent Surge, Dewdrop, Spiritbreath Thorn | 
-| :---------------------------------  | :----------------------------------------- |
-| DMG \(T9%\)                         | 321.78%, 55.76%, 55.76%                    |
-| Suffusion DMG Bonus \(T9%\)         | 1.09%  Max HP                              |
-| Suffusion HP Cost                   | 4% Max HP                                  |
-| Particles                           | 3~4 \(2-1\)                                |
-| GU                                  | 1U, 1U, 0U                                 |
-| ICD                                 | None, 1.5s, None                           |
-| Snapshot                            | Dynamic                                    |
-| Damage Element                      | Hydro                                      |
-| Damage Type                         | Skill                                      |
-| CD                                  | 10s <br /> Spiritbreath Thorn Interval: 9s |
-| Duration                            | 6s (maximum)                               |
-| Poise Damage                        | 100, 25, 20                                |
-| Impulse Type                        | 2, 2, 2                                    |
+| Attribute                   | Torrent Surge, Dewdrop, Spiritbreath Thorn |
+| :-------------------------- | :----------------------------------------- |
+| DMG \(T9%\)                 | 321.78%, 55.76%, 55.76%                    |
+| Suffusion DMG Bonus \(T9%\) | 1.09%  Max HP                              |
+| Suffusion HP Cost           | 4% Max HP                                  |
+| Particles                   | 3~4 \(2-1\)                                |
+| GU                          | 1U, 1U, 0U                                 |
+| ICD                         | None, 1.5s, None                           |
+| Snapshot                    | Dynamic                                    |
+| Damage Element              | Hydro                                      |
+| Damage Type                 | Skill                                      |
+| CD                          | 10s <br /> Spiritbreath Thorn Interval: 9s |
+| Duration                    | 6s (maximum)                               |
 
 </div>
 
@@ -138,19 +136,17 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute        | Burst                                                        |
-| :--------------- | :----------------------------------------------------------- |
-| DMG \(T9%\)      | 173.17%                                                      |
-| GU               | 1U                                                           |
-| ICD              | 8s/4 hit                                                     |
-| Snapshot         | Snapshot                                                     |
-| Damage Element   | Hydro                                                        |
-| Damage Type      | Burst                                                        |
-| Energy Cost      | 80                                                           |
-| Duration         | 4s                                                           |
-| Cooldown         | 20s                                                          |
-| Poise Damage     | 40                                                           |
-| Impulse Type     | 2                                                            |
+| Attribute      | Burst    |
+| :------------- | :------- |
+| DMG \(T9%\)    | 173.17%  |
+| GU             | 1U       |
+| ICD            | 8s/4 hit |
+| Snapshot       | Snapshot |
+| Damage Element | Hydro    |
+| Damage Type    | Burst    |
+| Energy Cost    | 80       |
+| Duration       | 4s       |
+| Cooldown       | 20s      |
 
 </div>
 

@@ -33,33 +33,33 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9%           | Frames | MV/s      | Poise Damage | Impulse Type \(no E/with E\) |
-| :-------- | :------------------ | :----- | :-------- | :----------- | :--------------------------- |
-| 1-Hit DMG | 59.94% ×2 (119.88%) | 35     | 205.51%/s | 8.16         | 1 / 2                        |
-| 2-Hit DMG | 115%                | 26     | 265.38%/s | 15.65        | 1 / 2                        |
-| 3-Hit DMG | 149.49%             | 39     | 229.98%/s | 19.98        | 1 / 2                        |
-| 4-Hit DMG | 78.07% ×2 (156.14%) | 44     | 212.92%/s | 10.66        | 1 / 2                        |
-| 5-Hit DMG | 178.04%             | 51     | 209.46%/s | 23.84        | 1 / 2                        |
+| String    | Talent 9%           | Frames | MV/s      |
+| :-------- | :------------------ | :----- | :-------- |
+| 1-Hit DMG | 59.94% ×2 (119.88%) | 35     | 205.51%/s |
+| 2-Hit DMG | 115%                | 26     | 265.38%/s |
+| 3-Hit DMG | 149.49%             | 39     | 229.98%/s |
+| 4-Hit DMG | 78.07% ×2 (156.14%) | 44     | 212.92%/s |
+| 5-Hit DMG | 178.04%             | 51     | 209.46%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String                    | Talent 9% | Frames        | MV/s                            | GU  | Poise Damage        | Impulse Type |
-| :------------------------ | :-------- | :------------ | :------------------------------ | :-- | :------------------ | :----------- |
-| Aimed Shot                | 80.58%    | 26            | 185.95%/s                       | -   | 10 \(Headshot: 30\) | 2            |
-| Charge Level 1            | 210.8%    | 97            | 130.39%/s                       | 1U  | 20 \(Headshot: 60\) | 5            |
-| Kindling Arrows (1, 2, 3) | 27.88%    | 114, 132, 150 | 125.62%/s, 121.16%/s, 117.78%/s | 1U  | 20                  | 2            |
+| String                    | Talent 9% | Frames        | MV/s                            | GU  |
+| :------------------------ | :-------- | :------------ | :------------------------------ | :-- |
+| Aimed Shot                | 80.58%    | 26            | 185.95%/s                       | -   |
+| Charge Level 1            | 210.8%    | 97            | 130.39%/s                       | 1U  |
+| Kindling Arrows (1, 2, 3) | 27.88%    | 114, 132, 150 | 125.62%/s, 121.16%/s, 117.78%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| String          | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.11%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| String          | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.11%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -69,7 +69,6 @@ import Skill from '@site/src/components/char/Skill'
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
 * The auto-aim range for her normals is around 6 abyss tiles (~15.3 meters)
 * After the first 0.7s, Aimed Shot damage and Gauge Unit will drop off 10% for every 0.05s the arrow travels in air \(up to a total of 90%\).
-* Regular Charge Level 2 arrows have Impulse Type 2 and headshots have 5, Poise Damage is the same as Charge Level 1.
 * **Kindling Arrows** last around 2.5 seconds, don't drop off like regular arrows, and have auto lock aiming at a semi wide range.
 * Yoimiya can have all three **Kindling Arrows** up after **Niwabi Fire Dance** ends, so long as the required charging time is met.
 * **Kindling Arrows** are affected by [Amos' Bow](../../equipment/weapons/bows.md#amos-bow)'s passive and reach max stacks at low range.
@@ -93,8 +92,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type               | Normal Attack             |
 | Duration                  | 10s                       |
 | CD                        | 18s                       |
-| Poise Damage              | 60                        |
-| Impulse Type              | 3                         |
 
 </div>
 
@@ -119,19 +116,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute       | Burst         | Aurous Blaze Explosion |
-| :-------------- | :------------ | ---------------------- |
-| Skill DMG (T9%) | 216.24%       | 207.4%                 |
-| GU              | 2U            | 1U                     |
-| ICD             | None          | Standard               |
-| Snapshot?       | Dynamic       | Dynamic                |
-| DMG Element     | Pyro          | Pyro                   |
-| DMG Type        | Burst         | Burst                  |
-| Energy Cost     | 60            | -                      |
-| CD              | 15s           | -                      |
-| Duration        | 10s           | -                      |
-| Poise Damage    | 220           | 60                     |
-| Impulse Type    | Air, 200, 800 | 3                      |
+| Attribute       | Burst   | Aurous Blaze Explosion |
+| :-------------- | :------ | ---------------------- |
+| Skill DMG (T9%) | 216.24% | 207.4%                 |
+| GU              | 2U      | 1U                     |
+| ICD             | None    | Standard               |
+| Snapshot?       | Dynamic | Dynamic                |
+| DMG Element     | Pyro    | Pyro                   |
+| DMG Type        | Burst   | Burst                  |
+| Energy Cost     | 60      | -                      |
+| CD              | 15s     | -                      |
+| Duration        | 10s     | -                      |
 
 </div>
 
@@ -202,10 +197,6 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c6' label='C6'>
 <Constellation char={char} constellation={6} />
-
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 15           | 2            |
 
 **Notes**
 

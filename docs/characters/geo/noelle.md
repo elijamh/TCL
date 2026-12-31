@@ -33,31 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage \(no Q/with Q\) | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :--------------------------- | :----------- |
-| 1-Hit  | 145.36%   | 48     | 181.70%/s | 105.8 / 132.25               | 3            |
-| 2-Hit  | 134.77%   | 56     | 144.40%/s | 98.1 / 122.82                | 3            |
-| 3-Hit  | 158.47%   | 41     | 231.91%/s | 115.34 / 144.87              | 3            |
-| 4-Hit  | 208.4%    | 120    | 104.20%/s | 151.68 / 189.75              | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 145.36%   | 48     | 181.70%/s |
+| 2-Hit  | 134.77%   | 56     | 144.40%/s |
+| 3-Hit  | 158.47%   | 41     | 231.91%/s |
+| 4-Hit  | 208.4%    | 120    | 104.20%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String           | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :--------------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG     | 93.22%    | ?      | ?    | 60           | 3            |
-| Final Attack DMG | 166.22%   | ?      | ?    | 120          | 6            |
+| String           | Talent 9% | Frames | MV/s |
+| :--------------- | :-------- | :----- | :--- |
+| Spinning DMG     | 93.22%    | ?      | ?    |
+| Final Attack DMG | 166.22%   | ?      | ?    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -85,8 +85,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type       | Skill    |
 | Duration          | 12s      |
 | CD                | 24s      |
-| Poise Damage      | 100      |
-| Impulse Type      | 3        |
 
 | Attribute               | Shield           |
 | :---------------------- | :--------------- |
@@ -124,8 +122,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type     | Burst    |
 | Duration        | 15s      |
 | CD              | 15s      |
-| Poise Damage    | 150      |
-| Impulse Type    | 4        |
 
 </div>
 

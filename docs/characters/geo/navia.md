@@ -37,12 +37,12 @@ import Skill from '@site/src/components/char/Skill'
 
 
 
-| String | Talent 9% | Frames  | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :------ | :--- | :----------- | :----------- |
-| 1-Hit  |   171.81  |   23    |      |     129.8    |       3      |
-| 2-Hit  |   158.93  |   22    |      |     120.1    |   Air, 400, 0|
-| 3-Hit  |   64.09x3 | 31-39-48|      |     50.5x3   |     1-1-1    |
-| 4-Hit  |   245.14  |   41    |      |     185.9    | Air, 120, 480|
+| String | Talent 9% | Frames   | MV/s |
+| :----- | :-------- | :------- | :--- |
+| 1-Hit  | 171.81    | 23       |      |
+| 2-Hit  | 158.93    | 22       |      |
+| 3-Hit  | 64.09x3   | 31-39-48 |      |
+| 4-Hit  | 245.14    | 41       |      |
 
 
 </div>
@@ -50,10 +50,10 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
 
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |   114.87  |        |      | 60           | 3            |
-| Final DMG    |   207.77  |        |      | 120          | 6            |
+| String       | Talent 9% | Frames | MV/s |
+| :----------- | :-------- | :----- | :--- |
+| Spinning DMG | 114.87    |        |      |
+| Final DMG    | 207.77    |        |      |
 
 
 </div>
@@ -61,11 +61,11 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |   137.03  |     35       |      2       |
-| Low Plunge DMG  |   274.01  |     150      |      4       |
-| High Plunge DMG |   342.25  |     200      |      7       |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03    |
+| Low Plunge DMG  | 274.01    |
+| High Plunge DMG | 342.25    |
 
 
 </div>
@@ -83,19 +83,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='e' />
 
 
-| Attribute      | Tap       | Hold       |
+| Attribute | Tap | Hold |
 | :------------- | :-------- | :--------- |
-| DMG \(T9%\)    |   671.68*5 | 671.68*11  |
-| Particles      |   3~4 \(1:1\) |  3~4 \(1:1\)  |
-| GU             |   1     |     1      |
-| ICD            |   None   |    None    |
-| Snapshot       |   Dynamic|  Dynamic   |
-| Damage Element |   Geo    |    Geo     |
-| Damage Type    |   Skill  |   Skill    |
-| Duration       |           |            |
-| CD             |   9s     |     9s     |
-| Poise Damage   |   150     |     150    |
-| Impulse Type   |   3     |      3     |
+| DMG \(T9%\) | 671.68*5 | 671.68*11 |
+| Particles | 3~4 \(1:1\) | 3~4 \(1:1\) |
+| GU | 1 | 1 |
+| ICD | None | None |
+| Snapshot | Dynamic | Dynamic |
+| Damage Element | Geo | Geo |
+| Damage Type | Skill | Skill |
+| Duration |  |  |
+| CD | 9s | 9s |
 
 
 </div>
@@ -112,19 +110,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='q'/>
 
 
-| Attribute         | Primary   | Cannon Fire Support |
+| Attribute | Primary | Cannon Fire Support |
 | :---------------- | :-------- | :-------- |
-| DMG \(T9%\)       |     127.84      |    73.36       |
-| GU                |     2U      |     1U      |
-| ICD               |     No ICD     |     12s/3 Hits      |
-| Snapshot          |     -      |     Dynamic      |
-| Damage Element    |     Geo      |     Geo      |
-| Damage Type       |     Burst      |     Burst      |
-| Energy Cost       |     60      |           |
-| Duration          |     12s       |         |
-| Cooldown          |     15s       |          |
-| Poise Damage      |     100      |     50      |
-| Impulse Type      |     4      |     1      |
+| DMG \(T9%\) | 127.84 | 73.36 |
+| GU | 2U | 1U |
+| ICD | No ICD | 12s/3 Hits |
+| Snapshot | - | Dynamic |
+| Damage Element | Geo | Geo |
+| Damage Type | Burst | Burst |
+| Energy Cost | 60 |  |
+| Duration | 12s |  |
+| Cooldown | 15s |  |
 -->
 
 </div>

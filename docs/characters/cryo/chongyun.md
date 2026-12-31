@@ -33,32 +33,32 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 128.61%   | 40     | 192.92%/s | 105          | 3            |
-| 2-Hit  | 115.97%   | 46     | 151.27%/s | 95           | 3            |
-| 3-Hit  | 147.57%   | 69     | 128.32%/s | 121          | 3            |
-| 4-Hit  | 185.97%   | 113    | 98.75%/s  | 152          | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 128.61%   | 40     | 192.92%/s |
+| 2-Hit  | 115.97%   | 46     | 151.27%/s |
+| 3-Hit  | 147.57%   | 69     | 128.32%/s |
+| 4-Hit  | 185.97%   | 113    | 98.75%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type         | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Spinning DMG | 103.41%   | ?      | ?         | 60           | 3            |
-| Final DMG    | 186.99%   | ?      | ?         | 120          | 6            |
-| Stamina Cost | 40/s      | -      | -         | -            | -            |
+| Type         | Talent 9% | Frames | MV/s |
+| :----------- | :-------- | :----- | :--- |
+| Spinning DMG | 103.41%   | ?      | ?    |
+| Final DMG    | 186.99%   | ?      | ?    |
+| Stamina Cost | 40/s      | -      | -    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -74,22 +74,20 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute         | Skill       |
-| :---------------- | :---------- |
-| Skill DMG \(T9%\) | 292.47%     |
-| MV/s \(T9%\)      | 307.86%/s   |
-| Cast GU           | 2U          |
-| Infused Attack GU | 1U          |
-| Particles         | 4 \(-\)     |
-| ICD               | None        |
-| Snapshot          | Snapshot    |
-| Damage Element    | Cryo        |
-| Damage Type       | Skill       |
-| Infusion Duration | 2.8s        |
-| Field Duration    | 10s         |
-| CD                | 15s         |
-| Poise Damage      | 150         |
-| Impulse Type      | Air, 0, 600 |
+| Attribute         | Skill     |
+| :---------------- | :-------- |
+| Skill DMG \(T9%\) | 292.47%   |
+| MV/s \(T9%\)      | 307.86%/s |
+| Cast GU           | 2U        |
+| Infused Attack GU | 1U        |
+| Particles         | 4 \(-\)   |
+| ICD               | None      |
+| Snapshot          | Snapshot  |
+| Damage Element    | Cryo      |
+| Damage Type       | Skill     |
+| Infusion Duration | 2.8s      |
+| Field Duration    | 10s       |
+| CD                | 15s       |
 
 </div>
 
@@ -116,8 +114,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type       | Burst        |
 | Energy Cost       | 40           |
 | CD                | 12s          |
-| Poise Damage      | 100          |
-| Impulse Type      | Air, 0, 600  |
 
 </div>
 
@@ -150,10 +146,6 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value="a4" label="Ascension 4">
 <Passive char={char} passive={1} />
-
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 100          | Air, 0, 600  |
 
 **Notes**
 
@@ -199,10 +191,6 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c6' label='C6'>
 <Constellation char={char} constellation={6} />
-
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 100          | Air, 0, 600  |
 
 **Notes**
 

@@ -32,30 +32,30 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 68.52%    | 30     | 137.04%/s | 7.56         | 2            |
-| 2-Hit  | 62.86%    | 22     | 171.44%/s | 6.93         | 2            |
-| 3-Hit  | 77.99%    | 38     | 123.14%/s | 8.60         | 2            |
-| 4-Hit  | 99.29%    | 71     | 83.91%/s  | 10.95        | 3            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 68.52%    | 30     | 137.04%/s |
+| 2-Hit  | 62.86%    | 22     | 171.44%/s |
+| 3-Hit  | 77.99%    | 38     | 123.14%/s |
+| 4-Hit  | 99.29%    | 71     | 83.91%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| CA     | 224.4%    | 65     | 207.14%/s | 80           | 5            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 224.4%    | 65     | 207.14%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -83,8 +83,6 @@ import Skill from '@site/src/components/char/Skill'
 | Tick Rate      | -       | -       | 2.5s                     |
 | Duration       | -       | -       | 25                       |
 | CD             | 5       | 6       | -                        |
-| Poise Damage   | 75      | 100     | 30                       |
-| Impulse Type   | 2       | 2       | 2                        |
 
 </div>
 
@@ -247,8 +245,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | ICD            | Standard        |
 | Damage Element | Dendro          |
 | Damage Type    | Skill           |
-| Poise Damage   | 30              |
-| Impulse Type   | 2               |
 
 **Notes**
 

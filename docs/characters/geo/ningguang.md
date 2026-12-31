@@ -33,28 +33,28 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String        | Talent 9% | GU  | Poise Damage | Impulse Type |
-| :------------ | :-------- | :-- | :----------- | :----------- |
-| Normal Attack | 47.6% x 2 | 1U  | 45           | 2            |
+| String        | Talent 9% | GU  |
+| :------------ | :-------- | :-- |
+| Normal Attack | 47.6% x 2 | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String             | Talent 9% | GU  | Poise Damage | Impulse Type |
-| :----------------- | :-------- | :-- | :----------- | :----------- |
-| Charged Attack DMG | 295.94%   | 1U  | 45           | 2            |
-| Star Jade DMG      | 84.32%    | 1U  | 45           | 2            |
+| String             | Talent 9% | GU  |
+| :----------------- | :-------- | :-- |
+| Charged Attack DMG | 295.94%   | 1U  |
+| Star Jade DMG      | 84.32%    | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | GU  | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :-- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | -   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 1U  | 50           | 3            |
-| High Plunge DMG | 260.76%   | 1U  | 100          | 4            |
+| Type            | Talent 9% | GU  |
+| :-------------- | :-------- | :-- |
+| Plunge DMG      | 104.41%   | -   |
+| Low Plunge DMG  | 208.77%   | 1U  |
+| High Plunge DMG | 260.76%   | 1U  |
 
 </div>
 
@@ -91,8 +91,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Geo         |
 | Damage Type       | Skill       |
 | CD                | 12s         |
-| Poise Damage      | 133.2       |
-| Impulse Type      | 5           |
 
 </div>
 
@@ -123,8 +121,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type         | Burst    |
 | Energy Cost         | 40       |
 | CD                  | 12s      |
-| Poise Damage        | 30       |
-| Impulse Type        | 5        |
 
 </div>
 

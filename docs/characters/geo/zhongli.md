@@ -33,37 +33,35 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%          | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :----------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 56.53%             | 24     | 141.33%/s | 33.76        | 3 / 4\*      |
-| 2-Hit  | 57.23%             | 19     | 180.73%/s | 34.32        | 3            |
-| 3-Hit  | 70.87%             | 25     | 170.09%/s | 42           | 3            |
-| 4-Hit  | 78.89%             | 40     | 118.34%/s | 45.92        | 4            |
-| 5-Hit  | 19.75% x 4 \(79%\) | 31     | 152.90%/s | 11.52 x4     | 2 x4         |
-| 6-Hit  | 100.12%            | 60     | 100.12%/s | 61.52        | 6            |
+| String | Talent 9%          | Frames | MV/s      |
+| :----- | :----------------- | :----- | :-------- |
+| 1-Hit  | 56.53%             | 24     | 141.33%/s |
+| 2-Hit  | 57.23%             | 19     | 180.73%/s |
+| 3-Hit  | 70.87%             | 25     | 170.09%/s |
+| 4-Hit  | 78.89%             | 40     | 118.34%/s |
+| 5-Hit  | 19.75% x 4 \(79%\) | 31     | 152.90%/s |
+| 6-Hit  | 100.12%            | 60     | 100.12%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String         | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :------------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack | 203.98%   | 55     | 222.52%/s | 103.28       | Air, 0, 450  |
-| N1C            | 260.51%   | 91     | 171.76%/s | -            | -            |
+| String         | Talent 9% | Frames | MV/s      |
+| :------------- | :-------- | :----- | :-------- |
+| Charged Attack | 203.98%   | 55     | 222.52%/s |
+| N1C            | 260.51%   | 91     | 171.76%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
-
-\* If the target is more than 2 meters away.
 
 **Notes**
 
@@ -99,8 +97,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type       | Skill       | Skill         | Skill    |
 | Duration          | 30s         | -             | 20s      |
 | CD                | 4s          | -             | 12s      |
-| Poise Damage      | 200         | 0             | 142.9    |
-| Impulse Type      | 4           | 1             | 4        |
 
 </div>
 <div class='talent-columns'>
@@ -151,19 +147,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute              | Burst                               |
-| :--------------------- | :---------------------------------- |
-| Skill DMG \(T9%\)      | 834.68%                             |
-| Petrification Duration | 3.9s                                |
-| GU                     | 4U                                  |
-| ICD                    | Standard                            |
-| Snapshot               | Dynamic                             |
-| Damage Element         | Geo                                 |
-| Damage Type            | Burst                               |
-| Energy Cost            | 40                                  |
-| CD                     | 12s                                 |
-| Poise Damage           | Cast: 400 <br/> Burst: 500          |
-| Impulse Type           | Cast: Heavy, 1200, 0 <br/> Burst: 2 |
+| Attribute              | Burst    |
+| :--------------------- | :------- |
+| Skill DMG \(T9%\)      | 834.68%  |
+| Petrification Duration | 3.9s     |
+| GU                     | 4U       |
+| ICD                    | Standard |
+| Snapshot               | Dynamic  |
+| Damage Element         | Geo      |
+| Damage Type            | Burst    |
+| Energy Cost            | 40       |
+| CD                     | 12s      |
 
 </div>
 

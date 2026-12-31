@@ -28,31 +28,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%  | Frames | MV/s      | Poise Damage | Impulse Type          |
-| :----- | :--------- | :----- | :-------- | :----------- | :-------------------- |
-| 1-Hit  | 132.72%    | 46     | 173.11%/s | 80.5         | 3                     |
-| 2-Hit  | 131.14%    | 58     | 135.66%/s | 79.35        | 3                     |
-| 3-Hit  | 79.79% x 2 | 61     | 156.96%/s | 48.3 x2      | 3 + \(Heavy, 500, 0\) |
-| 4-Hit  | 180.28%    | 80     | 135.21%/s | 109.71       | 5                     |
+| String | Talent 9%  | Frames | MV/s      |
+| :----- | :--------- | :----- | :-------- |
+| 1-Hit  | 132.72%    | 46     | 173.11%/s |
+| 2-Hit  | 131.14%    | 58     | 135.66%/s |
+| 3-Hit  | 79.79% x 2 | 61     | 156.96%/s |
+| 4-Hit  | 180.28%    | 80     | 135.21%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String    | Talent 9%   | Frames | MV/s | Poise Damage | Impulse Type |
-| :-------- | :---------- | :----- | :--- | :----------- | :----------- |
-| Spin      | 114.91% x 9 | ?      | ?    | 60           | 3            |
-| Final Hit | 207.77%     | ?      | ?    | 120          | 6            |
+| String    | Talent 9%   | Frames | MV/s |
+| :-------- | :---------- | :----- | :--- |
+| Spin      | 114.91% x 9 | ?      | ?    |
+| Final Hit | 207.77%     | ?      | ?    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -83,8 +83,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type                                  | Skill    | Skill                                    |
 | Max Duration                                 | -        | 10s                                      |
 | CD                                           | 6s       | 6s~11s                                   |
-| Poise Damage                                 | 120      | Windwheel: 25 <br/> Whirlwind Kick: 200  |
-| Impulse Type                                 | 3        | Windwheel: 2 <br/> Whirlwind Kick: 3     |
 
 </div>
 
@@ -121,8 +119,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type                      | Burst         |
 | Energy Cost                      | 80            |
 | CD                               | 20s           |
-| Poise Damage                     | 200           |
-| Impulse Type                     | 3             |
 
 </div>
 
@@ -136,8 +132,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element                   | Anemo                      |
 | Damage Type                      | Elemental Burst            |
 | Duration                         | 12s                        |
-| Poise Damage                     | 50                         |
-| Impulse Type                     | 3                          |
 
 **Notes**
 

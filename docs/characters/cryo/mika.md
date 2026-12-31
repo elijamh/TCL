@@ -39,17 +39,16 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
 -->
 
 
-| String | Talent 9%   | Frames | MV/s       | Poise Damage   | Impulse Type |
-| :----- | :---------- | :----- | :--------- | :------------- | :----------- |
-| 1-Hit  |   79.48%    |   24   | 198.7%/s   |  40.245        |      3       |
-| 2-Hit  |   76.25%	   |   25   | 183%/s     |  38.606        |      3       |
-| 3-Hit  |  100.13%    |   36   | 166.88%/s  |  50.701        |      4       |
-| 4-Hit  |  50.73% x2  |   40   | 152.19%/s  |  25.68 x2      |     1 x2     |
-| 5-Hit  |  130.21%    |   78   | 100.16%/s  |  65.93         |      5       |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 79.48%    | 24     | 198.7%/s  |
+| 2-Hit  | 76.25%    | 25     | 183%/s    |
+| 3-Hit  | 100.13%   | 36     | 166.88%/s |
+| 4-Hit  | 50.73% x2 | 40     | 152.19%/s |
+| 5-Hit  | 130.21%   | 78     | 100.16%/s |
 
 
 </div>
@@ -57,9 +56,9 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
 
-| String | Talent 9%  | Frames | MV/s         | Poise Damage | Impulse Type |
-| :----- | :--------- | :----- | :----------- | :----------- | :----------- |
-| CA     |   207.14%  |   67   |  185.5%/s    |     120      |       5      |
+| String | Talent 9% | Frames | MV/s     |
+| :----- | :-------- | :----- | :------- |
+| CA     | 207.14%   | 67     | 185.5%/s |
 
 
 </div>
@@ -67,11 +66,11 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |  117.46%  |      25      |      2       |
-| Low Plunge DMG  |  234.86%  |      100     |      4       |
-| High Plunge DMG |  293.36%  |      150     |      7       |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 
 </div>
@@ -88,19 +87,17 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 <Skill char={char} skill='e' />
 
 
-| Attribute           | Tap                         | Hold                                                                     |
-| :------------------ | :-------------------------- | :----------------------------------------------------------------------- |
-| DMG \(T9%\)         |  Flowfrost Arrow: 114.24%   |    Rimestar Flare: 142.8% <br/> Rimestar Shard: 42.84%                   |
-| Particles           |     4 \(-\)                 |    4 \(-\)                                                               |   
-| GU                  |     1                       |    1                                                                     |
-| ICD                 |    None                     |    Rimestar Flare: 3-hit / 2.5s <br/> Rimestar Shard: 3-hit / 2.5s       |
-| Snapshot            |    Dynamic                  |    Snapshot                                                              |
-| Damage Element      |    Cryo                     |    Cryo                                                                  |
-| Damage Type         |                             |    Skill                                                                 |
-| Duration (Soulwind) |     12s                     |    12s                                                                   |
-| CD                  |     15s                     |    15s                                                                   |
-| Poise Damage        |     100                     |    Rimestar Flare: 100 <br/> Rimestar Shard: 50                          |
-| Impulse Type        |     3                       |    Rimestar Flare: 2 <br/> Rimestar Shard: 2                             |
+| Attribute           | Tap                      | Hold                                                            |
+| :------------------ | :----------------------- | :-------------------------------------------------------------- |
+| DMG \(T9%\)         | Flowfrost Arrow: 114.24% | Rimestar Flare: 142.8% <br/> Rimestar Shard: 42.84%             |
+| Particles           | 4 \(-\)                  | 4 \(-\)                                                         |
+| GU                  | 1                        | 1                                                               |
+| ICD                 | None                     | Rimestar Flare: 3-hit / 2.5s <br/> Rimestar Shard: 3-hit / 2.5s |
+| Snapshot            | Dynamic                  | Snapshot                                                        |
+| Damage Element      | Cryo                     | Cryo                                                            |
+| Damage Type         |                          | Skill                                                           |
+| Duration (Soulwind) | 12s                      | 12s                                                             |
+| CD                  | 15s                      | 15s                                                             |
 
 
 </div>

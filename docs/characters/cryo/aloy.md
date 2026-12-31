@@ -32,31 +32,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
-| :-------- | :-------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit DMG | 35.52% + 39.96% | 31     | 146.09%/s | 7.65 x2      | 1 x2         |
-| 2-Hit DMG | 72.52%          | 28     | 155.40%/s | 14.7         | 1            |
-| 3-Hit DMG | 88.8%           | 38     | 140.21%/s | 18           | 1            |
-| 4-Hit DMG | 110.41%         | 61     | 108.60%/s | 22.38        | 1            |
+| String    | Talent 9%       | Frames | MV/s      |
+| :-------- | :-------------- | :----- | :-------- |
+| 1-Hit DMG | 35.52% + 39.96% | 31     | 146.09%/s |
+| 2-Hit DMG | 72.52%          | 28     | 155.40%/s |
+| 3-Hit DMG | 88.8%           | 38     | 140.21%/s |
+| 4-Hit DMG | 110.41%         | 61     | 108.60%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type          | Talent 9% | Frames | MV/s      | GU  | Poise Damage        | Impulse Type |
-| :------------ | :-------- | :----- | :-------- | :-- | :------------------ | :----------- |
-| Aimed Shot    | 80.58%    | 25     | 193.39%/s | -   | 10 \(Headshot: 30\) | 2            |
-| Fully Charged | 210.8%    | 96     | 131.75%/s | 1U  | 20 \(Headshot: 60\) | 5            |
+| Type          | Talent 9% | Frames | MV/s      | GU  |
+| :------------ | :-------- | :----- | :-------- | :-- |
+| Aimed Shot    | 80.58%    | 25     | 193.39%/s | -   |
+| Fully Charged | 210.8%    | 96     | 131.75%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -64,7 +64,6 @@ import Skill from '@site/src/components/char/Skill'
 
 * Charged Attack frame counts are done using by holding and releasing the Normal Attack button.
 * MV/s are calculated using the shortest possible frames without any animation cancels, for different cancels see [below](#frames).
-* Both Poise Damage and Impulse Type are the same for regular Normal Attacks and Normal Attacks during **Rushing Ice** state.
 * After the first 0.7s, Aimed Shot damage and Gauge Unit will drop off 10% for every 0.05s the arrow travels in air \(up to a total of 90%\).
 
 </TabItem>
@@ -85,8 +84,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Cryo        | Cryo                |
 | Damage Type       | Skill       | Skill               |
 | CD                | 20s         | -                   |
-| Poise Damage      | 120         | 30                  |
-| Impulse Type      | 2           | 3                   |
 
 </div>
 
@@ -125,8 +122,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type       | Burst    |
 | Energy Cost       | 40       |
 | CD                | 12s      |
-| Poise Damage      | 200      |
-| Impulse Type      | 3        |
 
 </div>
 

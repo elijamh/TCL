@@ -38,30 +38,30 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 68.5%     | 17     | 241.76%   | 7.6          | 2            |
-| 2-Hit  | 66.1%     | 24     | 166.25%   | 7.3          | 2            |
-| 3-Hit  | 83.1%     | 40     | 124.65%   | 9.2          | 2            |
-| 4-Hit  | 110.4%    | 93     | 71.23%    | 12.2         | 3            |
+| String | Talent 9% | Frames | MV/s    |
+| :----- | :-------- | :----- | :------ |
+| 1-Hit  | 68.5%     | 17     | 241.76% |
+| 2-Hit  | 66.1%     | 24     | 166.25% |
+| 3-Hit  | 83.1%     | 40     | 124.65% |
+| 4-Hit  | 110.4%    | 93     | 71.23%  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     | 209.3%    | 56     | 224.25% | 90        | 4            |
+| String | Talent 9% | Frames | MV/s    |
+| :----- | :-------- | :----- | :------ |
+| CA     | 209.3%    | 56     | 224.25% |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -80,23 +80,21 @@ import Skill from '@site/src/components/char/Skill'
 
 <div>
 
-| Attribute      | Skyladder | Driftcloud Wave |
+| Attribute | Skyladder | Driftcloud Wave |
 | :------------- | :-------- | :-------- |
-| DMG \(T9%\)    | 42.16%    |           |
-| Particles      | -         | 5         |
-| GU             | 0U        | 1U        |
-| ICD            | None      | None      |
-| Damage Element | Anemo     | Anemo     |
-| Damage Type    | Skill     | Plunge    |
-| CD             | 12s/9s    |           |
-| Poise Damage   | 30        |           |
-| Impulse Type   | 3         |           |
+| DMG \(T9%\) | 42.16% |  |
+| Particles | - | 5 |
+| GU | 0U | 1U |
+| ICD | None | None |
+| Damage Element | Anemo | Anemo |
+| Damage Type | Skill | Plunge |
+| CD | 12s/9s |  |
 
-| Driftcloud Wave | DMG (T9%) | Poise Damage | Impulse Type  |
-| :-------------- | :-------- | :----------- | :------------ |
-| Level 1         | 197.2%    | 75           | 3             |
-| Level 2         | 251.6%    | 75           | Air, 0, 600   |
-| Level 3         | 573.9%    | 150          | Air, 100, 800 |
+| Driftcloud Wave | DMG (T9%) |
+| :-------------- | :-------- |
+| Level 1         | 197.2%    |
+| Level 2         | 251.6%    |
+| Level 3         | 573.9%    |
 
 </div>
 
@@ -119,22 +117,20 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='q'/>
 
 
-| Attribute         |           |
+| Attribute |  |
 | :---------------- | :-------- |
-| DMG \(T9%\)       | 194.4%    |
-| Starwicker  DMG (T9%) | 66.64%|
-| Healing (T9%)      | 156.67% ATK + 1175 |
+| DMG \(T9%\) | 194.4% |
+| Starwicker  DMG (T9%) | 66.64% |
+| Healing (T9%) | 156.67% ATK + 1175 |
 | Continuous Healing (T9%) | 73.11% ATK + 548 |
-| GU                | 1U        |
-| ICD               | Standard (Starwicker) |
-| Snapshot          | No (DMG and heal) |
-| Damage Element    | Anemo     |
-| Damage Type       | Burst     |
-| Energy Cost       | 70        |
-| Duration          | 16s       |
-| Cooldown          | 18s       |
-| Poise Damage      | 100 / 50    |
-| Impulse Type      | Air, 50, 800 / 100 |
+| GU | 1U |
+| ICD | Standard (Starwicker) |
+| Snapshot | No (DMG and heal) |
+| Damage Element | Anemo |
+| Damage Type | Burst |
+| Energy Cost | 70 |
+| Duration | 16s |
+| Cooldown | 18s |
 
 
 </div>

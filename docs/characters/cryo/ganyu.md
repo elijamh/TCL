@@ -32,34 +32,34 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-hit  | 58.3%     | 19     | 184.11%/s | 11.07        | 1            |
-| 2-Hit  | 65.41%    | 27     | 145.36%/s | 12.42        | 1            |
-| 3-Hit  | 83.58%    | 38     | 131.97%/s | 15.87        | 1            |
-| 4-Hit  | 83.58%    | 37     | 135.54%/s | 15.87        | 1            |
-| 5-Hit  | 88.64%    | 28     | 189.94%/s | 16.83        | 1            |
-| 6-Hit  | 105.86%   | 59     | 107.65%/s | 20.1         | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-hit  | 58.3%     | 19     | 184.11%/s |
+| 2-Hit  | 65.41%    | 27     | 145.36%/s |
+| 3-Hit  | 83.58%    | 38     | 131.97%/s |
+| 4-Hit  | 83.58%    | 37     | 135.54%/s |
+| 5-Hit  | 88.64%    | 28     | 189.94%/s |
+| 6-Hit  | 105.86%   | 59     | 107.65%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type                     | Talent 9% | Frames | MV/s      | GU  | Poise Damage             | Impulse Type          |
-| :----------------------- | :-------- | :----- | :-------- | :-- | :----------------------- | :-------------------- |
-| Aimed Shot               | 80.58%    | 25     | 193.39%/s | -   | 10 \(Headshot: 30\)      | 2                     |
-| Charge Level 1           | 210.8%    | 85     | 148.80%/s | 1U  | 20 \(Headshot: 60\)      | 5                     |
-| Frostflake Arrow + Bloom | 217.6%    | 113    | 311.96%/s | 1U  | 20 \(Headshot: 60\) + 40 | 2 \(Headshot: 5\) + 1 |
+| Type                     | Talent 9% | Frames | MV/s      | GU  |
+| :----------------------- | :-------- | :----- | :-------- | :-- |
+| Aimed Shot               | 80.58%    | 25     | 193.39%/s | -   |
+| Charge Level 1           | 210.8%    | 85     | 148.80%/s | 1U  |
+| Frostflake Arrow + Bloom | 217.6%    | 113    | 311.96%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -82,21 +82,19 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                      | Skill                      |
-| :----------------------------- | :------------------------- |
-| Skill DMG \(T9%\)              | 224.4% \* 2                |
-| Inherited HP                   | 204% max HP                |
-| Cast Particles                 | 2                          |
-| Expiration/Destroyed Particles | 2                          |
-| GU                             | 1U                         |
-| ICD                            | None                       |
-| Snapshot                       | Snapshot                   |
-| Damage Element                 | Cryo                       |
-| Damage Type                    | Skill                      |
-| Duration                       | 6s                         |
-| CD                             | 10s                        |
-| Poise Damage                   | 80                         |
-| Impulse Type                   | Cast: 3 <br/> Explosion: 4 |
+| Attribute                      | Skill       |
+| :----------------------------- | :---------- |
+| Skill DMG \(T9%\)              | 224.4% \* 2 |
+| Inherited HP                   | 204% max HP |
+| Cast Particles                 | 2           |
+| Expiration/Destroyed Particles | 2           |
+| GU                             | 1U          |
+| ICD                            | None        |
+| Snapshot                       | Snapshot    |
+| Damage Element                 | Cryo        |
+| Damage Type                    | Skill       |
+| Duration                       | 6s          |
+| CD                             | 10s         |
 
 </div>
 
@@ -114,21 +112,18 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute              | Ice Shard       |
-| :--------------------- | :-------------- |
-| Skill DMG \(T9%\)      | 119.46% \* 50   |
-| GU                     | 1U              |
-| ICD                    | Standard        |
-| Snapshot               | Snapshot        |
-| Damage Element         | Cryo            |
-| Damage Type            | Elemental Burst |
-| Energy Cost            | 60              |
-| Duration               | 15s             |
-| CD                     | 15s             |
-| Cast Poise Damage      | 400             |
-| Cast Impulse Type      | Heavy, 1200, 0  |
-| Ice Shard Poise Damage | 60              |
-| Ice Shard Type         | 2               |
+| Attribute         | Ice Shard       |
+| :---------------- | :-------------- |
+| Skill DMG \(T9%\) | 119.46% \* 50   |
+| GU                | 1U              |
+| ICD               | Standard        |
+| Snapshot          | Snapshot        |
+| Damage Element    | Cryo            |
+| Damage Type       | Elemental Burst |
+| Energy Cost       | 60              |
+| Duration          | 15s             |
+| CD                | 15s             |
+| Ice Shard Type    | 2               |
 
 </div>
 

@@ -33,31 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%   | Frames   | MV/s      | Poise Damage | Impulse Type |
-| :----- | :---------- | :------- | :-------- | :----------- | :----------- |
-| 1-Hit  | 97.6%       | 31       | 188.9%/s  | 49.42        | 3            |
-| 2-Hit  | 90.6%       | 34       | 159.9%/s  | 45.87        | 3            |
-| 3-Hit  | 50.8%+59.6% | 41       | 161.6%/s  | 25.72 + 30.18| 2, 3         |
-| 4-Hit  | 141.9%      | 64       | 133.0%/s  | 71.87        | 6            |
+| String | Talent 9%   | Frames | MV/s     |
+| :----- | :---------- | :----- | :------- |
+| 1-Hit  | 97.6%       | 31     | 188.9%/s |
+| 2-Hit  | 90.6%       | 34     | 159.9%/s |
+| 3-Hit  | 50.8%+59.6% | 41     | 161.6%/s |
+| 4-Hit  | 141.9%      | 64     | 133.0%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s       | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--------- | :----------- | :----------- |
-| CA     | 223.6%    | 58     | 231.3%/s   | 120          | 5            |
-| N1C    | 321.2%    | 93     | 207.2%/s   | -            | -            |
+| String | Talent 9% | Frames | MV/s     |
+| :----- | :-------- | :----- | :------- |
+| CA     | 223.6%    | 58     | 231.3%/s |
+| N1C    | 321.2%    | 93     | 207.2%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.5%    | 25           | 2            |
-| Low Plunge DMG  | 235%      | 100          | 4            |
-| High Plunge DMG | 293%      | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.5%    |
+| Low Plunge DMG  | 235%      |
+| High Plunge DMG | 293%      |
 
 </div>
 
@@ -83,13 +83,11 @@ import Skill from '@site/src/components/char/Skill'
 | CD             | 15s       |
 | Surging Blade CD | 10s     |
 
-| Attribute    | Press  | Hold   | Overcharged Ball | Surging Blade |
-| :----------- | :----- | :----- | :--------------- | :------------ |
-| DMG \(T9%\)  | 195.8% | 293.8% | 480.1%           | 48.9%         |
-| ICD          | None   | None   | None             | None          |
-| GU           | 1U     | 1U     | 1U               | 0U            |
-| Poise Damage | 50     | 75     | 125              | 20            |
-| Impulse type | 3      | 3      | 5                | 2             |
+| Attribute   | Press  | Hold   | Overcharged Ball | Surging Blade |
+| :---------- | :----- | :----- | :--------------- | :------------ |
+| DMG \(T9%\) | 195.8% | 293.8% | 480.1%           | 48.9%         |
+| ICD         | None   | None   | None             | None          |
+| GU          | 1U     | 1U     | 1U               | 0U            |
 
 </div>
 
@@ -108,18 +106,16 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute         | Primary   | Secondary     |
-| :---------------- | :-------- | :--------     |
-| DMG \(T9%\)       | 625.9%    | 83.5% x8      |
-| GU                | 2U        | 1U            |
-| ICD               | None      | 1, 4 apply    |
-| Snapshot          | 43f       | 43f           |
-| Damage Element    | Pyro      | Pyro          |
-| Damage Type       | Burst     | Burst         |
-| Energy Cost       | 60        | -             |
-| Cooldown          | 15s       | -             |
-| Poise Damage      | 100       | 25            |
-| Impulse Type      | 3         | 5             |
+| Attribute      | Primary | Secondary  |
+| :------------- | :------ | :--------- |
+| DMG \(T9%\)    | 625.9%  | 83.5% x8   |
+| GU             | 2U      | 1U         |
+| ICD            | None    | 1, 4 apply |
+| Snapshot       | 43f     | 43f        |
+| Damage Element | Pyro    | Pyro       |
+| Damage Type    | Burst   | Burst      |
+| Energy Cost    | 60      | -          |
+| Cooldown       | 15s     | -          |
 
 </div>
 
@@ -175,9 +171,9 @@ import Constellation from '@site/src/components/char/Constellation'
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} />
 
-| GU | ICD      | Poise Damage | Impulse Type |
-| :- | :------- | :----------- | :----------- |
-| 1U | Standard | 25           | 5            |
+| GU  | ICD      |
+| :-- | :------- |
+| 1U  | Standard |
 
 **Notes**
 

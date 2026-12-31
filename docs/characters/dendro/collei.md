@@ -28,31 +28,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  |  80.11%   | 24     | 200.28%/s |  15.21       |  1           |
-| 2-Hit  |  78.37%   | 25     | 188.09%/s |  14.88       |  1           |
-| 3-Hit  |  99.38%   | 43     | 138.67%/s |  18.87       |  1           |
-| 4-Hit  |  124.98%  | 65     | 115.37%/s |  23.73       |  1           |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 80.11%    | 24     | 200.28%/s |
+| 2-Hit  | 78.37%    | 25     | 188.09%/s |
+| 3-Hit  | 99.38%    | 43     | 138.67%/s |
+| 4-Hit  | 124.98%   | 65     | 115.37%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type             | Talent 9% | Frames | MV/s       | GU  | Poise Damage        | Impulse Type      |
-| :--------------- | :-------- | :----- | :--------- | :-- | :------------------ | :---------------- |
-| Aimed Shot       |  80.58%   | ?      | ?          | -   | 10 \(Headshot: 40\) | 2 \(Headshot: 5\) |
-| Fully Charged    |  210.8%   | ?      | ?          | 1U  | 20 \(Headshot: 80\) | 2 \(Headshot: 5\) |
+| Type          | Talent 9% | Frames | MV/s | GU  |
+| :------------ | :-------- | :----- | :--- | :-- |
+| Aimed Shot    | 80.58%    | ?      | ?    | -   |
+| Fully Charged | 210.8%    | ?      | ?    | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |  104.41%  |  10          |  2           |
-| Low Plunge DMG  |  208.77%  |  50          |  2           |
-| High Plunge DMG |  260.76%  |  100         |  3           |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -68,18 +68,16 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                 | Skill   |
-| :-----------------------  | :------ |
-| DMG \(T9%\)               | 257.04% |
-| Particles                 | 3 \(-\) |
-| GU                        | 1U      |
-| ICD                       | None    |
-| Snapshot                  |         |
-| Damage Element            | Dendro  |
-| Damage Type               | Skill   |
-| CD                        | 12s     |
-| Poise Damage              | 40      |
-| Impulse Type              | 2       |
+| Attribute      | Skill   |
+| :------------- | :------ |
+| DMG \(T9%\)    | 257.04% |
+| Particles      | 3 \(-\) |
+| GU             | 1U      |
+| ICD            | None    |
+| Snapshot       |         |
+| Damage Element | Dendro  |
+| Damage Type    | Skill   |
+| CD             | 12s     |
 
 </div>
 
@@ -95,19 +93,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute         | Explosion       | Leap            |
-| :---------------- | :-------------- | :-------------- |
-| DMG \(T9%\)       | 343.1%          | 73.52%          |
-| GU                | 1U              | 1U              |
-| ICD               | 3s              | 3s              |
-| Snapshot          | Snapshot        | Snapshot        |
-| Damage Element    | Dendro          | Dendro          |
-| Damage Type       | Burst           | Burst           |
-| Energy Cost       | 60              | -               |
-| Duration          | 6s              | -               |
-| Cooldown          | 15s             | -               |
-| Poise Damage      | 30              | 10              |
-| Impulse Type      | 2               | 2               |
+| Attribute      | Explosion | Leap     |
+| :------------- | :-------- | :------- |
+| DMG \(T9%\)    | 343.1%    | 73.52%   |
+| GU             | 1U        | 1U       |
+| ICD            | 3s        | 3s       |
+| Snapshot       | Snapshot  | Snapshot |
+| Damage Element | Dendro    | Dendro   |
+| Damage Type    | Burst     | Burst    |
+| Energy Cost    | 60        | -        |
+| Duration       | 6s        | -        |
+| Cooldown       | 15s       | -        |
 
 </div>
 

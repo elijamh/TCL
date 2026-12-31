@@ -32,29 +32,29 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 92.4%     | 26     | 213.3%/s  | 52.64        | 3            |
-| 2-Hit  | 83.5%     | 33     | 151.78%/s | 47.55        | 3            |
-| 3-Hit  | 129.3%    | 66     | 117.51%/s | 73.60        | 3            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 92.4%     | 26     | 213.3%/s  |
+| 2-Hit  | 83.5%     | 33     | 151.78%/s |
+| 3-Hit  | 129.3%    | 66     | 117.51%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9%      | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :------------- | :----- | :-------- | :----------- | :----------- |
-| CA     | 92.3% + 100.0% | 42     | 274.69%/s | 60 ×2        | 2 + 6        |
+| String | Talent 9%      | Frames | MV/s      |
+| :----- | :------------- | :----- | :-------- |
+| CA     | 92.3% + 100.0% | 42     | 274.69%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -69,19 +69,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                          | Pirouette    | Sword Dance \(Lunar Prayer\) | Whirling Steps \(Tranquility Aura\)                              |
-| :--------------------------------- | :----------- | :--------------------------- | :--------------------------------------------------------------- |
-| DMG \(T9%, 1-Hit/2-Hit/3-Hit\)     | 5.68% Max HP | 7.74/8.75/12.19% Max HP      | 5.55/6.73/8.60% Max HP                                           |
-| Particles \(1-Hit/2-Hit/3-Hit\)    | 1-2 \(1:1\)  | 0                            | Whirling Steps: 1/1/1<br />Tranquility Aura: 0                   |
-| GU                                 | 1U           | 1U                           | 1U                                                               |
-| ICD                                | 3-hit / 2.5s | 3-hit / 2.5s                 | Whirling Steps: 3-hit / 2.5s<br />Tranquility Aura: 4-hit / 1.9s |
-| Snapshot                           | Dynamic      | Dynamic                      | Dynamic                                                          |
-| Damage Element                     | Hydro        | Hydro                        | Hydro                                                            |
-| Damage Type                        | Skill        | Skill                        | Skill                                                            |
-| Duration                           | 10s          | 8s                           | 12s                                                              |
-| Cooldown                           | 18s          | -                            | -                                                                |
-| Poise Damage \(1-Hit/2-Hit/3-Hit\) | 55.64        | 52.64/47.55/90.31            | 54.64/66.43/85                                                   |
-| Impulse Type \(1-Hit/2-Hit/3-Hit\) | 3            | 3/3/3                        | 3/3/4                                                            |
+| Attribute                       | Pirouette    | Sword Dance \(Lunar Prayer\) | Whirling Steps \(Tranquility Aura\)                              |
+| :------------------------------ | :----------- | :--------------------------- | :--------------------------------------------------------------- |
+| DMG \(T9%, 1-Hit/2-Hit/3-Hit\)  | 5.68% Max HP | 7.74/8.75/12.19% Max HP      | 5.55/6.73/8.60% Max HP                                           |
+| Particles \(1-Hit/2-Hit/3-Hit\) | 1-2 \(1:1\)  | 0                            | Whirling Steps: 1/1/1<br />Tranquility Aura: 0                   |
+| GU                              | 1U           | 1U                           | 1U                                                               |
+| ICD                             | 3-hit / 2.5s | 3-hit / 2.5s                 | Whirling Steps: 3-hit / 2.5s<br />Tranquility Aura: 4-hit / 1.9s |
+| Snapshot                        | Dynamic      | Dynamic                      | Dynamic                                                          |
+| Damage Element                  | Hydro        | Hydro                        | Hydro                                                            |
+| Damage Type                     | Skill        | Skill                        | Skill                                                            |
+| Duration                        | 10s          | 8s                           | 12s                                                              |
+| Cooldown                        | 18s          | -                            | -                                                                |
 
 </div>
 
@@ -116,8 +114,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost    | 70           | -              |
 | Duration       | -            | 2s             |
 | Cooldown       | 18s          | -              |
-| Poise Damage   | 150          | 100            |
-| Impulse Type   | 3            | 3              |
 
 </div>
 

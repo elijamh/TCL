@@ -33,35 +33,35 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9%           | Frames | MV/s      | Poise Damage | Impulse Type |
-| :-------- | :------------------ | :----- | :-------- | :----------- | :----------- |
-| 1-Hit DMG | 84.01%              | 15     | 336.04%/s | 42.5         | 3            |
-| 2-Hit DMG | 89.44%              | 25     | 214.66%/s | 44.1         | 3            |
-| 3-Hit DMG | 115.05%             | 39     | 177.00%/s | 55.2         | 3            |
-| 4-Hit DMG | 41.61% ×3 (124.83%) | 28     | 267.49%/s | 19.68 x3     | 2 x3         |
-| 5-Hit DMG | 143.64%             | 70     | 123.12%/s | 74.1         | 7            |
+| String    | Talent 9%           | Frames | MV/s      |
+| :-------- | :------------------ | :----- | :-------- |
+| 1-Hit DMG | 84.01%              | 15     | 336.04%/s |
+| 2-Hit DMG | 89.44%              | 25     | 214.66%/s |
+| 3-Hit DMG | 115.05%             | 39     | 177.00%/s |
+| 4-Hit DMG | 41.61% ×3 (124.83%) | 28     | 267.49%/s |
+| 5-Hit DMG | 143.64%             | 70     | 123.12%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String             | Talent 9%                      | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----------------- | :----------------------------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack DMG | 101.28% ×3 (303.84%)           | 71     | 256.77%/s | 40 x3        | 2 x2 + 3     |
-| N1C                | 84.01% + 101.28% ×3 (387.85%)  | 99     | 235.06%/s | -            | -            |
-| N2C                | 173.45% + 101.28% ×3 (477.29%) | 112    | 255.69%/s | -            | -            |
-| N3C                | 288.5% + 101.28% ×3 (592.34%)  | 150    | 236.94%/s | -            | -            |
-| N4C                | 413.33% + 101.28% ×3 (717.17%) | 179    | 240.39%/s | -            | -            |
+| String             | Talent 9%                      | Frames | MV/s      |
+| :----------------- | :----------------------------- | :----- | :-------- |
+| Charged Attack DMG | 101.28% ×3 (303.84%)           | 71     | 256.77%/s |
+| N1C                | 84.01% + 101.28% ×3 (387.85%)  | 99     | 235.06%/s |
+| N2C                | 173.45% + 101.28% ×3 (477.29%) | 112    | 255.69%/s |
+| N3C                | 288.5% + 101.28% ×3 (592.34%)  | 150    | 236.94%/s |
+| N4C                | 413.33% + 101.28% ×3 (717.17%) | 179    | 240.39%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| String          | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| String          | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -93,8 +93,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Cryo      |
 | Damage Type       | Skill     |
 | CD                | 10s       |
-| Poise Damage      | 110       |
-| Impulse Type      | 7         |
 
 </div>
 </TabItem>
@@ -109,8 +107,6 @@ import Skill from '@site/src/components/char/Skill'
 | Activation Stamina Consumption | 10     |
 | Stamina Drain                  | 15/s   |
 | Infusion Duration              | 5s     |
-| Poise Damage                   | 0      |
-| Impulse Type                   | 2      |
 
 </div>
 
@@ -127,22 +123,18 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Type                 | Burst         |
-| :------------------- | :------------ |
-| Cutting DMG \(T9%\)  | 190.91% \* 19 |
-| Bloom DMG \(T9%\)    | 286.36%       |
-| GU                   | 1U            |
-| ICD                  | Standard      |
-| Snapshot             | Snapshot      |
-| Damage Element       | Cryo          |
-| Damage Type          | Burst         |
-| Energy Cost          | 80            |
-| Duration             | 5s            |
-| CD                   | 20s           |
-| Cutting Poise Damage | 30            |
-| Cutting Impulse Type | 4             |
-| Bloom Poise Damage   | 30            |
-| Bloom Impulse Type   | 5             |
+| Type                | Burst         |
+| :------------------ | :------------ |
+| Cutting DMG \(T9%\) | 190.91% \* 19 |
+| Bloom DMG \(T9%\)   | 286.36%       |
+| GU                  | 1U            |
+| ICD                 | Standard      |
+| Snapshot            | Snapshot      |
+| Damage Element      | Cryo          |
+| Damage Type         | Burst         |
+| Energy Cost         | 80            |
+| Duration            | 5s            |
+| CD                  | 20s           |
 
 </div>
 
@@ -180,11 +172,6 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} />
-
-|         | Poise Damage | Impulse Type |
-| :------ | :----------- | :----------- |
-| Cutting | 30           | 3            |
-| Bloom   | 30           | 5            |
 
 **Notes**
 

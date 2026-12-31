@@ -53,11 +53,11 @@ import AetherCA from '../_common/aether_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -89,11 +89,11 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={lumine} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -120,8 +120,6 @@ import LumineCA from '../_common/lumine_ca.md'
 | Damage Type       | Skill       |
 | Duration          | 30s         |
 | CD                | 8s          |
-| Poise Damage      | 133.2       |
-| Impulse Type      | 5           |
 
 </div>
 
@@ -139,19 +137,17 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute             | Burst                              |
-| :-------------------- | :--------------------------------- |
-| Shockwave DMG \(T9%\) | 251.6%                             |
-| GU                    | 2U                                 |
-| ICD                   | Standard                           |
-| Snapshot              | Snapshots                          |
-| Damage Element        | Geo                                |
-| Damage Type           | Burst                              |
-| Energy Cost           | 60s                                |
-| Duration              | 15s                                |
-| CD                    | 15s                                |
-| Poise Damage          | Shockwave: 100 <br/> Ending: 10.59 |
-| Impulse Type          | Shockwave: 4 <br/> Ending: 3       |
+| Attribute             | Burst     |
+| :-------------------- | :-------- |
+| Shockwave DMG \(T9%\) | 251.6%    |
+| GU                    | 2U        |
+| ICD                   | Standard  |
+| Snapshot              | Snapshots |
+| Damage Element        | Geo       |
+| Damage Type           | Burst     |
+| Energy Cost           | 60s       |
+| Duration              | 15s       |
+| CD                    | 15s       |
 
 </div>
 
@@ -193,10 +189,6 @@ import Passive from '@site/src/components/char/Passive'
 <TabItem value="a4" label="Ascension 4">
 <Passive char={char} passive={1} />
 
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 13.5         | 2            |
-
 **Notes**
 
 * This attack is considered as Normal Attack Damage.
@@ -229,10 +221,6 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} />
-
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 133.2        | 5            |
 
 **Notes**
 

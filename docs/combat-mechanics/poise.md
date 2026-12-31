@@ -20,7 +20,7 @@ If you come across any unknown terms, there is a section in the [glossary](../th
 
 ## Poise
 
-All units have a hidden poise bar which decreases when receiving attacks that deal **poise damage**. When the poise bar is depleted to 0, the unit becomes **vulnerable**. This can be found in each character's attack tables.
+All units have a hidden poise bar which decreases when receiving attacks that deal **poise damage**. When the poise bar is depleted to 0, the unit becomes **vulnerable**. This can be found in the Poise Damage and Impulse Types sheet in our [compendiums](../resources/compendiums/README.md).
 
 $$
 \text{Actual Poise Damage} = \text{Poise Damage} * \text{Vulnerability}

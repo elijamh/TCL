@@ -32,30 +32,30 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%        | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :--------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 90.5%            | 16     | 339.38%/s | 45.82        | 3            |
-| 2-Hit  | 88.04%           | 30     | 176.08%/s | 44.58        | 3            |
-| 3-Hit  | 53.84% \+ 53.84% | 32     | 201.90%/s | 27.26 ×2     | 2 \+ 3       |
-| 4-Hit  | 139.43%          | 65     | 128.70%/s | 70.60        | 3            |
+| String | Talent 9%        | Frames | MV/s      |
+| :----- | :--------------- | :----- | :-------- |
+| 1-Hit  | 90.5%            | 16     | 339.38%/s |
+| 2-Hit  | 88.04%           | 30     | 176.08%/s |
+| 3-Hit  | 53.84% \+ 53.84% | 32     | 201.90%/s |
+| 4-Hit  | 139.43%          | 65     | 128.70%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| CA     | 224.83%   | 24     | 201.34%/s | 120          | 5            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 224.83%   | 24     | 201.34%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -81,8 +81,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type    | Skill    | Skill         |
 | Duration       | 4s       | 4s            |
 | CD             | 7.5s     | 3s            |
-| Poise Damage   | 50       | 75            |
-| Impulse Type   | 3        | 3             |
 
 </div>
 
@@ -93,32 +91,30 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute      | Burst         |
-| :------------- | :------------ |
-| GU             | 1U            |
-| ICD            | Standard      |
-| Snapshot       | Dynamic       |
-| Damage Element | Electro       |
-| Energy Cost    | 80            |
-| Duration       | 10s           |
-| Cooldown       | 20s           |
-| Poise Damage   | 400           |
-| Impulse Type   | Heavy, 600, 0 |
-| EM Bonus       | 100           |
+| Attribute      | Burst    |
+| :------------- | :------- |
+| GU             | 1U       |
+| ICD            | Standard |
+| Snapshot       | Dynamic  |
+| Damage Element | Electro  |
+| Energy Cost    | 80       |
+| Duration       | 10s      |
+| Cooldown       | 20s      |
+| EM Bonus       | 100      |
 
 </div>
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type  |
-| :----- | :-------- | :----- | :-------- | :----------- | :------------ |
-| 1-Hit  | 143.82%   | 17     | 507.6%/s  | 46.98        | 3             |
-| 2-Hit  | 151.51%   | 32     | 284.08%/s | 49.91        | 3             |
-| 3-Hit  | 178.85%   | 43     | 268.23%/s | 64.02        | Heavy, 550, 0 |
-| 4-Hit  | 94.97% x2 | 30     | 379.88%/s | 32.50 x2     | 2 \+ 3        |
-| 5-Hit  | 240.39%   | 69     | 240.39%/s | 77.70        | 5             |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 143.82%   | 17     | 507.6%/s  |
+| 2-Hit  | 151.51%   | 32     | 284.08%/s |
+| 3-Hit  | 178.85%   | 43     | 268.23%/s |
+| 4-Hit  | 94.97% x2 | 30     | 379.88%/s |
+| 5-Hit  | 240.39%   | 69     | 240.39%/s |
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| CA     | 185.65%   | 69     | 161.43%/s | 120          | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 185.65%   | 69     | 161.43%/s |
 
 | Damage Type     | Talent 9% |
 | :-------------- | :-------- |

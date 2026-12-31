@@ -33,31 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 67.5%     | 20     | 202.50%/s | 38.43        | 3            |
-| 2-Hit  | 67.5%     | 28     | 144.64%/s | 38.43        | 3            |
-| 3-Hit  | 87.18%    | 40     | 130.77%/s | 49.68        | 3            |
-| 4-Hit  | 91.4%     | 44     | 124.64%/s | 52.11        | 3            |
-| 5-Hit  | 114.04%   | 74     | 92.46%/s  | 64.98        | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 67.5%     | 20     | 202.50%/s |
+| 2-Hit  | 67.5%     | 28     | 144.64%/s |
+| 3-Hit  | 87.18%    | 40     | 130.77%/s |
+| 4-Hit  | 91.4%     | 44     | 124.64%/s |
+| 5-Hit  | 114.04%   | 74     | 92.46%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String         | Talent 9%      | Frames | MV/s      | Poise Damage | Impulse Type |
-| :------------- | :------------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack | 86.9% + 110.6% | 56     | 211.61%/s | 60 x2        | 2 + 6        |
+| String         | Talent 9%      | Frames | MV/s      |
+| :------------- | :------------- | :----- | :-------- |
+| Charged Attack | 86.9% + 110.6% | 56     | 211.61%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -83,8 +83,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type    | Skill         | Skill             |
 | Duration       | 30s           | -                 |
 | CD             | 4s            | -                 |
-| Poise Damage   | 50            | 50                |
-| Impulse Type   | 4             | 1                 |
 
 </div>
 
@@ -102,18 +100,16 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute      | Burst Cast                            | Fatal Blossom      |
-| :------------- | :------------------------------------ | :----------------- |
-| Talent \(T9%\) | 624.24%                               | 122.4% per Blossom |
-| GU             | 1U                                    | 1U                 |
-| ICD            | None                                  | Standard           |
-| Snapshot       | Snapshot                              | Snapshot           |
-| Damage Element | Geo                                   | Geo                |
-| Damage Type    | Burst                                 | Burst              |
-| Energy Cost    | 40                                    | -                  |
-| Cooldown       | 12s                                   | -                  |
-| Poise Damage   | Animation Start: 400 <br/> Burst: 100 | 30                 |
-| Impulse Type   | 4                                     | 2                  |
+| Attribute      | Burst Cast | Fatal Blossom      |
+| :------------- | :--------- | :----------------- |
+| Talent \(T9%\) | 624.24%    | 122.4% per Blossom |
+| GU             | 1U         | 1U                 |
+| ICD            | None       | Standard           |
+| Snapshot       | Snapshot   | Snapshot           |
+| Damage Element | Geo        | Geo                |
+| Damage Type    | Burst      | Burst              |
+| Energy Cost    | 40         | -                  |
+| Cooldown       | 12s        | -                  |
 
 </div>
 

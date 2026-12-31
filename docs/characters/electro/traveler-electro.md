@@ -53,11 +53,11 @@ import AetherCA from '../_common/aether_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -89,11 +89,11 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={lumine} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -119,8 +119,6 @@ import LumineCA from '../_common/lumine_ca.md'
 | Damage Element    | Electro     |
 | Damage Type       | Skill       |
 | CD                | 13.5s       |
-| Poise Damage      | 100         |
-| Impulse Type      | 3           |
 
 </div>
 
@@ -147,21 +145,19 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute                   | Burst                               |
-| :-------------------------- | :---------------------------------- |
-| Skill DMG \(T9%\)           | 194.48%                             |
-| Falling Thunder DMG \(T9%\) | 55.76%                              |
-| Energy Regeneration         | 1                                   |
-| GU                          | 1U                                  |
-| ICD                         | Standard                            |
-| Snapshot                    | Snapshot                            |
-| Damage Element              | Electro                             |
-| Damage Type                 | Burst                               |
-| Energy Cost                 | 80                                  |
-| Duration                    | 12s                                 |
-| CD                          | 20s                                 |
-| Poise Damage                | Cast: 150 <br/> Falling Thunder: 50 |
-| Impulse Type                | Cast: 3 <br/> Falling Thunder: 2    |
+| Attribute                   | Burst    |
+| :-------------------------- | :------- |
+| Skill DMG \(T9%\)           | 194.48%  |
+| Falling Thunder DMG \(T9%\) | 55.76%   |
+| Energy Regeneration         | 1        |
+| GU                          | 1U       |
+| ICD                         | Standard |
+| Snapshot                    | Snapshot |
+| Damage Element              | Electro  |
+| Damage Type                 | Burst    |
+| Energy Cost                 | 80       |
+| Duration                    | 12s      |
+| CD                          | 20s      |
 
 </div>
 

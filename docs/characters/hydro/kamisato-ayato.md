@@ -28,32 +28,32 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String   | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit    | 82.60%    | 21     | 236.00%/s | 47.053       | 3            |
-| 2-Hit    | 86.64%    | 33     | 157.53%/s | 49.351       | 3            |
-| 3-Hit    | 107.68%   | 38     | 170.02%/s | 61.339       | 3            |
-| 4-Hit    | 54.10% x2 | 27     | 240.44%/s | 30.819 x2    | 3 x2         |
-| 5-Hit    | 138.90%   | 72     | 115.75%/s | 79.121       | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 82.60%    | 21     | 236.00%/s |
+| 2-Hit  | 86.64%    | 33     | 157.53%/s |
+| 3-Hit  | 107.68%   | 38     | 170.02%/s |
+| 4-Hit  | 54.10% x2 | 27     | 240.44%/s |
+| 5-Hit  | 138.90%   | 72     | 115.75%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String         | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :------------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack | 327.97%   | 55     | 259.60%/s | 120          | 7            |
-| N1C            | 320.57%   | 85     | 226.28%/s | -            | -            |
+| String         | Talent 9% | Frames | MV/s      |
+| :------------- | :-------- | :----- | :-------- |
+| Charged Attack | 327.97%   | 55     | 259.60%/s |
+| N1C            | 320.57%   | 85     | 226.28%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -68,29 +68,27 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                   | Skill              |
-| :-------------------------- | :----------------- |
-| Namisen DMG Bonus \(T9%\)   | 1.03% Max HP/Stack |
-| Water Illusion DMG \(T9%\)  | 186.44%            |
-| Particles                   | 1-2 \(1:1\)        |
-| GU                          | 1U                 |
-| ICD                         | 3-hit / 2.5s       |
-| Snapshot                    | Snapshot           |
-| Damage Element              | Hydro              |
-| Damage Type                 | Skill              |
-| Duration                    | 6s                 |
-| CD                          | 12s                |
-| Water Illusion Poise Damage | 100                |
-| Water Illusion Impulse Type | 3                  |
+| Attribute                  | Skill              |
+| :------------------------- | :----------------- |
+| Namisen DMG Bonus \(T9%\)  | 1.03% Max HP/Stack |
+| Water Illusion DMG \(T9%\) | 186.44%            |
+| Particles                  | 1-2 \(1:1\)        |
+| GU                         | 1U                 |
+| ICD                        | 3-hit / 2.5s       |
+| Snapshot                   | Snapshot           |
+| Damage Element             | Hydro              |
+| Damage Type                | Skill              |
+| Duration                   | 6s                 |
+| CD                         | 12s                |
 
 </div>
 
-| String           | Talent 9% | MV/s      | Poise Damage | Impulse Type |
-| :--------------- | :-------- | :-------- | :----------- | :----------- |
-| Shunsuiken 1-Hit | 97.17%    | 201.04%/s | 50           | 3            |
-| Shunsuiken 2-Hit | 108.23%   | 223.92%/s | 50           | 3            |
-| Shunsuiken 3-Hit | 119.29%   | 230.88%/s | 50           | 3            |
-| GU               | 1U        | -         | -            | -            |
+| String           | Talent 9% | MV/s      |
+| :--------------- | :-------- | :-------- |
+| Shunsuiken 1-Hit | 97.17%    | 201.04%/s |
+| Shunsuiken 2-Hit | 108.23%   | 223.92%/s |
+| Shunsuiken 3-Hit | 119.29%   | 230.88%/s |
+| GU               | 1U        | -         |
 
 **Notes**
 
@@ -116,8 +114,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost                     | 80       |
 | Duration                        | 18       |
 | CD                              | 20       |
-| Poise Damage                    | 50       |
-| Impulse Type                    | 2        |
 
 </div>
 
@@ -174,10 +170,6 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c6' label='C6'>
 <Constellation char={char} constellation={6} />
-
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 50           | 2            |
 
 **Notes**
 

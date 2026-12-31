@@ -54,11 +54,11 @@ import AetherCA from '../_common/aether_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -90,11 +90,11 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={lumine} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -121,10 +121,6 @@ import LumineCA from '../_common/lumine_ca.md'
 | Damage Element                | Anemo    | Anemo                  | Absorbed Element         |
 | Damage Type                   | Skill    | Skill                  | Skill                    |
 | CD                            | 5s       | 5s / 8s                | -                        |
-| Initial Cutting Poise Damage  | -        | 10 x2 + 10 x4          | -                        |
-| Max Cutting Poise Damage      | -        | 2 x2 + 2 x4            | -                        |
-| Storm Poise Damage            | 200      | 200                    | -                        |
-| Storm Impulse Type            | 5        | 6                      | -                        |
 
 </div>
 
@@ -154,8 +150,6 @@ import LumineCA from '../_common/lumine_ca.md'
 | Energy Cost         | 60           | -                        |
 | Duration            | 6s           | -                        |
 | Cooldown            | 15s          | -                        |
-| Poise Damage        | 13           | 3                        |
-| Impulse Type        | 0            | 0                        |
 
 </div>
 

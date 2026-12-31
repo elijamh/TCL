@@ -44,39 +44,38 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1YoeMaH7WsfKJJLBGiKhaV4-oz18qj3g--CawoXePGWk/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/By_the_Horns
 -->
 
-| String                  | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
-| :---------------------- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit                   | 79.52%    | 33     | 144.58%/s | 1U  | Standard | 8.8          | 3            |
-| 2-Hit                   | 68.05%    | 30     | 136.10%/s | 1U  | Standard | 7.5          | 3            |
-| 3-Hit                   | 95.73%    | 45     | 127.64%/s | 1U  | Standard | 10.6         | 4            |
-| 1-Hit \(Fiery Passion\) | 92.49%    | 29     | 191.36%/s | 1U  | Standard | 10.2         | 3            |
-| 2-Hit \(Fiery Passion\) | 88.45%    | 39     | 136.08%/s | 1U  | Standard | 9.8          | 3            |
-| 3-Hit \(Fiery Passion\) | 125.10%   | 63     | 119.14%/s | 1U  | Standard | 13.8         | 4            |
+| String                  | Talent 9% | Frames | MV/s      | GU  | ICD      |
+| :---------------------- | :-------- | :----- | :-------- | :-- | :------- |
+| 1-Hit                   | 79.52%    | 33     | 144.58%/s | 1U  | Standard |
+| 2-Hit                   | 68.05%    | 30     | 136.10%/s | 1U  | Standard |
+| 3-Hit                   | 95.73%    | 45     | 127.64%/s | 1U  | Standard |
+| 1-Hit \(Fiery Passion\) | 92.49%    | 29     | 191.36%/s | 1U  | Standard |
+| 2-Hit \(Fiery Passion\) | 88.45%    | 39     | 136.08%/s | 1U  | Standard |
+| 3-Hit \(Fiery Passion\) | 125.10%   | 63     | 119.14%/s | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String               | Talent 9% | Frames | MV/s     | Stamina Cost         | GU  | ICD                                            | Poise Damage | Impulse Type |
-| :------------------- | :-------- | :----- | :------- | :------------------- | :-- | :--------------------------------------------- | :----------- | :----------- |
-| CA                   | 151.78%   | 142    | 64.13%/s | 50 \(0 after Skill\) | 1U  | Standard, shared with Skill and Volcano Kablam | 80           | Air, 50, 200 |
-| CA \(Fiery Passion\) | 157.49%   | 142    | 66.55%/s | 50 \(0 after Skill\) | 1U  | Standard, shared with Skill and Volcano Kablam | 120          | Air, 50, 200 |
+| String               | Talent 9% | Frames | MV/s     | Stamina Cost         | GU  | ICD                                            |
+| :------------------- | :-------- | :----- | :------- | :------------------- | :-- | :--------------------------------------------- |
+| CA                   | 151.78%   | 142    | 64.13%/s | 50 \(0 after Skill\) | 1U  | Standard, shared with Skill and Volcano Kablam |
+| CA \(Fiery Passion\) | 157.49%   | 142    | 66.55%/s | 50 \(0 after Skill\) | 1U  | Standard, shared with Skill and Volcano Kablam |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type                       | Talent 9% | Poise Damage | Impulse Type |
-| :-------------------------------- | :-------- | :----------- | :----------- |
-| Plunge DMG                        | 137.03%   | 5            | 2            |
-| Low Plunge DMG                    | 274.01%   | 50           | Air, 0, 200  |
-| High Plunge DMG                   | 342.25%   | 100          | Air, 0, 600  |
-| Plunge DMG \(Fiery Passion\)      | 137.03%   | 5            | 2            |
-| Low Plunge DMG \(Fiery Passion\)  | 411.01%   | 50           | Air, 0, 200  |
-| High Plunge DMG \(Fiery Passion\) | 513.38%   | 100          | Air, 0, 600  |
+| Damage Type                       | Talent 9% |
+| :-------------------------------- | :-------- |
+| Plunge DMG                        | 137.03%   |
+| Low Plunge DMG                    | 274.01%   |
+| High Plunge DMG                   | 342.25%   |
+| Plunge DMG \(Fiery Passion\)      | 137.03%   |
+| Low Plunge DMG \(Fiery Passion\)  | 411.01%   |
+| High Plunge DMG \(Fiery Passion\) | 513.38%   |
 
 </div>
 
@@ -100,8 +99,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Element | Electro                                     | Electro                                      |
 | Damage Type    | Skill \(Nightsoul-aligned\)                 | Skill \(Nightsoul-aligned\)                  |
 | CD             | 9s, 2 charges                               | 9s, 2 charges + 1 additional charge          |
-| Poise Damage   | 50                                          | 75                                           |
-| Impulse Type   | 3                                           | 3                                            |
 
 | Attribute                 | Nightsoul's Blessing                                                    |
 | :------------------------ | :---------------------------------------------------------------------- |
@@ -133,8 +130,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type    | Burst \(Nightsoul-aligned\) | Burst \(Nightsoul-aligned\)   | Plunging \(Nightsoul-aligned\)     |
 | Energy Cost    | 70                          | 70                            | 30                                 |
 | Cooldown       | 18s                         | 18s                           | Ignores the CD                     |
-| Poise Damage   | 100                         | 150                           | 75                                 |
-| Impulse Type   | Air, 0, 500                 | Air, 0, 500                   | Air, 0, 500                        |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

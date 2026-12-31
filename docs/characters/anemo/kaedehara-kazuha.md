@@ -33,31 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9%           | Frames | MV/s      | Poise Damage | Impulse Type |
-| :-------- | :------------------ | :----- | :-------- | :----------- | :----------- |
-| 1-Hit DMG | 82.63%              | 22     | 225.35%/s | 47.7         | 3            |
-| 2-Hit DMG | 83.11%              | 26     | 191.79%/s | 47.34        | 3            |
-| 3-Hit DMG | 47.4% + 56.88%      | 41     | 152.60%/s | 29.7 x2      | 3 x2         |
-| 4-Hit DMG | 111.55%             | 46     | 145.50%/s | 63.54        | 3            |
-| 5-Hit DMG | 46.61% x3 (139.83%) | 80     | 104.87%/s | 26.55 x3     | 2 + 2 + 5    |
+| String    | Talent 9%           | Frames | MV/s      |
+| :-------- | :------------------ | :----- | :-------- |
+| 1-Hit DMG | 82.63%              | 22     | 225.35%/s |
+| 2-Hit DMG | 83.11%              | 26     | 191.79%/s |
+| 3-Hit DMG | 47.4% + 56.88%      | 41     | 152.60%/s |
+| 4-Hit DMG | 111.55%             | 46     | 145.50%/s |
+| 5-Hit DMG | 46.61% x3 (139.83%) | 80     | 104.87%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String             | Talent 9%     | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----------------- | :------------ | :----- | :-------- | :----------- | :----------- |
-| Charged Attack DMG | 79% + 137.14% | 55     | 135.79%/s | 60 x2        | 2 + 6        |
+| String             | Talent 9%     | Frames | MV/s      |
+| :----------------- | :------------ | :----- | :-------- |
+| Charged Attack DMG | 79% + 137.14% | 55     | 135.79%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| String          | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 150.35%   | 25           | 2            |
-| Low Plunge DMG  | 300.63%   | 100          | 4            |
-| High Plunge DMG | 375.50%   | 150          | 7            |
+| String          | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 150.35%   |
+| Low Plunge DMG  | 300.63%   |
+| High Plunge DMG | 375.50%   |
 
 </div>
 
@@ -79,17 +79,15 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='e' sectionFilter='Hold' />
 </div>
 
-| Attribute         | Tap           | Hold        |
-| :---------------- | :------------ | :---------- |
-| Skill DMG \(T9%\) | 326.4%        | 443.36%     |
-| Particles         | 3             | 4           |
-| GU                | 1U            | 2U          |
-| ICD               | None          | None        |
-| Damage Element    | Anemo         | Anemo       |
-| Damage Type       | Skill         | Skill       |
-| CD                | 6s            | 9s          |
-| Poise Damage      | 150           | 300         |
-| Impulse Type      | Air, 100, 800 | Air, 0, 800 |
+| Attribute         | Tap    | Hold    |
+| :---------------- | :----- | :------ |
+| Skill DMG \(T9%\) | 326.4% | 443.36% |
+| Particles         | 3      | 4       |
+| GU                | 1U     | 2U      |
+| ICD               | None   | None    |
+| Damage Element    | Anemo  | Anemo   |
+| Damage Type       | Skill  | Skill   |
+| CD                | 6s     | 9s      |
 
 </div>
 <div class='talent-columns'>
@@ -103,10 +101,6 @@ import Skill from '@site/src/components/char/Skill'
 | ICD                          | None              |
 | Damage Element               | Anemo             |
 | Damage Type                  | Plunge            |
-| Plunge Poise Damage          | 25                |
-| Plunge Impulse Type          | 1                 |
-| Low/High Plunge Poise Damage | 100 / 150         |
-| Low/High Impulse Type        | 4 / 7             |
 
 </div>
 
@@ -129,19 +123,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Effect            | Slash         | DoT           | Elemental DMG    |
-| :---------------- | :------------ | ------------- | :--------------- |
-| Skill DMG \(T9%\) | 446.08%       | 204%          | 61.2%            |
-| GU                | 2U            | 1U            | 1U               |
-| ICD               | None          | None          | None             |
-| Snapshot          | Snapshot      | Snapshot      | Snapshot         |
-| Damage Element    | Anemo         | Anemo         | Absorbed Element |
-| Damage Type       | Burst         | Burst         | Burst            |
-| Energy Cost       | 60            | -             | -                |
-| Duration          | 8s            | -             | -                |
-| CD                | 15s           | -             | -                |
-| Poise Damage      | 75            | 25            | -                |
-| Impulse Type      | Light, 0, 100 | Light, 0, 100 | -                |
+| Effect            | Slash    | DoT      | Elemental DMG    |
+| :---------------- | :------- | -------- | :--------------- |
+| Skill DMG \(T9%\) | 446.08%  | 204%     | 61.2%            |
+| GU                | 2U       | 1U       | 1U               |
+| ICD               | None     | None     | None             |
+| Snapshot          | Snapshot | Snapshot | Snapshot         |
+| Damage Element    | Anemo    | Anemo    | Absorbed Element |
+| Damage Type       | Burst    | Burst    | Burst            |
+| Energy Cost       | 60       | -        | -                |
+| Duration          | 8s       | -        | -                |
+| CD                | 15s      | -        | -                |
 
 </div>
 

@@ -36,31 +36,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 93.70%          | 30     | 187.4%/s  | 51.73        | 3            |
-| 2-Hit  | 87.16%          | 30     | 174.32%/s | 47.51        | 3            |
-| 3-Hit  | 57.65% + 60.53% | 46     | 154.15%/s | 33.04 x2     | 3 x2         |
-| 4-Hit  | 143.18%         | 69     | 124.5%/s  | 77.36        | 4            |
+| String | Talent 9%       | Frames | MV/s      |
+| :----- | :-------------- | :----- | :-------- |
+| 1-Hit  | 93.70%          | 30     | 187.4%/s  |
+| 2-Hit  | 87.16%          | 30     | 174.32%/s |
+| 3-Hit  | 57.65% + 60.53% | 46     | 154.15%/s |
+| 4-Hit  | 143.18%         | 69     | 124.5%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| CA     | 206.98%   | 53     | 234.32%/s | 120          | 5            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 206.98%   | 53     | 234.32%/s |
 
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -87,8 +87,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type     | Skill                                                 |
 | Duration        | White Jade Radish: 5s<br />Yuegui: Throwing Mode: 10s |
 | CD              | 15s                                                   |
-| Poise Damage    | 15                                                    |
-| Impulse Type    | 2                                                     |
 
 </div>
 
@@ -129,8 +127,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost      | 80       | -                           |
 | Duration         | -        | 5s                          |
 | Cooldown         | 20s      | -                           |
-| Poise Damage     | 50       | 3                           |
-| Impulse Type     | 15       | 2                           |
 
 </div>
 

@@ -32,36 +32,34 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String   | Talent 9% | Frames | MV/s      | Poise Damage\* | Impulse Type\* |
-| :------- | :-------- | :----- | :-------- | :------------- | :------------- |
-| 1-Hit    | 145.57%   | 42     | 207.96%/s | 82.9           | 3              |
-| 2-Hit    | 140.3%    | 45     | 187.07%/s | 77.9           | 3              |
-| 3-Hit    | 168.36%   | 53     | 190.60%/s | 98.3           | Heavy, 500, 0  |
-| 4-Hit    | 215.37%   | 93     | 138.95%/s | 124.5          | 5              |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 145.57%   | 42     | 207.96%/s |
+| 2-Hit  | 140.3%    | 45     | 187.07%/s |
+| 3-Hit  | 168.36%   | 53     | 190.60%/s |
+| 4-Hit  | 215.37%   | 93     | 138.95%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String                           | Talent 9% | Frames          | MV/s      | Poise Damage\*                        | Impulse Type\* |
-| :------------------------------- | :-------- | :-------------- | :-------- | :------------------------------------ | :------------- |
-| Arataki Kesagiri Combo Slash DMG | 167.48%   | 113 \(1 stack\) | 88.93%/s  | 1 stack: 143.4 <br/> 2-5 stacks: 81.7 | Heavy, 250, 0  |
-| Arataki Kesagiri Final Slash DMG | 350.76%   | 119             | 176.85%/s | 143.4                                 | Air, 100, 800  |
-| Saichimonji Slash DMG            | 131.50%   | 141             | 70.73%/s  | 120                                   | 5              |
+| String                           | Talent 9% | Frames          | MV/s      |
+| :------------------------------- | :-------- | :-------------- | :-------- |
+| Arataki Kesagiri Combo Slash DMG | 167.48%   | 113 \(1 stack\) | 88.93%/s  |
+| Arataki Kesagiri Final Slash DMG | 350.76%   | 119             | 176.85%/s |
+| Saichimonji Slash DMG            | 131.50%   | 141             | 70.73%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 150.35%   | 35           | 2            |
-| Low Plunge DMG  | 300.63%   | 150          | 4            |
-| High Plunge DMG | 375.5%    | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 150.35%   |
+| Low Plunge DMG  | 300.63%   |
+| High Plunge DMG | 375.5%    |
 
 </div>
-
-\* Poise Damage and Impulse Type are the same for regular attacks and converted attacks during **Royal Descent: Behold, Itto the Evil!**.
 
 **Notes**
 
@@ -83,20 +81,18 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute         | Ushi          |
-| :---------------- | :------------ |
-| Skill DMG \(T9%\) | 522.24%       |
-| Inherited HP      | 100%          |
-| Particles         | 3~4 \(1:1\)   |
-| GU                | 1U            |
-| ICD               | 1s            |
-| Snapshot          | -             |
-| Damage Element    | Geo           |
-| Damage Type       | Skill         |
-| Duration          | 6s            |
-| CD                | 10s           |
-| Poise Damage      | 250           |
-| Impulse Type      | Air, 100, 600 |
+| Attribute         | Ushi        |
+| :---------------- | :---------- |
+| Skill DMG \(T9%\) | 522.24%     |
+| Inherited HP      | 100%        |
+| Particles         | 3~4 \(1:1\) |
+| GU                | 1U          |
+| ICD               | 1s          |
+| Snapshot          | -           |
+| Damage Element    | Geo         |
+| Damage Type       | Skill       |
+| Duration          | 6s          |
+| CD                | 10s         |
 
 </div>
 
@@ -129,7 +125,6 @@ import Skill from '@site/src/components/char/Skill'
 
 **Notes**
 
-* Converted Normal, Charged, and Plunging Attacks have the same Poise Damage and Impulse Type as the Physical counterparts.
 * **Royal Descent: Behold, Itto the Evil!** snapshots DEF but does not shapshot Geo DMG or ATK.
   * Right after Gorou uses his Elemental Burst, if Itto is swapped in either with Alt + Num or manually he will consistently snapshot the buffs. This only happens when the ping is below 75ms, otherwise it's inconsistent, with a 53% success rate at 200\~350ms.
 * Itto's converted attacks apply 1U Geo.

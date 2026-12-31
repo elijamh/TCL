@@ -36,15 +36,14 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1LAzshEMfE5tN-9iAA1sl4aQI9L-A9HGeLSPTk4e21L0/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Nightsun_Style
 -->
 
-| String  | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type  |
-| :------ | :-------- | :----- | :-------- | :----------- | :------------ |
-| 1-Hit   | 181.86%   | 30     | 363.72%/s | 131          | 3             |
-| 2-Hit   | 152.31%   | 41     | 222.89%/s | 117          | Heavy, 400, 0 |
-| 3-Hit   | 226.89%   | 75     | 181.51%/s | 160          | Heavy, 400, 0 |
-| Mid-Air | 308.10%   | -      | -         | 100          | 2             |
+| String  | Talent 9% | Frames | MV/s      |
+| :------ | :-------- | :----- | :-------- |
+| 1-Hit   | 181.86%   | 30     | 363.72%/s |
+| 2-Hit   | 152.31%   | 41     | 222.89%/s |
+| 3-Hit   | 226.89%   | 75     | 181.51%/s |
+| Mid-Air | 308.10%   | -      | -         |
 
 </div>
 <div class='talent-columns'>
@@ -52,19 +51,19 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 <!-- CA frames are left out: the sheet and KQMsim only have CA -> Walk. Mid-Air frames have not been counted either -->
 
-| String | Talent 9% | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 88.95% ×3 | 50           | 40 ×3        | Light, 0, 0  |
+| String | Talent 9% | Stamina Cost |
+| :----- | :-------- | :----------- |
+| CA     | 88.95% ×3 | 50           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -87,8 +86,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | ICD            | 2s                          | 1.2s                                   |
 | Damage Element | Dendro                      | Dendro                                 |
 | Damage Type    | Skill \(Nightsoul-aligned\) | Skill \(Nightsoul-aligned\)            |
-| Poise Damage   | 25 ×2                       | 100                                    |
-| Impulse Type   | 2                           | 3                                      |
 
 | Attribute                   | Nightsoul's Blessing                     |
 | :-------------------------- | :--------------------------------------- |
@@ -124,8 +121,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Energy Cost    | 70                          | -                               |
 | Duration       | 15s                         | 15s                             |
 | Cooldown       | 18s                         | -                               |
-| Poise Damage   | 35                          | 35                              |
-| Impulse Type   | 3                           | 2                               |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

@@ -52,34 +52,33 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1GR9gnMj2UQiO3dDhCp9gI2AX2r50u6LPTyQb9oonKCY/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Havoc:_Sunder
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 100.17%   | 17     | 353.54%/s | 57.00        | 3            |
-| 2-Hit  | 91.48%    | 18     | 304.93%/s | 52.10        | 3            |
-| 3-Hit  | 59.57% ×2 | 37     | 193.20%/s | 33.90 ×2     | 3            |
-| 4-Hit  | 111.71%   | 19     | 352.77%/s | 63.60        | 3            |
-| 5-Hit  | 152.31%   | 67     | 136.40%/s | 86.70        | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 100.17%   | 17     | 353.54%/s |
+| 2-Hit  | 91.48%    | 18     | 304.93%/s |
+| 3-Hit  | 59.57% ×2 | 37     | 193.20%/s |
+| 4-Hit  | 111.71%   | 19     | 352.77%/s |
+| 5-Hit  | 152.31%   | 67     | 136.40%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9%  | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :--------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 122.77% ×2 | 43     | 342.61%/s | 20           | 60 ×2        | 3            |
+| String | Talent 9%  | Frames | MV/s      | Stamina Cost |
+| :----- | :--------- | :----- | :-------- | :----------- |
+| CA     | 122.77% ×2 | 43     | 342.61%/s | 20           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -106,14 +105,14 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Duration                          | Seven-Phase Flash: 12.5s               | -                               |
 | CD                                | 8s, starts when Seven-Phase Flash ends | 8s                              |
 
-| Seven-Phase Flash | Talent 9%  | Frames | MV/s       | Poise Damage | Impulse Type  |
-| :---------------- | :--------- | :----- | :--------- | :----------- | :------------ |
-| 1-Hit             | 244.03%    | 12     | 1220.15%/s | 66.70        | 3             |
-| 2-Hit             | 220.10%    | 21     | 628.86%/s  | 60.20        | Heavy, 400, 0 |
-| 3-Hit             | 139.12% ×2 | 31     | 538.53%/s  | 38.05 ×2     | 3             |
-| 4-Hit             | 147.97% ×2 | 32     | 554.89%/s  | 40.45 ×2     | 4 + 3         |
-| 5-Hit             | 361.24%    | 51     | 424.99%/s  | 98.80        | 6             |
-| CA                | 81.84% ×3  | 54     | 272.80%/s  | 40 ×3        | 3             |
+| Seven-Phase Flash | Talent 9%  | Frames | MV/s       |
+| :---------------- | :--------- | :----- | :--------- |
+| 1-Hit             | 244.03%    | 12     | 1220.15%/s |
+| 2-Hit             | 220.10%    | 21     | 628.86%/s  |
+| 3-Hit             | 139.12% ×2 | 31     | 538.53%/s  |
+| 4-Hit             | 147.97% ×2 | 32     | 554.89%/s  |
+| 5-Hit             | 361.24%    | 51     | 424.99%/s  |
+| CA                | 81.84% ×3  | 54     | 272.80%/s  |
 
 </div>
 
@@ -138,8 +137,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type                                | Burst                               | Burst                               |
 | Serpent's Subtlety Cost                    | All, at least 50                    | All, at least 50                    |
 | Cooldown                                   | 15s, shared with Havoc: Extinction  | 15s, shared with Havoc: Extinction  |
-| Poise Damage                               | 40                                  | 100                                 |
-| Impulse Type                               | 2                                   | Air, 0, 600                         |
 
 | Attribute                       | Havoc: Extinction                                    |
 | :------------------------------ | :--------------------------------------------------- |

@@ -33,31 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 
-| String | Talent 9% | Frames | MV/s        | Poise Damage | Impulse Type   |
-| :----- | :-------- | :----- | :---------- | :----------- | :-----------   |
-| 1-Hit  | 154.06%   | 30     | 308.12 %/s  | 112.13       | 3              |
-| 2-Hit  | 145.22%   | 32     | 272.29 %/s  | 105.7        | Heavy, 400, 0  |
-| 3-Hit  | 195.93%   | 79     | 148.81 %/s  | 142.61       | Heavy, 400, 0  |
-| 4-Hit  | 235.07%   | 87     | 162.12 %/s  | 171.1        | 5              |
+| String | Talent 9% | Frames | MV/s       |
+| :----- | :-------- | :----- | :--------- |
+| 1-Hit  | 154.06%   | 30     | 308.12 %/s |
+| 2-Hit  | 145.22%   | 32     | 272.29 %/s |
+| 3-Hit  | 195.93%   | 79     | 148.81 %/s |
+| 4-Hit  | 235.07%   | 87     | 162.12 %/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String       | Talent 9%  | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :--------  | :----- | :--- | :----------- | :----------- |
-| Spinning DMG | 114.87%    | -      | -    | 60           | 2            |
-| Final DMG    | 207.77%    | -      | -    | 120          | 5            |
+| String       | Talent 9% | Frames | MV/s |
+| :----------- | :-------- | :----- | :--- |
+| Spinning DMG | 114.87%   | -      | -    |
+| Final DMG    | 207.77%   | -      | -    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.85%   | 35           | 2            |
-| Low Plunge DMG  | 236.65%   | 150          | 4            |
-| High Plunge DMG | 294.34%   | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.85%   |
+| Low Plunge DMG  | 236.65%   |
+| High Plunge DMG | 294.34%   |
 
 </div>
 
@@ -76,7 +76,7 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='e' />
 
 | Attribute      | Charmed Cloudstrider |
-| :------------- | :--------            |
+| :------------- | :------------------- |
 | DMG \(T9%\)    | 391.68%              |
 | HP Cost        | 15% Max HP           |
 | Particles      | 2 (-)                |
@@ -87,8 +87,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type    | Plunge               |
 | Duration       | -                    |
 | CD             | 6s                   |
-| Poise Damage   | 150                  |
-| Impulse Type   | 7                    |
 
 </div>
 
@@ -104,20 +102,18 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute         | Burst         |
-| :---------------- | :--------     |
-| DMG \(T9%\)       | 629.68%       |
-| Healing           | 30% Max HP    |
-| GU                | 1U            |
-| ICD               | Standard      |
-| Snapshot          | -             |
-| Damage Element    | Pyro          |
-| Damage Type       | Burst         |
-| Energy Cost       | 60            |
-| Duration          | 12s           |
-| Cooldown          | 15s           |
-| Poise Damage      | 200           |
-| Impulse Type      | Air, 0, 600   |
+| Attribute      | Burst      |
+| :------------- | :--------- |
+| DMG \(T9%\)    | 629.68%    |
+| Healing        | 30% Max HP |
+| GU             | 1U         |
+| ICD            | Standard   |
+| Snapshot       | -          |
+| Damage Element | Pyro       |
+| Damage Type    | Burst      |
+| Energy Cost    | 60         |
+| Duration       | 12s        |
+| Cooldown       | 15s        |
 </div>
 
 **Notes**

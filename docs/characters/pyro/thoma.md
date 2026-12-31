@@ -33,30 +33,30 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :-------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit DMG | 81.56%    | 28     | 174.77%/s | 41.3         | 3            |
-| 2-Hit DMG | 80.15%    | 37     | 129.97%/s | 40.58        | 3            |
-| 3-Hit DMG | 49.22% ×2 | 31     | 190.53%/s | 24.95 x2     | 2 + 3        |
-| 4-Hit DMG | 123.75%   | 58     | 128.02%/s | 62.66        | 6            |
+| String    | Talent 9% | Frames | MV/s      |
+| :-------- | :-------- | :----- | :-------- |
+| 1-Hit DMG | 81.56%    | 28     | 174.77%/s |
+| 2-Hit DMG | 80.15%    | 37     | 129.97%/s |
+| 3-Hit DMG | 49.22% ×2 | 31     | 190.53%/s |
+| 4-Hit DMG | 123.75%   | 58     | 128.02%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String             | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----------------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack DMG | 207.14%   | 68     | 182.77%/s | 120          | 5            |
+| String             | Talent 9% | Frames | MV/s      |
+| :----------------- | :-------- | :----- | :-------- |
+| Charged Attack DMG | 207.14%   | 68     | 182.77%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| String          | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| String          | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -81,8 +81,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Pyro        |
 | Damage Type       | Skill       |
 | CD                | 15s         |
-| Poise Damage      | 150         |
-| Impulse Type      | 3           |
 
 | Attribute                         | Shield               |
 | :-------------------------------- | :------------------- |
@@ -117,8 +115,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost       | 80       | -              |
 | Duration          | -        | 15s            |
 | CD                | 20s      | -              |
-| Poise Damage      | 200      | 35             |
-| Impulse Type      | 3        | 2              |
 
 </div>
 

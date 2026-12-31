@@ -39,12 +39,12 @@ import Skill from '@site/src/components/char/Skill'
 
 
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  |   79.20%  |   30   | 158.4%/s  |   46.0575    |      3       |
-| 2-Hit  |   69.10%  |   22   | 188.45%/s |   40.2102    |      3       |
-| 3-Hit  |   90.90%  |   43   | 126.84%/s |   27 x2      |     3, 2     |
-| 4-Hit  |  116.00%  |   60   | 116%/s    |   67.6422    |      4       |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 79.20%    | 30     | 158.4%/s  |
+| 2-Hit  | 69.10%    | 22     | 188.45%/s |
+| 3-Hit  | 90.90%    | 43     | 126.84%/s |
+| 4-Hit  | 116.00%   | 60     | 116%/s    |
 
 
 </div>
@@ -52,9 +52,9 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| CA     |  194.00%  |   42   | 277.14%/s |   60 x2      | 2 + 6        |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 194.00%   | 42     | 277.14%/s |
 
 
 </div>
@@ -62,11 +62,11 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |  117.46%  |     25       |     2        |
-| Low Plunge DMG  |  234.86%  |    100       |     4        |
-| High Plunge DMG |  293.36%  |    150       |     7        |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 
 </div>
@@ -83,19 +83,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='e' />
 
 
-| Attribute      | Enigmatic Thrust         | Surging Blade               | 
-| :------------- | :-------------------     | :-------------------------- |
-| DMG \(T9%\)    |     455.6%               |      53.04%                 |
-| Particles      |     4 \(-\)              |      -                      |
-| GU             |     1U                   |      0U                     |
-| ICD            |     None                 |      None                   |
-| Snapshot       |     Dynamic              |      Dynamic                |
-| Damage Element |     Anemo                |      Anemo                  |
-| Damage Type    |     Skill                |      Skill                  |
-| Duration       |     Hold: 2.5s           |      -                      |
-| CD             |     12s                  | Surging Blade Interval: 10s |
-| Poise Damage   | Tap: 100<br /> Hold: 125 |      20                     |
-| Impulse Type   |     2                    |      3                      |
+| Attribute      | Enigmatic Thrust | Surging Blade               |
+| :------------- | :--------------- | :-------------------------- |
+| DMG \(T9%\)    | 455.6%           | 53.04%                      |
+| Particles      | 4 \(-\)          | -                           |
+| GU             | 1U               | 0U                          |
+| ICD            | None             | None                        |
+| Snapshot       | Dynamic          | Dynamic                     |
+| Damage Element | Anemo            | Anemo                       |
+| Damage Type    | Skill            | Skill                       |
+| Duration       | Hold: 2.5s       | -                           |
+| CD             | 12s              | Surging Blade Interval: 10s |
 
 
 </div>
@@ -115,19 +113,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='q'/>
 
 
-| Attribute         | Skill      | Bogglecat Box          | Vivid Shot       |
-| :---------------- | :--------- | :--------------------- | :--------------- |
-| DMG \(T9%\)       |  141.44%   |      87.04%            |   77.52%         |
-| GU                |  1U        |      1U                |   1U             |
-| ICD               | 3-hits/2.5s|      3-hits/2.5s       |  3-hits/2.5s     |
-| Snapshot          | Dynamic    |      Dynamic           |  Dynamic         |
-| Damage Element    | Anemo      |      Anemo             | Absorbed Element |
-| Damage Type       | Burst      |      Burst             |  Burst           |
-| Energy Cost       | 70         |      -                 |  -               |
-| Duration          | 12s        |      -                 |  -               |
-| Cooldown          | 18s        |      -                 |  -               |
-| Poise Damage      | 40         |      40                |  40              |
-| Impulse Type      | 3          |      2                 |  2               |
+| Attribute      | Skill       | Bogglecat Box | Vivid Shot       |
+| :------------- | :---------- | :------------ | :--------------- |
+| DMG \(T9%\)    | 141.44%     | 87.04%        | 77.52%           |
+| GU             | 1U          | 1U            | 1U               |
+| ICD            | 3-hits/2.5s | 3-hits/2.5s   | 3-hits/2.5s      |
+| Snapshot       | Dynamic     | Dynamic       | Dynamic          |
+| Damage Element | Anemo       | Anemo         | Absorbed Element |
+| Damage Type    | Burst       | Burst         | Burst            |
+| Energy Cost    | 70          | -             | -                |
+| Duration       | 12s         | -             | -                |
+| Cooldown       | 18s         | -             | -                |
 
 
 </div>

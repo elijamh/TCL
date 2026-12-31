@@ -32,32 +32,31 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1jFoJ_Xyz5iidLfE4RnGotElXWZc8HivfQkYO3Na6RSM/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data, checked against https://genshin-impact.fandom.com/wiki/Cooling_Treatment
 -->
 
-| String | Talent 9% | Frames | MV/s      | GU | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :- | :------- | :----------- | :----------- |
-| 1-Hit  | 87.37%    | 23     | 227.93%/s | 1U | Standard | 9.6          | 1            |
-| 2-Hit  | 75.86%    | 22     | 206.90%/s | 1U | Standard | 8.4          | 1            |
-| 3-Hit  | 119.06%   | 54     | 132.29%/s | 1U | Standard | 13.1         | 1            |
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      |
+| :----- | :-------- | :----- | :-------- | :-- | :------- |
+| 1-Hit  | 87.37%    | 23     | 227.93%/s | 1U  | Standard |
+| 2-Hit  | 75.86%    | 22     | 206.90%/s | 1U  | Standard |
+| 3-Hit  | 119.06%   | 54     | 132.29%/s | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU | ICD  | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :- | :--- | :----------- | :----------- |
-| CA     | 242.90%   | 73     | 199.64%/s | 50           | 1U | None | 50           | Air, 0, 600  |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  |
+| :----- | :-------- | :----- | :-------- | :----------- | :-- | :--- |
+| CA     | 242.90%   | 73     | 199.64%/s | 50           | 1U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -82,8 +81,6 @@ poise damage and impulse type are from datamined ability data, checked against h
 | Damage Element | Hydro                                          | Hydro                        | Hydro                        | -                 |
 | Damage Type    | Normal \(Nightsoul-aligned\)                   | Normal \(Nightsoul-aligned\) | Normal \(Nightsoul-aligned\) | -                 |
 | CD             | 1.8s                                           | 1.8s                         | -                            | 0.7s per enemy    |
-| Poise Damage   | 80                                             | 150                          | 80 / 150 \(Surging\)         | 25                |
-| Impulse Type   | 2                                              | 2                            | 2                            | 3                 |
 
 | Attribute                   | Nightsoul's Blessing                                                           |
 | :-------------------------- | :----------------------------------------------------------------------------- |
@@ -123,8 +120,6 @@ poise damage and impulse type are from datamined ability data, checked against h
 | Damage Type    | Burst \(Nightsoul-aligned\) |
 | Energy Cost    | 60                          |
 | Cooldown       | 15s                         |
-| Poise Damage   | 200                         |
-| Impulse Type   | 7                           |
 
 </div>
 

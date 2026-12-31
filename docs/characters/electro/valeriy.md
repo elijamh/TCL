@@ -53,23 +53,22 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Guard_Tactics:_Sword_and_Shield
 -->
 
-| String | Talent 9% | Poise Damage | Impulse Type |
-| :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 59.68%    | 34.00        | 3            |
-| 2-Hit  | 53.88%    | 30.69        | 3            |
-| 3-Hit  | 83.44%    | 47.53        | 4            |
+| String | Talent 9% |
+| :----- | :-------- |
+| 1-Hit  | 59.68%    |
+| 2-Hit  | 53.88%    |
+| 3-Hit  | 83.44%    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String                  | Talent 9% | Stamina Cost | GU  | ICD  | Damage Element | Poise Damage | Impulse Type |
-| :---------------------- | :-------- | :----------- | :-- | :--- | :------------- | :----------- | :----------- |
-| CA                      | 184.23%   | 20           | -   | -    | Physical       | 120          | 4            |
-| Point-Blank Bombardment | 389.64%   | -            | 1U  | None | Electro        | 140          | 3            |
+| String                  | Talent 9% | Stamina Cost | GU  | ICD  | Damage Element |
+| :---------------------- | :-------- | :----------- | :-- | :--- | :------------- |
+| CA                      | 184.23%   | 20           | -   | -    | Physical       |
+| Point-Blank Bombardment | 389.64%   | -            | 1U  | None | Electro        |
 
 | Attribute                         | Offensive Directive |
 | :-------------------------------- | :------------------ |
@@ -82,11 +81,11 @@ poise damage and impulse type are from datamined ability data and https://genshi
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -112,8 +111,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type               | Skill              |
 | Duration                  | 18s                |
 | CD                        | 10s                |
-| Poise Damage              | 60                 |
-| Impulse Type              | 3                  |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -140,8 +137,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Energy Cost    | 60        | 60                 |
 | Duration       | -         | 12s                |
 | Cooldown       | 15s       | 15s                |
-| Poise Damage   | 40        | 15                 |
-| Impulse Type   | 4         | 1                  |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

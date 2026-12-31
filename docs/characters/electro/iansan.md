@@ -43,34 +43,33 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/14Cz9g01vOPr2_Zj-n2sjhLazUQgIiKiepfASyASwYks/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Weighted_Spike
 the Skill and Swift Stormflight ICDs are from the same sources, KQMsim has no ICD for both
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 86.30%    | 21     | 246.57%/s | 43.70        | 3            |
-| 2-Hit  | 78.57%    | 25     | 188.57%/s | 39.78        | 3            |
-| 3-Hit  | 118.29%   | 53     | 133.91%/s | 59.90        | 3            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 86.30%    | 21     | 246.57%/s |
+| 2-Hit  | 78.57%    | 25     | 188.57%/s |
+| 3-Hit  | 118.29%   | 53     | 133.91%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String            | Talent 9% | Frames | MV/s      | Stamina Cost                       | GU  | ICD  | Poise Damage | Impulse Type |
-| :---------------- | :-------- | :----- | :-------- | :--------------------------------- | :-- | :--- | :----------- | :----------- |
-| CA                | 184.23%   | 52     | 212.57%/s | 25                                 | -   | -    | 120          | 5            |
-| Swift Stormflight | 154.68%   | 32     | 290.03%/s | 25 \(0 for the first after Skill\) | 1U  | 0.5s | 120          | 3            |
+| String            | Talent 9% | Frames | MV/s      | Stamina Cost                       | GU  | ICD  |
+| :---------------- | :-------- | :----- | :-------- | :--------------------------------- | :-- | :--- |
+| CA                | 184.23%   | 52     | 212.57%/s | 25                                 | -   | -    |
+| Swift Stormflight | 154.68%   | 32     | 290.03%/s | 25 \(0 for the first after Skill\) | 1U  | 0.5s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -94,8 +93,6 @@ the Skill and Swift Stormflight ICDs are from the same sources, KQMsim has no IC
 | Damage Element | Electro                     |
 | Damage Type    | Skill \(Nightsoul-aligned\) |
 | CD             | 16s                         |
-| Poise Damage   | 120                         |
-| Impulse Type   | 3                           |
 
 | Attribute                   | Nightsoul's Blessing                                                                                         |
 | :-------------------------- | :----------------------------------------------------------------------------------------------------------- |
@@ -129,8 +126,6 @@ the Skill and Swift Stormflight ICDs are from the same sources, KQMsim has no IC
 | Energy Cost          | 70                                                                                          |
 | Duration             | 12s                                                                                         |
 | Cooldown             | 18s                                                                                         |
-| Poise Damage         | 180                                                                                         |
-| Impulse Type         | Air, 100, 700                                                                               |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

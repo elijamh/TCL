@@ -32,30 +32,30 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String        | Talent 9% | Frames | MV/s      | GU  | Poise Damage | Impulse Type |
-| :------------ | :-------- | :----- | :-------- | :-- | :----------- | :----------- |
-| 1-Hit         | 64.33%    | 15     | 257.32%/s | 1U  | 7.35         | 1            |
-| 2-Hit         | 60.38%    | 21     | 172.51%/s | 1U  | 7.5          | 1            |
-| 3-Hit         | 69.77%    | 22     | 190.28%/s | 1U  | 7.5          | 1            |
-| 4-Hit         | 93.84%    | 60     | 93.84%/s  | 1U  | 9.45         | 2            |
+| String | Talent 9% | Frames | MV/s      | GU  |
+| :----- | :-------- | :----- | :-------- | :-- |
+| 1-Hit  | 64.33%    | 15     | 257.32%/s | 1U  |
+| 2-Hit  | 60.38%    | 21     | 172.51%/s | 1U  |
+| 3-Hit  | 69.77%    | 22     | 190.28%/s | 1U  |
+| 4-Hit  | 93.84%    | 60     | 93.84%/s  | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String         | Talent 9% | Frames | MV/s      | GU  | ICD  | Poise Damage | Impulse Type |
-| :------------- | :-------- | :----- | :-------- | :-- | :--- | :----------- | :----------- |
-| Charged Attack | 282.61%   | 89     | 190.52%/s | 1U  | 0.5s | 30           | 3            |
+| String         | Talent 9% | Frames | MV/s      | GU  | ICD  |
+| :------------- | :-------- | :----- | :-------- | :-- | :--- |
+| Charged Attack | 282.61%   | 89     | 190.52%/s | 1U  | 0.5s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | GU  | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :-- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 1U  | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 1U  | 50           | 3            |
-| High Plunge DMG | 260.76%   | 1U  | 100          | 4            |
+| Type            | Talent 9% | GU  |
+| :-------------- | :-------- | :-- |
+| Plunge DMG      | 104.41%   | 1U  |
+| Low Plunge DMG  | 208.77%   | 1U  |
+| High Plunge DMG | 260.76%   | 1U  |
 
 </div>
 
@@ -71,17 +71,15 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                | Skill                           |
-| :----------------------- | :------------------------------ |
-| HP Regen/hit \(T9%\)     | 1.27% Max HP + 147              |
-| Continuous Regen \(T9%\) | 6.8% Max HP + 783               |
-| Droplet DMG \(T9%\)      | 99.28%                          |
-| Particles                | 0                               |
-| GU                       | 1U                              |
-| Duration                 | 15s                             |
-| Cooldown                 | 32s                             |
-| Poise Damage             | Droplet: 40 <br/> Hydro app.: 0 |
-| Impulse Type             | Droplet: 4 <br/> Hydro app.: 0  |
+| Attribute                | Skill              |
+| :----------------------- | :----------------- |
+| HP Regen/hit \(T9%\)     | 1.27% Max HP + 147 |
+| Continuous Regen \(T9%\) | 6.8% Max HP + 783  |
+| Droplet DMG \(T9%\)      | 99.28%             |
+| Particles                | 0                  |
+| GU                       | 1U                 |
+| Duration                 | 15s                |
+| Cooldown                 | 32s                |
 
 </div>
 

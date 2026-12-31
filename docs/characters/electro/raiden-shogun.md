@@ -32,31 +32,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
-| :-------- | :-------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit DMG | 72.84%          | 24     | 182.10%/s | 36.88        | 3            |
-| 2-Hit DMG | 73%             | 19     | 230.53%/s | 36.96        | 3            |
-| 3-Hit DMG | 91.64%          | 32     | 171.83%/s | 46.4         | 4            |
-| 4-Hit DMG | 53.25% + 53.25% | 41     | 155.85%/s | 26.96 x2     | 3 + 4        |
-| 5-Hit DMG | 120.24%         | 56     | 128.83%/s | 60.88        | 5            |
+| String    | Talent 9%       | Frames | MV/s      |
+| :-------- | :-------------- | :----- | :-------- |
+| 1-Hit DMG | 72.84%          | 24     | 182.10%/s |
+| 2-Hit DMG | 73%             | 19     | 230.53%/s |
+| 3-Hit DMG | 91.64%          | 32     | 171.83%/s |
+| 4-Hit DMG | 53.25% + 53.25% | 41     | 155.85%/s |
+| 5-Hit DMG | 120.24%         | 56     | 128.83%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String             | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----------------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| Charged Attack DMG | 182.96%   | 41     | 267.75%/s | 120          | 4            |
+| String             | Talent 9% | Frames | MV/s      |
+| :----------------- | :-------- | :----- | :-------- |
+| Charged Attack DMG | 182.96%   | 41     | 267.75%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| String          | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| String          | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -82,8 +82,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type                       | Skill           | Skill              |
 | Duration                          | 25s             | -                  |
 | CD                                | 10s             | -                  |
-| Poise Damage                      | 80              | 2                  |
-| Impulse Type                      | 30              | 2                  |
 
 </div>
 
@@ -100,47 +98,45 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Effect                                    | Initial Slash                                     | Basic Attacks            |
-| :---------------------------------------- | :------------------------------------------------ | :----------------------- |
-| Musou no Hitotachi Base Slash DMG \(T9%\) | 681.36%                                           | -                        |
-| Resolve Bonus \(T9%\)                     | 6.61% ATK DMG Per Stack                           | 1.23% ATK DMG Per Stack  |
-| Resolve Stacks Gained \(T9%\)             | 0.19 Per Energy Consumed                          | 0.19 Per Energy Consumed |
-| Musou Isshin Energy Restoration \(T9%\)   | -                                                 | 2.4                      |
-| GU                                        | 2U                                                | 1U                       |
-| ICD                                       | None                                              | Standard                 |
-| Snapshot                                  | Dynamic                                           | Dynamic                  |
-| Damage Element                            | Electro                                           | Electro                  |
-| Damage Type                               | Burst                                             | Burst                    |
-| Energy Cost                               | 90                                                | -                        |
-| Musou Isshin Duration                     | -                                                 | ~7s                      |
-| CD                                        | 18 s                                              | -                        |
-| Poise Damage                              | Beginning Animation: 400 <br/> Burst: 150         | \(see below\)            |
-| Impulse Type                              | Beginning Animation: Heavy, 800, 0 <br/> Burst: 2 | \(see below\)            |
+| Effect                                    | Initial Slash            | Basic Attacks            |
+| :---------------------------------------- | :----------------------- | :----------------------- |
+| Musou no Hitotachi Base Slash DMG \(T9%\) | 681.36%                  | -                        |
+| Resolve Bonus \(T9%\)                     | 6.61% ATK DMG Per Stack  | 1.23% ATK DMG Per Stack  |
+| Resolve Stacks Gained \(T9%\)             | 0.19 Per Energy Consumed | 0.19 Per Energy Consumed |
+| Musou Isshin Energy Restoration \(T9%\)   | -                        | 2.4                      |
+| GU                                        | 2U                       | 1U                       |
+| ICD                                       | None                     | Standard                 |
+| Snapshot                                  | Dynamic                  | Dynamic                  |
+| Damage Element                            | Electro                  | Electro                  |
+| Damage Type                               | Burst                    | Burst                    |
+| Energy Cost                               | 90                       | -                        |
+| Musou Isshin Duration                     | -                        | ~7s                      |
+| CD                                        | 18 s                     | -                        |
 
 </div>
 
-| String    | Talent 9%      | Frames | 60 resolve MV | MV/s (60 resolve) | Poise Damage | Impulse Type |
-| :-------- | :------------- | :----- | :------------ | :---------------- | :----------- | :----------- |
-| 1-Hit DMG | 75.24%         | 25     | 73.8%         | 357.7%/s          | 40.67        | 3            |
-| 2-Hit DMG | 73.93%         | 22     | 73.8%         | 402.9%/s          | 39.96        | 3            |
-| 3-Hit DMG | 90.52%         | 22     | 73.8%         | 448.15%/s         | 48.93        | 4            |
-| 4-Hit DMG | 51.95% + 52.1% | 64     | 73.8% x 2     | 343.16%/s         | 28.11 x2     | 3 + 4        |
-| 5-Hit DMG | 124.36%        | 65     | 73.8%         | 182.92%/s         | 67.22        | 4            |
+| String    | Talent 9%      | Frames | 60 resolve MV | MV/s (60 resolve) |
+| :-------- | :------------- | :----- | :------------ | :---------------- |
+| 1-Hit DMG | 75.24%         | 25     | 73.8%         | 357.7%/s          |
+| 2-Hit DMG | 73.93%         | 22     | 73.8%         | 402.9%/s          |
+| 3-Hit DMG | 90.52%         | 22     | 73.8%         | 448.15%/s         |
+| 4-Hit DMG | 51.95% + 52.1% | 64     | 73.8% x 2     | 343.16%/s         |
+| 5-Hit DMG | 124.36%        | 65     | 73.8%         | 182.92%/s         |
 
 
-| String             | Talent 9%                  | Frames | 60 resolve MV | MV/s (60 resolve) | Poise Damage | Impulse Type |
-| :----------------- | :------------------------- | :----- | :------------ | :---------------- | :----------- | :----------- |
-| Charged Attack DMG | 103.6% + 125.06%           | 64     | 73.8% x 2     | 352.74%/s         | 60 x2        | 4 + 5        |
-| N1C                | 75.24% + 103.6% + 125.06%  | 94     | 73.8% x 3     | 335.30%/s         | -            | -            |
-| N2C                | 149.17% + 103.6% + 125.06% | 121    | 73.8% x 4     | 333.73%/s         | -            | -            |
-| N3C                | 239.69% + 103.6% + 125.06% | 151    | 73.8% x 5     | 332.72%/s         | -            | -            |
-| N4C                | 343.74% + 103.6% + 125.06% | 200    | 73.8% x 7     | 326.70%/s         | -            | -            |
+| String             | Talent 9%                  | Frames | 60 resolve MV | MV/s (60 resolve) |
+| :----------------- | :------------------------- | :----- | :------------ | :---------------- |
+| Charged Attack DMG | 103.6% + 125.06%           | 64     | 73.8% x 2     | 352.74%/s         |
+| N1C                | 75.24% + 103.6% + 125.06%  | 94     | 73.8% x 3     | 335.30%/s         |
+| N2C                | 149.17% + 103.6% + 125.06% | 121    | 73.8% x 4     | 333.73%/s         |
+| N3C                | 239.69% + 103.6% + 125.06% | 151    | 73.8% x 5     | 332.72%/s         |
+| N4C                | 343.74% + 103.6% + 125.06% | 200    | 73.8% x 7     | 326.70%/s         |
 
-| String          | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 296.36%   | 150          | 7            |
+| String          | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 296.36%   |
 
 **Notes**
 

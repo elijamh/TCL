@@ -52,32 +52,31 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1H2uTneGE3-4m8FZNwV_clkeH_LEY_FbSHn285f-uFqY/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Allegoria
 -->
 
-| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit  | 59.80%    | 18     | 199.33%/s | 1U  | Standard | 6.60         | 2            |
-| 2-Hit  | 50.38%    | 22     | 137.40%/s | 1U  | Standard | 5.60         | 2            |
-| 3-Hit  | 78.52%    | 52     | 90.60%/s  | 1U  | Standard | 8.70         | 2            |
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      |
+| :----- | :-------- | :----- | :-------- | :-- | :------- |
+| 1-Hit  | 59.80%    | 18     | 199.33%/s | 1U  | Standard |
+| 2-Hit  | 50.38%    | 22     | 137.40%/s | 1U  | Standard |
+| 3-Hit  | 78.52%    | 52     | 90.60%/s  | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :-- | :--- | :----------- | :----------- |
-| CA     | 190.94%   | 99     | 115.72%/s | 50           | 1U  | None | 100          | 2            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  |
+| :----- | :-------- | :----- | :-------- | :----------- | :-- | :--- |
+| CA     | 190.94%   | 99     | 115.72%/s | 50           | 1U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -104,8 +103,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type               | Skill                                    |
 | Duration                  | Shield: 20s <br/> ATK Bonus: 20s         |
 | CD                        | 16s                                      |
-| Poise Damage              | 50                                       |
-| Impulse Type              | 2                                        |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -133,8 +130,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Energy Cost    | 60        | -                                     |
 | Duration       | -         | 20s                                   |
 | Cooldown       | 15s       | -                                     |
-| Poise Damage   | 100       | 50                                    |
-| Impulse Type   | 2         | 2                                     |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

@@ -39,34 +39,33 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1phqJvYI0JrhBQ5NHPftz4RkhNQ1M798a-zfZb25wl9A/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Oath_of_Hunting_Shadows
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type  |
-| :----- | :-------- | :----- | :-------- | :----------- | :------------ |
-| 1-Hit  | 99.32%    | 19     | 313.64%/s | 56.6         | 3             |
-| 2-Hit  | 94.85%    | 12     | 474.25%/s | 54           | 3             |
-| 3-Hit  | 62.80% ×2 | 40     | 188.40%/s | 35.8 ×2      | Heavy, 300, 0 |
-| 4-Hit  | 42.50% ×3 | 32     | 239.06%/s | 24.23 ×3     | 2, 3, 3       |
-| 5-Hit  | 165.37%   | 60     | 165.37%/s | 94.2         | 5             |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 99.32%    | 19     | 313.64%/s |
+| 2-Hit  | 94.85%    | 12     | 474.25%/s |
+| 3-Hit  | 62.80% ×2 | 40     | 188.40%/s |
+| 4-Hit  | 42.50% ×3 | 32     | 239.06%/s |
+| 5-Hit  | 165.37%   | 60     | 165.37%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type  |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :------------ |
-| CA     | 235.42%   | 66     | 214.02%/s | 20           | 120          | Air, 250, 650 |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost |
+| :----- | :-------- | :----- | :-------- | :----------- |
+| CA     | 235.42%   | 66     | 214.02%/s | 20           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -92,8 +91,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Element | Electro                            | Electro                  | Electro                     | Electro                             | Electro                              | Electro       |
 | Damage Type    | Normal                             | Normal                   | Normal                      | Normal                              | Normal                               | Skill         |
 | Interval       | -                                  | -                        | -                           | -                                   | -                                    | 10s           |
-| Poise Damage   | 35                                 | 25                       | 25                          | 25                                  | 25 ×3                                | 20            |
-| Impulse Type   | 2                                  | 2                        | 3                           | Heavy, 300, 0                       | 2, 2, Heavy, 300, 0                  | 2             |
 
 | Attribute | Night Vigil |
 | :-------- | :---------- |
@@ -124,8 +121,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type    | Burst       |
 | Energy Cost    | 60          |
 | Cooldown       | 15s         |
-| Poise Damage   | 50 ×5       |
-| Impulse Type   | 3           |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

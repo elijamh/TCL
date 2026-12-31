@@ -44,33 +44,31 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1jmmWW0RXjYt6VbQjcdumUQaMxAhJDA5zqjubkTqiglg/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Kitchen_Skills
-Burst impulse type is Air, 50, 800 in the datamine and 5 on the wiki, needs in-game testing
 -->
 
-| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 94.71%          | 17     | 334.27%/s | 47.95        | 3            |
-| 2-Hit  | 87.44%          | 29     | 180.91%/s | 44.27        | 3            |
-| 3-Hit  | 60.63% + 74.10% | 62     | 130.38%/s | 34.11 ×2     | 3            |
+| String | Talent 9%       | Frames | MV/s      |
+| :----- | :-------------- | :----- | :-------- |
+| 1-Hit  | 94.71%          | 17     | 334.27%/s |
+| 2-Hit  | 87.44%          | 29     | 180.91%/s |
+| 3-Hit  | 60.63% + 74.10% | 62     | 130.38%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 212.04%   | 53     | 240.05%/s | 25           | 120          | 4            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost |
+| :----- | :-------- | :----- | :-------- | :----------- |
+| CA     | 212.04%   | 53     | 240.05%/s | 25           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -96,8 +94,6 @@ Burst impulse type is Air, 50, 800 in the datamine and 5 on the wiki, needs in-g
 | Interval       | -                       | 0.98s          | 10s           |
 | Duration       | -                       | 20s            | -             |
 | CD             | Tap: 15s <br/> Hold: 6s | -              | -             |
-| Poise Damage   | 100                     | 30             | 20            |
-| Impulse Type   | 1                       | 1              | 3             |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -124,8 +120,6 @@ Burst impulse type is Air, 50, 800 in the datamine and 5 on the wiki, needs in-g
 | Damage Type     | Burst              |
 | Energy Cost     | 60                 |
 | Cooldown        | 15s                |
-| Poise Damage    | 150                |
-| Impulse Type    | Air, 50, 800       |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

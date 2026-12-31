@@ -32,39 +32,39 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :-------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit DMG | 74.73%    | 15     | 298.92%/s | 14.19        | 1            |
-| 2-Hit DMG | 71.73%    | 21     | 204.94%/s | 13.62        | 1            |
-| 3-Hit DMG | 94.8%     | 38     | 149.68%/s | 18           | 1            |
-| 4-Hit DMG | 59.72% x2 | 67     | 106.96%/s | 7.56 ×2      | 1            |
+| String    | Talent 9% | Frames | MV/s      |
+| :-------- | :-------- | :----- | :-------- |
+| 1-Hit DMG | 74.73%    | 15     | 298.92%/s |
+| 2-Hit DMG | 71.73%    | 21     | 204.94%/s |
+| 3-Hit DMG | 94.8%     | 38     | 149.68%/s |
+| 4-Hit DMG | 59.72% x2 | 67     | 106.96%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String                   | Talent 9% | Frames | MV/s    | Poise Damage        | Impulse Type |
-| :----------------------- | :-------- | :----- | :------ | :------------------ | :----------- |
-| Aimed Shot               | 80.58%    | 25     | 193.39% | 10 \(Headshot: 30\) | 2            |
-| Fully-Charged Aimed Shot | 210.8%    | 96     | 131.75% | 20 \(Headshot: 60\) | 5            |
+| String                   | Talent 9% | Frames | MV/s    |
+| :----------------------- | :-------- | :----- | :------ |
+| Aimed Shot               | 80.58%    | 25     | 193.39% |
+| Fully-Charged Aimed Shot | 210.8%    | 96     | 131.75% |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Breakthrough' />
 
-| String                | Talent 9%     | Frames | MV/s          | Poise Damage | Impulse Type |
-| :-------------------- | :------------ | :----- | :------------ | :----------- | :----------- |
-| Breakthrough Barb DMG | 19.68% Max HP | 42     | 28.13% Max HP | 100          | 3            |
+| String                | Talent 9%     | Frames | MV/s          |
+| :-------------------- | :------------ | :----- | :------------ |
+| Breakthrough Barb DMG | 19.68% Max HP | 42     | 28.13% Max HP |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -86,19 +86,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute           | Skill                      |
-| :------------------ | :------------------------- |
-| DMG \(T9%\)         | 38.44% Max HP              |
-| Particles           | 4 \(-\)                    |
-| GU                  | 1U                         |
-| ICD                 | Standard                   |
-| Snapshot            | -                          |
-| Damage Element      | Hydro                      |
-| Damage Type         | Skill                      |
-| Max Duration (Hold) | 3s                         |
-| CD                  | 10s                        |
-| Poise Damage        | 120                        |
-| Impulse Type        | Air, 400, 800              |
+| Attribute           | Skill         |
+| :------------------ | :------------ |
+| DMG \(T9%\)         | 38.44% Max HP |
+| Particles           | 4 \(-\)       |
+| GU                  | 1U            |
+| ICD                 | Standard      |
+| Snapshot            | -             |
+| Damage Element      | Hydro         |
+| Damage Type         | Skill         |
+| Max Duration (Hold) | 3s            |
+| CD                  | 10s           |
 
 </div>
 
@@ -130,8 +128,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost    | 70            | -               |
 | Duration       | 15s           | -               |
 | CD             | 18s           | -               |
-| Poise Damage   | 100           | Air, 200, 600   |
-| Impulse Type   | 30            | 1               |
 
 </div>
 

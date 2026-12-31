@@ -38,37 +38,35 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1Fxk8KZtVJjY2P9BX5IIy4oNHIcPqCTi6zqrdAn335dY/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Royal_Reed_Archery
-the wiki lists 150 poise damage for Plunge DMG instead of 10
 -->
 
-| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 96.66%          | 17     | 341.15%/s | 18.88        | 1            |
-| 2-Hit  | 43.72% + 48.89% | 32     | 173.64%/s | 8.79 ×2      | 1            |
-| 3-Hit  | 135.93%         | 60     | 135.93%/s | 25.81        | 1            |
+| String | Talent 9%       | Frames | MV/s      |
+| :----- | :-------------- | :----- | :-------- |
+| 1-Hit  | 96.66%          | 17     | 341.15%/s |
+| 2-Hit  | 43.72% + 48.89% | 32     | 173.64%/s |
+| 3-Hit  | 135.93%         | 60     | 135.93%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type                                  | Talent 9%                | Frames | MV/s                         | GU  | ICD  | Poise Damage        | Impulse Type      |
-| :------------------------------------ | :----------------------- | :----- | :--------------------------- | :-- | :--- | :------------------ | :---------------- |
-| Aimed Shot \(0 Energy\)               | 80.58%                   | 26     | 185.95%/s                    | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully-Charged Aimed Shot              | 210.80%                  | 83     | 152.39%/s                    | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
-| Fully-Charged Aimed Shot \(A1\)       | 210.80%                  | 24     | 527.00%/s                    | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
-| Shadowpiercing Shot                   | 238.00% ATK + 228.75% EM | 379    | 37.68%/s ATK + 36.21%/s EM   | 2U  | None | 150                 | 2                 |
-| Shadowpiercing Shot \(A1, 20 Energy\) | 238.00% ATK + 228.75% EM | 37     | 385.95%/s ATK + 370.95%/s EM | 2U  | None | 150                 | 2                 |
+| Type                                  | Talent 9%                | Frames | MV/s                         | GU  | ICD  |
+| :------------------------------------ | :----------------------- | :----- | :--------------------------- | :-- | :--- |
+| Aimed Shot \(0 Energy\)               | 80.58%                   | 26     | 185.95%/s                    | -   | -    |
+| Fully-Charged Aimed Shot              | 210.80%                  | 83     | 152.39%/s                    | 1U  | None |
+| Fully-Charged Aimed Shot \(A1\)       | 210.80%                  | 24     | 527.00%/s                    | 1U  | None |
+| Shadowpiercing Shot                   | 238.00% ATK + 228.75% EM | 379    | 37.68%/s ATK + 36.21%/s EM   | 2U  | None |
+| Shadowpiercing Shot \(A1, 20 Energy\) | 238.00% ATK + 228.75% EM | 37     | 385.95%/s ATK + 370.95%/s EM | 2U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -93,8 +91,6 @@ the wiki lists 150 poise damage for Plunge DMG instead of 10
 | Damage Element     | Electro                                 |
 | Damage Type        | Skill                                   |
 | CD                 | 8s                                      |
-| Poise Damage       | 50                                      |
-| Impulse Type       | 4                                       |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -120,8 +116,6 @@ the wiki lists 150 poise damage for Plunge DMG instead of 10
 | Energy Cost    | 60                             |
 | Duration       | 8s                             |
 | Cooldown       | 15s                            |
-| Poise Damage   | Same as Normal Attacks         |
-| Impulse Type   | 2                              |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

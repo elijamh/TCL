@@ -33,31 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 88.80%    | 28     | 190.29%/s | 37.8         | 3            |
-| 2-Hit  | 83.74%    | 20     | 251.22%/s | 35.1         | 3            |
-| 3-Hit  | 110.76%   | 36     | 184.60%/s | 48.6         | 3            |
-| 4-Hit  | 121.03%   | 52     | 139.65%/s | 54           | 3            |
-| 5-Hit  | 145.52%   | 80     | 109.14%/s | 60.3         | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 88.80%    | 28     | 190.29%/s |
+| 2-Hit  | 83.74%    | 20     | 251.22%/s |
+| 3-Hit  | 110.76%   | 36     | 184.60%/s |
+| 4-Hit  | 121.03%   | 52     | 139.65%/s |
+| 5-Hit  | 145.52%   | 80     | 109.14%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| CA     | 297.67%   | 56     | 318.93%/s | 200          | Air, 0, 1050 |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 297.67%   | 56     | 318.93%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -84,8 +84,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type       | Skill       |
 | Max Duration      | 5s          |
 | CD                | 6s          |
-| Poise Damage      | 250         |
-| Impulse Type      | 9           |
 
 </div>
 
@@ -106,24 +104,20 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute                     | Burst              |
-| :---------------------------- | :----------------- |
-| Burst DMG \(T9%\)             | 722.16%            |
-| Field Enter/Exit DMG \(T9%\)  | 133.28%            |
-| Burst Healing \(T9%\)         | 427.04% ATK + 3132 |
-| Continuous Healing \(T9%\)    | 42.7% ATK + 313    |
-| GU                            | 2U                 |
-| ICD                           | None               |
-| Snapshot                      | Snapshots          |
-| Damage Element                | Anemo              |
-| Damage Type                   | Burst              |
-| Energy Cost                   | 80                 |
-| Duration                      | 10s                |
-| CD                            | 20s                |
-| Burst Poise Damage            | 400                |
-| Burst Impulse Type            | 4                  |
-| Field Enter/Exit Poise Damage | 50                 |
-| Field Enter/Exit Impulse Type | 2                  |
+| Attribute                    | Burst              |
+| :--------------------------- | :----------------- |
+| Burst DMG \(T9%\)            | 722.16%            |
+| Field Enter/Exit DMG \(T9%\) | 133.28%            |
+| Burst Healing \(T9%\)        | 427.04% ATK + 3132 |
+| Continuous Healing \(T9%\)   | 42.7% ATK + 313    |
+| GU                           | 2U                 |
+| ICD                          | None               |
+| Snapshot                     | Snapshots          |
+| Damage Element               | Anemo              |
+| Damage Type                  | Burst              |
+| Energy Cost                  | 80                 |
+| Duration                     | 10s                |
+| CD                           | 20s                |
 
 </div>
 

@@ -32,21 +32,21 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String   | Talent 9%                | Frames | MV/s      | Poise Damage          | Impulse Type |
-| :------- | :----------------------- | :----- | :-------- | :-------------------- | :----------- |
-| 1-Hit    | 63.71%                   | 26     | 147.02%/s | 42.16                 | 3            |
-| 2-Hit    | 62.65%                   | 23     | 163.43%/s | 41.46                 | 3            |
-| 3-Hit    | 86.8%                    | 53     | 98.26%/s  | 57.44                 | 3            |
-| 4-Hit    | 25.13% + 27.64% + 32.67% | 45     | 113.92%/s | 16.63 + 18.29 + 21.62 | 3            |
-| 5-Hit    | 104.46%                  | 78     | 80.35%/s  | 69.13                 | 5            |
+| String | Talent 9%                | Frames | MV/s      |
+| :----- | :----------------------- | :----- | :-------- |
+| 1-Hit  | 63.71%                   | 26     | 147.02%/s |
+| 2-Hit  | 62.65%                   | 23     | 163.43%/s |
+| 3-Hit  | 86.8%                    | 53     | 98.26%/s  |
+| 4-Hit  | 25.13% + 27.64% + 32.67% | 45     | 113.92%/s |
+| 5-Hit  | 104.46%                  | 78     | 80.35%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String   | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| CA       | 124.1%    | 48     | 155.13%/s | 120          | 5            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 124.1%    | 48     | 155.13%/s |
 
 </div>
 <div class='talent-columns'>
@@ -73,21 +73,19 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute                    | Skill                                                                                        |
-| :--------------------------- | :------------------------------------------------------------------------------------------- |
-| Skill DMG \(T9%\)            | 386.78%                                                                                      |
-| Declension DMG Bonus \(T9%\) | 96.7%/stack                                                                                  |
-| Conviction DMG Bonus         | 193.39%                                                                                      |
-| Particles                    | 0-1 Stack: 2 \(-\) <br/> 2-3 Stacks: 2~3 \(1:1\) <br/> 4 Stacks: 3 \(-\)                     |
-| GU                           | 2U                                                                                           |
-| ICD                          | None                                                                                         |
-| Snapshot                     | -                                                                                            |
-| Damage Element               | Anemo                                                                                        |
-| Damage Type                  | Elemental Skill                                                                              |
-| Declension Duration          | 60s                                                                                          |
-| CD                           | 10s                                                                                          |
-| Poise Damage                 | 0 Stacks: 150 <br/> 1 Stack: 175 <br/> 2 Stacks: 200 <br/> 3 Stacks: 225 <br/> 4 Stacks: 250 |
-| Impulse Type                 | 0-3 Stacks: 4 <br/> 4 Stacks: 6                                                              |
+| Attribute                    | Skill                                                                    |
+| :--------------------------- | :----------------------------------------------------------------------- |
+| Skill DMG \(T9%\)            | 386.78%                                                                  |
+| Declension DMG Bonus \(T9%\) | 96.7%/stack                                                              |
+| Conviction DMG Bonus         | 193.39%                                                                  |
+| Particles                    | 0-1 Stack: 2 \(-\) <br/> 2-3 Stacks: 2~3 \(1:1\) <br/> 4 Stacks: 3 \(-\) |
+| GU                           | 2U                                                                       |
+| ICD                          | None                                                                     |
+| Snapshot                     | -                                                                        |
+| Damage Element               | Anemo                                                                    |
+| Damage Type                  | Elemental Skill                                                          |
+| Declension Duration          | 60s                                                                      |
+| CD                           | 10s                                                                      |
 
 </div>
 
@@ -113,8 +111,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type    | Elemental Burst            | Elemental Burst  |
 | Energy Cost    | 40                         | 40               |
 | CD             | 12s                        | 12s              |
-| Poise Damage   | 100                        | 25               |
-| Impulse Type   | 7                          | 2                |
 
 </div>
 

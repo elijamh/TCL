@@ -34,34 +34,34 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%  | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :--------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 164.86%    | 44     | 224.81%/s | 101.2        | 3            |
-| 2-Hit  | 171.87%    | 48     | 214.84%/s | 105.8        | 3            |
-| 3-Hit  | 104.35% x2 | 65     | 192.65%/s | 65.55 x2     | 3            |
-| 4-Hit  | 206.95%    | 54     | 229.94%/s | 129.95       | 3            |
-| 5-Hit  | 131.97% x2 | 116    | 136.52%/s | 69.21 x2     | 6            |
+| String | Talent 9%  | Frames | MV/s      |
+| :----- | :--------- | :----- | :-------- |
+| 1-Hit  | 164.86%    | 44     | 224.81%/s |
+| 2-Hit  | 171.87%    | 48     | 214.84%/s |
+| 3-Hit  | 104.35% x2 | 65     | 192.65%/s |
+| 4-Hit  | 206.95%    | 54     | 229.94%/s |
+| 5-Hit  | 131.97% x2 | 116    | 136.52%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type         | Talent 9% | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----------- | :----------- |
-| Spinning DMG | 126.4%    | 60           | 3            |
-| Final DMG    | 228.55%   | 120          | 6            |
-| Stamina Cost | 40/s      | -            | -            |
-| Max Duration | 5s        | -            | -            |
+| Type         | Talent 9% |
+| :----------- | :-------- |
+| Spinning DMG | 126.4%    |
+| Final DMG    | 228.55%   |
+| Stamina Cost | 40/s      |
+| Max Duration | 5s        |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -86,8 +86,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Cryo        | Cryo        | Cryo           |
 | Damage Type       | Skill       | Skill       | Skill          |
 | CD                | 4s          | 10s         | -              |
-| Poise Damage      | 120         | 150         | 50             |
-| Impulse Type      | 3           | 5           | 1              |
 
 </div>
 
@@ -112,25 +110,21 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute                        | Skill         | Lightfall Sword |
-| :------------------------------- | :------------ | :-------------- |
-| Skill DMG \(T9%\)                | 417.52%       | -               |
-| Lightfall Sword Base DMG \(T9%\) | -             | 674.34%         |
-| DMG Per Stack \(T9%\)            | -             | 137.78%         |
-| GU                               | 2U            | None            |
-| ICD                              | None          | None            |
-| Snapshot                         | Dynamic       | Dynamic         |
-| Damage Element                   | Cryo          | Physical        |
-| Damage Type                      | Burst         | Burst           |
-| Energy Cost                      | 80            | -               |
-| Duration                         | -             | 7s              |
-| CD                               | 20s           | -               |
-| Poise Damage                     | 0\*           | 400             |
-| Impulse Type                     | Air, 0, 800\* | Air, 0, 800     |
+| Attribute                        | Skill   | Lightfall Sword |
+| :------------------------------- | :------ | :-------------- |
+| Skill DMG \(T9%\)                | 417.52% | -               |
+| Lightfall Sword Base DMG \(T9%\) | -       | 674.34%         |
+| DMG Per Stack \(T9%\)            | -       | 137.78%         |
+| GU                               | 2U      | None            |
+| ICD                              | None    | None            |
+| Snapshot                         | Dynamic | Dynamic         |
+| Damage Element                   | Cryo    | Physical        |
+| Damage Type                      | Burst   | Burst           |
+| Energy Cost                      | 80      | -               |
+| Duration                         | -       | 7s              |
+| CD                               | 20s     | -               |
 
 </div>
-
-\* Beginning of the animation affect does 400 Poise Damage and has Impulse Type 3.
 
 **Notes**
 
@@ -173,10 +167,6 @@ import Passive from '@site/src/components/char/Passive'
 
 <TabItem value='a1' label='Ascension 1'>
 <Passive char={char} passive={0} />
-
-| Poise Damage | Impulse Type |
-| :----------- | :----------- |
-| 180          | 3            |
 
 **Notes**
 

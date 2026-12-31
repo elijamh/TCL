@@ -32,29 +32,29 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames  | MV/s       | Poise Damage | Impulse Type |
-| :----- | :-------- | :-----  | :---       | :----------- | :----------- |
-| 1-Hit  | 84.7%     | 23      | 220.96 %/s | 9.35         | 1            |
-| 2-Hit  | 73.37%    | 35      | 125.78 %/s | 8.13         | 1            |
-| 3-Hit  | 109.8%    | 74      | 89.03 %/s  | 12.11        | 2            |
+| String | Talent 9% | Frames | MV/s       |
+| :----- | :-------- | :----- | :--------- |
+| 1-Hit  | 84.7%     | 23     | 220.96 %/s |
+| 2-Hit  | 73.37%    | 35     | 125.78 %/s |
+| 3-Hit  | 109.8%    | 74     | 89.03 %/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s        | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :---        | :----------- | :----------- |
-| CA     | 170.9%    | 79     | 129.8 %/s   | 80           | 3            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| CA     | 170.9%    | 79     | 129.8 %/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.4%    | 5            | 2            |
-| Low Plunge DMG  | 208.8%    | 50           | 3            |
-| High Plunge DMG | 260.8%    | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.4%    |
+| Low Plunge DMG  | 208.8%    |
+| High Plunge DMG | 260.8%    |
 
 </div>
 
@@ -69,20 +69,18 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute         | Tap                                   | Hold                                  |
-| :-------------    | :--------                             | :--------                             |
-| DMG \(T9%\)       | 114.2%<br/>'Snappy Silhouette': 66.6% | 236.6%<br/>'Focused Impression': 69%  |
-| Particles         | 3 (-)                                 | 5 (-)                                 |
-| Trigger Interval  | 'Snappy Silhouette': 1.5s             | 'Focused Impression': 1.5s            |
-| Duration          | 'Snappy Silhouette': 6s               | 'Focused Impression': 12s             |
-| GU                | 1U<br/>'Snappy Silhouette': 1U        | 1U<br/>'Focused Impression': 1U       |
-| ICD               | Standard                              | Standard                              |
-| Snapshot          | Dynamic                               | Dynamic                               |
-| Damage Element    | Cryo                                  | Cryo                                  |
-| Damage Type       | Skill                                 | Skill                                 |   
-| CD                | 12s                                   | 18s                                   |
-| Poise Damage      | 50<br/>'Snappy Silhouette': 20        | 50<br/>'Focused Impression': 20       |
-| Impulse Type      | 2<br/>'Snappy Silhouette': 2          | 2<br/>'Focused Impression': 2         |
+| Attribute        | Tap                                   | Hold                                 |
+| :--------------- | :------------------------------------ | :----------------------------------- |
+| DMG \(T9%\)      | 114.2%<br/>'Snappy Silhouette': 66.6% | 236.6%<br/>'Focused Impression': 69% |
+| Particles        | 3 (-)                                 | 5 (-)                                |
+| Trigger Interval | 'Snappy Silhouette': 1.5s             | 'Focused Impression': 1.5s           |
+| Duration         | 'Snappy Silhouette': 6s               | 'Focused Impression': 12s            |
+| GU               | 1U<br/>'Snappy Silhouette': 1U        | 1U<br/>'Focused Impression': 1U      |
+| ICD              | Standard                              | Standard                             |
+| Snapshot         | Dynamic                               | Dynamic                              |
+| Damage Element   | Cryo                                  | Cryo                                 |
+| Damage Type      | Skill                                 | Skill                                |
+| CD               | 12s                                   | 18s                                  |
 
 </div>
 **Notes**
@@ -98,20 +96,18 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute         | Cast              | Kamera            |
-| :---------------- | :----             | :-----            |
-| DMG \(T9%\)       | 131.9%            | 11%               |
-| Healing           | 436% ATK + 3270   | 15.7% ATK + 116   |
-| GU                | 2U                | 1U                |
-| ICD               | None              | 4 hits/4s         |
-| Snapshot          | -                 | Snapshot          |
-| Damage Element    | Cryo              | Cryo              |
-| Damage Type       | Burst             | Burst             |
-| Energy Cost       | 80                | -                 |
-| Duration          | -                 | 4s                |
-| Cooldown          | 20s               | -                 |
-| Poise Damage      | 200               | 25                |
-| Impulse Type      | 2                 | 1                 |
+| Attribute      | Cast            | Kamera          |
+| :------------- | :-------------- | :-------------- |
+| DMG \(T9%\)    | 131.9%          | 11%             |
+| Healing        | 436% ATK + 3270 | 15.7% ATK + 116 |
+| GU             | 2U              | 1U              |
+| ICD            | None            | 4 hits/4s       |
+| Snapshot       | -               | Snapshot        |
+| Damage Element | Cryo            | Cryo            |
+| Damage Type    | Burst           | Burst           |
+| Energy Cost    | 80              | -               |
+| Duration       | -               | 4s              |
+| Cooldown       | 20s             | -               |
 
 </div>
 
@@ -179,12 +175,10 @@ import Constellation from '@site/src/components/char/Constellation'
 <TabItem value='c6' label='C6'>
 <Constellation char={char} constellation={6} />
 
-| Attribute     | Coordinated Attack |
-| :--------     | :----------------- |
-| GU            | 1U                 |
-| ICD           | None               |
-| Poise Damage  | 100                |
-| Impulse Type  | 2                  |
+| Attribute | Coordinated Attack |
+| :-------- | :----------------- |
+| GU        | 1U                 |
+| ICD       | None               |
 </TabItem>
 </Tabs>
 

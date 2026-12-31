@@ -36,31 +36,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s   | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :----- | :----------- | :----------- |
-| 1-Hit  | 154.76    | 32     | 290.18 | 112.64       | 3            |
-| 2-Hit  | 148.22    | 33     | 269.49 | 107.88       | 3            |
-| 3-Hit  | 187.22    | 59     | 138.58 | 136.27       | 3            |
-| 4-Hit  | 227.46    | 86     | 158.69 | 165.55       | 5            |
+| String | Talent 9% | Frames | MV/s   |
+| :----- | :-------- | :----- | :----- |
+| 1-Hit  | 154.76    | 32     | 290.18 |
+| 2-Hit  | 148.22    | 33     | 269.49 |
+| 3-Hit  | 187.22    | 59     | 138.58 |
+| 4-Hit  | 227.46    | 86     | 158.69 |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG |  114.87   |  ?     |   ?  | 60           | 2            |
-| Final DMG    |  207.77   |  ?     |   ?  | 120          | 5            |
+| String       | Talent 9% | Frames | MV/s |
+| :----------- | :-------- | :----- | :--- |
+| Spinning DMG | 114.87    | ?      | ?    |
+| Final DMG    | 207.77    | ?      | ?    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03    | 35           | 2            |
-| Low Plunge DMG  | 274.01    | 150          | 4            |
-| High Plunge DMG | 342.25    | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03    |
+| Low Plunge DMG  | 274.01    |
+| High Plunge DMG | 342.25    |
 
 
 </div>
@@ -95,16 +95,6 @@ import Skill from '@site/src/components/char/Skill'
 | CD             | 10s           |
 | Spiritbreath Thorn CD | 9s     |
 
-|                    | Poise Damage | Impulse type |
-| :----------------- | :----------- | :----------- |
-| Upward Thrust      | 75           | Air, 0, 600  |
-| Spiritbreath Thorn | 25           | 3            |
-| Frost DMG          | 25           | 1            |
-| Level 0            | 150          | 5            |
-| Level 1-3 Cryo     | 70           | 5            |
-| Level 1-3 Phys     | 70           | 5            |
-| Level 4            | 150          | 5            |
-
 </div>
 
 **Notes**
@@ -121,17 +111,15 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute         | Primary   |
-| :---------------- | :-------- |
-| DMG \(T9%\)       | 541.28    |
-| GU                | 1U        |
-| Damage Element    | Cryo      |
-| Damage Type       | Burst     |
-| Energy Cost       | 60        |
-| Duration          | 10s       |
-| Cooldown          | 15s       |
-| Poise Damage      | 200       |
-| Impulse Type      | 3         |
+| Attribute      | Primary |
+| :------------- | :------ |
+| DMG \(T9%\)    | 541.28  |
+| GU             | 1U      |
+| Damage Element | Cryo    |
+| Damage Type    | Burst   |
+| Energy Cost    | 60      |
+| Duration       | 10s     |
+| Cooldown       | 15s     |
 
 </div>
 

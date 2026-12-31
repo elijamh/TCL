@@ -44,40 +44,38 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/18E4Aa-DlVSUdM_B8LQOsIDraX_ghxuNaM59zpAo1mLc/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Ehecatl%27s_Roar
-the wiki lists 52 poise damage for Blade Roller 2-Hit and impulse type 3 for both Follow-Up Beats
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 95.15%    | 20     | 285.45%/s | 62.5         | 3            |
-| 2-Hit  | 50.29% ×2 | 46     | 131.19%/s | 31.9 ×2      | 3            |
-| 3-Hit  | 134.02%   | 57     | 141.07%/s | 86.7         | 3            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 95.15%    | 20     | 285.45%/s |
+| 2-Hit  | 50.29% ×2 | 46     | 131.19%/s |
+| 3-Hit  | 134.02%   | 57     | 141.07%/s |
 
-| Blade Roller | Talent 9%   | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
-| :----------- | :---------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit        | 102.92% DEF | 20     | 308.76%/s | 1U  | Standard | 52.8         | 2            |
-| 2-Hit        | 101.13% DEF | 28     | 216.71%/s | 1U  | Standard | 51.9         | 2            |
-| 3-Hit        | 120.92% DEF | 30     | 241.84%/s | 1U  | Standard | 62.1         | 2            |
-| 4-Hit        | 158.05% DEF | 68     | 139.46%/s | 1U  | Standard | 81.1         | 5            |
+| Blade Roller | Talent 9%   | Frames | MV/s      | GU  | ICD      |
+| :----------- | :---------- | :----- | :-------- | :-- | :------- |
+| 1-Hit        | 102.92% DEF | 20     | 308.76%/s | 1U  | Standard |
+| 2-Hit        | 101.13% DEF | 28     | 216.71%/s | 1U  | Standard |
+| 3-Hit        | 120.92% DEF | 30     | 241.84%/s | 1U  | Standard |
+| 4-Hit        | 158.05% DEF | 68     | 139.46%/s | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 167.80%   | 41     | 245.56%/s | 20           | 120          | 3            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost |
+| :----- | :-------- | :----- | :-------- | :----------- |
+| CA     | 167.80%   | 41     | 245.56%/s | 20           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9%   | Poise Damage | Impulse Type |
-| :-------------- | :---------- | :----------- | :----------- |
-| Plunge DMG      | 117.46% DEF | 25           | 2            |
-| Low Plunge DMG  | 234.86% DEF | 100          | 4            |
-| High Plunge DMG | 293.36% DEF | 150          | 7            |
+| Damage Type     | Talent 9%   |
+| :-------------- | :---------- |
+| Plunge DMG      | 117.46% DEF |
+| Low Plunge DMG  | 234.86% DEF |
+| High Plunge DMG | 293.36% DEF |
 
 </div>
 
@@ -102,8 +100,6 @@ the wiki lists 52 poise damage for Blade Roller 2-Hit and impulse type 3 for bot
 | Damage Element         | Geo                         |
 | Damage Type            | Skill \(Nightsoul-aligned\) |
 | Source Sample Duration | 15s                         |
-| Poise Damage           | 100                         |
-| Impulse Type           | 3                           |
 
 | Attribute                   | Nightsoul's Blessing                                                                                         |
 | :-------------------------- | :----------------------------------------------------------------------------------------------------------- |
@@ -139,8 +135,6 @@ the wiki lists 52 poise damage for Blade Roller 2-Hit and impulse type 3 for bot
 | Energy Cost           | 60                          | -                                     | -                                   |
 | Duration              | -                           | -                                     | 12s                                 |
 | Cooldown              | 15s                         | -                                     | -                                   |
-| Poise Damage          | 75                          | 75 ×2                                 | -                                   |
-| Impulse Type          | 3                           | 3, 4                                  | -                                   |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

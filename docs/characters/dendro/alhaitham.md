@@ -36,35 +36,35 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 90.99%    | 21     | 259.97%/s | 58.5         | 3            |
-| 2-Hit  | 93.24%    | 28     | 199.80%/s | 59.5         | 3            |
-| 3-Hit  | 62.79% x2 | 50     | 150.70%/s | 39 x2        | 2 + 3        |
-| 4-Hit  | 122.67%   | 50     | 245.34%/s | 77           | 4            |
-| 5-Hit  | 154.05%   | 73     | 126.62%/s | 101          | 5            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 90.99%    | 21     | 259.97%/s |
+| 2-Hit  | 93.24%    | 28     | 199.80%/s |
+| 3-Hit  | 62.79% x2 | 50     | 150.70%/s |
+| 4-Hit  | 122.67%   | 50     | 245.34%/s |
+| 5-Hit  | 154.05%   | 73     | 126.62%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9%  | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :--------- | :----- | :-------- | :----------- | :----------- |
-| CA     | 101.51% x2 | 50     | 243.65%/s | 60 x2        | 2 + 6        |
-| N1C    | 294.01%    | 79     | 223.31%/s | -            | -            |
-| N2C    | 387.27%    | 102    | 227.81%/s | -            | -            |
-| N3C    | 512.85%    | 150    | 205.14%/s | -            | -            |
-| N4C    | 635.52%    | 186    | 205.01%/s | -            | -            |
+| String | Talent 9%  | Frames | MV/s      |
+| :----- | :--------- | :----- | :-------- |
+| CA     | 101.51% x2 | 50     | 243.65%/s |
+| N1C    | 294.01%    | 79     | 223.31%/s |
+| N2C    | 387.27%    | 102    | 227.81%/s |
+| N3C    | 512.85%    | 150    | 205.14%/s |
+| N4C    | 635.52%    | 186    | 205.01%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -89,8 +89,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element | Dendro                                 | Dendro                                                                                                                                                                  |
 | Damage Type    | Skill                                  | Skill                                                                                                                                                                   |
 | CD             | 18s                                    | 1.6s                                                                                                                                                                    |
-| Poise Damage   | 100                                    | 50                                                                                                                                                                      |
-| Impulse Type   | 3                                      | 2                                                                                                                                                                       |
 
 </div>
 
@@ -131,8 +129,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type      | Burst                                                        |
 | Energy Cost      | 70                                                           |
 | Cooldown         | 18s                                                          |
-| Poise Damage     | 35                                                           |
-| Impulse Type     | 2                                                            |
 
 </div>
 

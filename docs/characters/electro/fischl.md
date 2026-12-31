@@ -35,32 +35,32 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String        | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :------------ | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit         | 81.05%    | 25     | 194.52%/s | 12           | 1            |
-| 2-Hit         | 85.95%    | 23     | 224.22%/s | 12.9         | 1            |
-| 3-Hit         | 106.81%   | 38     | 168.65%/s | 15.9         | 1            |
-| 4-Hit         | 106.02%   | 32     | 198.79%/s | 15.6         | 1            |
-| 5-Hit         | 132.4%    | 37     | 214.70%/s | 19.71        | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 81.05%    | 25     | 194.52%/s |
+| 2-Hit  | 85.95%    | 23     | 224.22%/s |
+| 3-Hit  | 106.81%   | 38     | 168.65%/s |
+| 4-Hit  | 106.02%   | 32     | 198.79%/s |
+| 5-Hit  | 132.4%    | 37     | 214.70%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type          | Talent 9% | Frames | MV/s       | GU  | Poise Damage        | Impulse Type |
-| :------------ | :-------- | :----- | :--------- | :-- | :------------------ | :----------- |
-| Aimed Shot    | 80.58%    | 25     | 193.39%/s  | -   | 10 \(Headshot: 30\) | 2            |
-| Fully Charged | 210.8%    | 96     | 131.75%/s  | 1U  | 20 \(Headshot: 60\) | 5            |
+| Type          | Talent 9% | Frames | MV/s      | GU  |
+| :------------ | :-------- | :----- | :-------- | :-- |
+| Aimed Shot    | 80.58%    | 25     | 193.39%/s | -   |
+| Fully Charged | 210.8%    | 96     | 131.75%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge Impact   | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge Impact   | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -88,8 +88,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type      | Skill   |
 | Summon CD        | 25s     |
 | Reposition CD    | 1s      |
-| Poise Damage     | 80      |
-| Impulse Type     | 2       |
 
 </div>
 
@@ -112,8 +110,6 @@ import Skill from '@site/src/components/char/Skill'
 | Total Hits             | 10          |
 | Damage Element         | Electro     |
 | Damage Type            | Skill       |
-| Poise Damage           | 10          |
-| Impulse Type           | 1           |
 
 **Notes**
 
@@ -139,8 +135,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost       | 60             |
 | Duration          | 2s             |
 | CD                | 15s            |
-| Poise Damage      | 150            |
-| Impulse Type      | 3              |
 
 </div>
 
@@ -184,8 +178,6 @@ import Passive from '@site/src/components/char/Passive'
 | GU             | 1U                     |
 | Damage Element | Electro                |
 | Damage Type    | Charged Attack         |
-| Poise Damage   | 40                     |
-| Impulse Type   | 1                      |
 
 **Notes**
 
@@ -204,8 +196,6 @@ import Passive from '@site/src/components/char/Passive'
 | ICD              | None    |
 | Damage Elemental | Electro |
 | Damage Type      | Skill   |
-| Poise Damage     | 40      |
-| Impulse Type     | 1       |
 
 **Notes**
 
@@ -235,8 +225,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | Coordinated Attack | 22%           |
 | Damage Element     | Physical      |
 | Damage Type        | Normal Attack |
-| Poise Damage       | 30            |
-| Impulse Type       | 0             |
 
 **Notes**
 
@@ -267,8 +255,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | GU                      | 2U                                      |
 | ICD                     | Shared With **Midnight Phantasmagoria** |
 | Damage Type             | Elemental Burst                         |
-| Poise Damage            | 500                                     |
-| Impulse Type            | 2                                       |
 
 **Notes**
 
@@ -297,8 +283,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | Damage Element     | Electro     |
 | Damage Type        | Skill       |
 | Duration           | 12s         |
-| Poise Damage       | 10          |
-| Impulse Type       | 0           |
 
 **Notes**
 

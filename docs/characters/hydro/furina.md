@@ -40,36 +40,35 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 take frames (with hitlag -> na column) and mv/s from https://docs.google.com/spreadsheets/d/1l5DOZ6RgYYMIxMtJtd7oQNL9WWVNXcQL0nwan7q7QGc/edit?usp=sharing
 Furina frames: https://docs.google.com/spreadsheets/d/1nNKfwu7BISm78JpPX6-fLFFRFU2r19a42hr15potaD0/edit#gid=0
-take poise damage (rounded to 2 decimal points) and impulse type from https://genshin-impact.fandom.com/wiki/Interruption_Resistance/Data or the character's wiki page
 -->
 
-| String             | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type  |
-| :----------------- | :-------- | :----- | :-------- | :----------- | :------------ |
-| 1-Hit              | 88.90%    | 31     | 172.06%/s | 50.55        | 3             |
-| 2-Hit              | 80.34%    | 23     | 209.58%/s | 48.43        | 3             |
-| 3-Hit              | 101.27%   | 35     | 173.61%/s | 57.17        | Heavy, 0, 450 |
-| 4-Hit              | 134.66%   | 53     | 152.45%/s | 79.66        | 3             |
-| Spiritbreath Thorn | 17.38%    | -      | -         | 20           | 2             |
-| Surging Blade      | 17.38%    | -      | -         | 20           | 2             |
+| String             | Talent 9% | Frames | MV/s      |
+| :----------------- | :-------- | :----- | :-------- |
+| 1-Hit              | 88.90%    | 31     | 172.06%/s |
+| 2-Hit              | 80.34%    | 23     | 209.58%/s |
+| 3-Hit              | 101.27%   | 35     | 173.61%/s |
+| 4-Hit              | 134.66%   | 53     | 152.45%/s |
+| Spiritbreath Thorn | 17.38%    | -      | -         |
+| Surging Blade      | 17.38%    | -      | -         |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
 <!-- sword -->
-| String | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :--- | :----------- | :----------- |
-| CA     | 136.35%   | 37     |      | 120          | 5            |
+| String | Talent 9% | Frames | MV/s |
+| :----- | :-------- | :----- | :--- |
+| CA     | 136.35%   | 37     |      |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -99,8 +98,6 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 | Damage Type    | Skill                      | Skill             | Skill                     | Skill                   |
 | Duration       | 30s                        | -                 | -                         | -                       |
 | CD             | 20s                        | -                 | -                         | -                       |
-| Poise Damage   | 20                         | 15                | 10                        | 30                      |
-| Impulse Type   | 2                          | 2                 | 2                         | 3                       |
 
 | Attribute       | Singer of Many Waters |
 | :-------------- | :-------------------- |
@@ -138,8 +135,6 @@ take poise damage (rounded to 2 decimal points) and impulse type from https://ge
 | Energy Cost                                            | 60            |
 | Duration                                               | 18s           |
 | Cooldown                                               | 15s           |
-| Poise Damage                                           | 120           |
-| Impulse Type                                           | 3             |
 
 </div>
 

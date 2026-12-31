@@ -34,14 +34,14 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 75.84%    | 26     | 175.02%/s | 14.4         | 1            |
-| 2-Hit  | 85%       | 27     | 188.89%/s | 16.14        | 1            |
-| 3-Hit  | 101.75%   | 33     | 185.00%/s | 19.32        | 1            |
-| 4-Hit  | 104.75%   | 32     | 196.41%/s | 19.89        | 1            |
-| 5-Hit  | 111.86%   | 33     | 203.38%/s | 21.24        | 1            |
-| 6-Hit  | 133.67%   | 66     | 121.52%/s | 25.38        | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 75.84%    | 26     | 175.02%/s |
+| 2-Hit  | 85%       | 27     | 188.89%/s |
+| 3-Hit  | 101.75%   | 33     | 185.00%/s |
+| 4-Hit  | 104.75%   | 32     | 196.41%/s |
+| 5-Hit  | 111.86%   | 33     | 203.38%/s |
+| 6-Hit  | 133.67%   | 66     | 121.52%/s |
 
 </div>
 <div class='talent-columns'>
@@ -50,22 +50,22 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Riptide' />
 </div>
 
-| Type          | Talent 9%   | Frames | MV/s      | GU  | Poise Damage        | Impulse Type |
-| :------------ | :---------- | :----- | :-------- | :-- | :------------------ | :----------- |
-| Aimed Shot    | 80.58%      | 25     | 193.39%/s | -   | 10 \(Headshot: 30\) | 2            |
-| Fully Charged | 210.8%      | 94     | 134.55%/s | 1U  | 20 \(Headshot: 60\) | 5            |
-| Riptide Flash | 21.08% \* 3 | -      | -         | 1U  | -                   | -            |
-| Riptide Burst | 105.4%      | -      | -         | 2U  | -                   | -            |
+| Type          | Talent 9%   | Frames | MV/s      | GU  |
+| :------------ | :---------- | :----- | :-------- | :-- |
+| Aimed Shot    | 80.58%      | 25     | 193.39%/s | -   |
+| Fully Charged | 210.8%      | 94     | 134.55%/s | 1U  |
+| Riptide Flash | 21.08% \* 3 | -      | -         | 1U  |
+| Riptide Burst | 105.4%      | -      | -         | 2U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 10           | 2            |
-| Low Plunge DMG  | 234.86%   | 50           | 2            |
-| High Plunge DMG | 293.36%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -95,33 +95,31 @@ import Skill from '@site/src/components/char/Skill'
 | Max Duration              | 30s      |
 | Preemptive CD             | 6s ~ 36s |
 | Max CD                    | 45s      |
-| Poise Damage              | 51.75    |
-| Impulse Type              | 3        |
 
 </div> 
 <div class='talent-columns'>
 <Skill char={char} skill='e' sectionFilter='Normal Attack' />
 
-| String | Talent 9%     | Frames | MV/s      | Poise Damage  | Impulse Type |
-| :----- | :------------ | :----- | :-------- | :------------ | :----------- |
-| 1-Hit  | 71.42%        | 16     | 267.83%/s | 40.68         | 3            |
-| 2-Hit  | 76.47%        | 17     | 269.89%/s | 43.56         | 3            |
-| 3-Hit  | 103.49%       | 40     | 155.24%/s | 58.95         | 3            |
-| 4-Hit  | 110.13%       | 41     | 161.17%/s | 62.73         | 3            |
-| 5-Hit  | 101.59%       | 30     | 203.18%/s | 57.87         | 3            |
-| 6-Hit  | 65.1% + 69.2% | 82     | 98.27%/s  | 37.08 + 39.42 | 6 x2         |
-| GU     | 1U            | -      | -         | -             | -            |
+| String | Talent 9%     | Frames | MV/s      |
+| :----- | :------------ | :----- | :-------- |
+| 1-Hit  | 71.42%        | 16     | 267.83%/s |
+| 2-Hit  | 76.47%        | 17     | 269.89%/s |
+| 3-Hit  | 103.49%       | 40     | 155.24%/s |
+| 4-Hit  | 110.13%       | 41     | 161.17%/s |
+| 5-Hit  | 101.59%       | 30     | 203.18%/s |
+| 6-Hit  | 65.1% + 69.2% | 82     | 98.27%/s  |
+| GU     | 1U            | -      | -         |
 
 </div> 
 <div class='talent-columns'>
 <Skill char={char} skill='e' sectionFilter='Charged Attack' />
 
-| String         | Talent 9%       | Frames | MV/s      | GU  | Poise Damage | Impulse Type |
-| :------------- | :-------------- | :----- | :-------- | :-- | :----------- | :----------- |
-| Charged Attack | 110.6% + 132.25 | 55     | 264.93%/s | 1U  | 63 + 75.33   | 2 + 6        |
-| N1C            | 314.27%         | 84     | 224.48%/s | 1U  | -            | -            |
-| N2C            | 390.74%         | 100    | 234.44%/s | 1U  | -            | -            |
-| N3C            | 494.23%         | 133    | 222.96%/s | 1U  | -            | -            |
+| String         | Talent 9%       | Frames | MV/s      | GU  |
+| :------------- | :-------------- | :----- | :-------- | :-- |
+| Charged Attack | 110.6% + 132.25 | 55     | 264.93%/s | 1U  |
+| N1C            | 314.27%         | 84     | 224.48%/s | 1U  |
+| N2C            | 390.74%         | 100    | 234.44%/s | 1U  |
+| N3C            | 494.23%         | 133    | 222.96%/s | 1U  |
 
 </div> 
 <div class='talent-columns'>
@@ -136,8 +134,6 @@ import Skill from '@site/src/components/char/Skill'
 | Snapshot          | No            |
 | Damage Element    | Hydro         |
 | Damage Type       | Skill         |
-| Poise Damage      | 100           |
-| Impulse Type      | 2             |
 
 </div>
 
@@ -170,8 +166,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Refund     | 20           |
 | CD                | 15s          |
 | MV/s              | 611.3%/s     |
-| Poise Damage      | 200          |
-| Impulse Type      | 5            |
 
 </div>
 <div class='talent-columns'>
@@ -190,8 +184,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost       | 60          | --            |
 | CD                | 15s         | --            |
 | MV/s              | 505.7%/s    | --            |
-| Poise Damage      | 250         | 100           |
-| Impulse Type      | 7           | 7             |
 
 </div>
 
@@ -274,11 +266,6 @@ import Constellation from '@site/src/components/char/Constellation'
 
 <TabItem value='c4' label='C4'>
 <Constellation char={char} constellation={4} />
-
-| Name          | Poise Damage | Impulse Type |
-| :------------ | :----------- | :----------- |
-| Riptide Flash | 15 x3        | 2 x3         |
-| Riptide Slash | 100          | 2            |
 
 **Notes**
 

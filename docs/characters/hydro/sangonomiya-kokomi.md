@@ -33,33 +33,31 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String        | Talent 9% | Frames | MV/s      | GU  | Poise Damage | Impulse Type |
-| :------------ | :-------- | :----- | :-------- | :-- | :----------- | :----------- |
-| 1-Hit         | 116.24%   | 14     | 498.17%/s | 1U  | 12.82        | 1 / 3\*      |
-| 2-Hit         | 104.62%   | 30     | 209.24%/s | 1U  | 11.53        | 1 / 3\*      |
-| 3-Hit         | 160.32%   | 65     | 147.99%/s | 1U  | 17.68        | 1 / 3\*      |
+| String | Talent 9% | Frames | MV/s      | GU  |
+| :----- | :-------- | :----- | :-------- | :-- |
+| 1-Hit  | 116.24%   | 14     | 498.17%/s | 1U  |
+| 2-Hit  | 104.62%   | 30     | 209.24%/s | 1U  |
+| 3-Hit  | 160.32%   | 65     | 147.99%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String             | Talent 9% | Frames | MV/s      | GU  | Poise Damage | Impulse Type      |
-| :----------------- | :-------- | :----- | :-------- | :-- | :----------- | :---------------- |
-| Charged Attack DMG | 252.14%   | 61     | 248.01%/s | 1U  | 100          | 1 / Air, 0, 600\* |
+| String             | Talent 9% | Frames | MV/s      | GU  |
+| :----------------- | :-------- | :----- | :-------- | :-- |
+| Charged Attack DMG | 252.14%   | 61     | 248.01%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | GU  | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :-- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | -   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 1U  | 50           | 3            |
-| High Plunge DMG | 260.76%   | 1U  | 100          | 4            |
+| Type            | Talent 9% | GU  |
+| :-------------- | :-------- | :-- |
+| Plunge DMG      | 104.41%   | -   |
+| Low Plunge DMG  | 208.77%   | 1U  |
+| High Plunge DMG | 260.76%   | 1U  |
 
 </div>
-
-\* During her Elemental Burst, **Ceremonial Garment**.
 
 **Notes**
 
@@ -79,25 +77,21 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='e' />
 
-| Attribute          | Skill                    |
-| :----------------- | :----------------------- |
-| Ripple DMG \(T9%\) | 185.62%                  |
-| Particles          | 0~1 (1:2)                |
-| GU                 | 1U                       |
-| ICD                | None                     |
-| Snapshot           | Snapshot                 |
-| Damage Element     | Hydro                    |
-| Damage Type        | Skill                    |
-| HP Regen \(T9%\)   | 7.48% Max HP + 862       |
-| Duration           | 12s                      |
-| Tick Rate          | 2s                       |
-| Cooldown           | 20s                      |
-| Poise Damage       | 50 / 100\*               |
-| Impulse Type       | 1                        |
+| Attribute          | Skill              |
+| :----------------- | :----------------- |
+| Ripple DMG \(T9%\) | 185.62%            |
+| Particles          | 0~1 (1:2)          |
+| GU                 | 1U                 |
+| ICD                | None               |
+| Snapshot           | Snapshot           |
+| Damage Element     | Hydro              |
+| Damage Type        | Skill              |
+| HP Regen \(T9%\)   | 7.48% Max HP + 862 |
+| Duration           | 12s                |
+| Tick Rate          | 2s                 |
+| Cooldown           | 20s                |
 
 </div>
-
-\* During her Elemental Burst, **Ceremonial Garment**.
 
 **Notes**
 
@@ -127,8 +121,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type       | Burst         |
 | Energy Cost       | 70            |
 | Cooldown          | 18s           |
-| Poise Damage      | 250           |
-| Impulse Type      | 3             |
 
 </div>
 

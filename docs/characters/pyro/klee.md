@@ -33,29 +33,29 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | Motion Value | GU  | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :----------- | :-- | :----------- | :----------- |
-| 1-Hit  | 122.67%   | 31     | 237.43%/s    | 1U  | 65           | 3            |
-| 2-Hit  | 106.08%   | 38     | 167.49%/s    | 1U  | 65           | 3            |
-| 3-Hit  | 152.86%   | 77     | 119.11%/s    | 1U  | 130          | 5            |
+| String | Talent 9% | Frames | Motion Value | GU  |
+| :----- | :-------- | :----- | :----------- | :-- |
+| 1-Hit  | 122.67%   | 31     | 237.43%/s    | 1U  |
+| 2-Hit  | 106.08%   | 38     | 167.49%/s    | 1U  |
+| 3-Hit  | 152.86%   | 77     | 119.11%/s    | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | Motion Value | GU  | ICD  | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :----------- | :-- | :--- | :----------- | :----------- |
-| CA     | 267.51%   | 58     | 276.73%/s    | 1U  | 0.5s | 180          | 8            |
+| String | Talent 9% | Frames | Motion Value | GU  | ICD  |
+| :----- | :-------- | :----- | :----------- | :-- | :--- |
+| CA     | 267.51%   | 58     | 276.73%/s    | 1U  | 0.5s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -83,8 +83,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Pyro                             | Pyro      |
 | Damage Type       | Skill                            | Skill     |
 | CD                | 20s                              | -         |
-| Poise Damage      | 40                               | 40        |
-| Impulse Type      | 3                                | 3         |
 
 </div>
 
@@ -116,8 +114,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost       | 60             |
 | Duration          | 10s            |
 | CD                | 15s            |
-| Poise Damage      | 25             |
-| Impulse Type      | 0              |
 
 </div>
 
@@ -190,8 +186,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | ICD            | Standard (shared with Burst) |
 | Damage Element | Pyro                         |
 | Damage Type    | Elemental Burst              |
-| Poise Damage   | 25                           |
-| Impulse Type   | 0                            |
 
 **Notes**
 
@@ -223,8 +217,6 @@ import Constellation from '@site/src/components/char/Constellation'
 | Type              | GU  | ICD  |
 | :---------------- | :-- | :--- |
 | Sparkly Explosion | 2U  | None |
-| Poise Damage      | 120 |      |
-| Impulse Type      | 5   |      |
 
 **Notes**
 

@@ -37,34 +37,32 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames and mv/s are left out: there is no frame sheet and KQMsim does not have this character yet
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Cragbiter
-the wiki lists 100 poise damage / Air, 20, 600 for Mounted and 75 / Air, 100, 600 for Independent
 -->
 
-| String | Talent 9%       | Poise Damage  | Impulse Type |
-| :----- | :-------------- | :------------ | :----------- |
-| 1-Hit  | 90.76%          | 45.95         | 3            |
-| 2-Hit  | 50.65% + 56.28% | 25.64 + 28.49 | 3            |
-| 3-Hit  | 129.39%         | 65.51         | 3            |
-| 4-Hit  | 142.27%         | 72.03         | 4            |
+| String | Talent 9%       |
+| :----- | :-------------- |
+| 1-Hit  | 90.76%          |
+| 2-Hit  | 50.65% + 56.28% |
+| 3-Hit  | 129.39%         |
+| 4-Hit  | 142.27%         |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 206.98%   | 25           | 120          | 5            |
+| String | Talent 9% | Stamina Cost |
+| :----- | :-------- | :----------- |
+| CA     | 206.98%   | 25           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -89,8 +87,6 @@ the wiki lists 100 poise damage / Air, 20, 600 for Mounted and 75 / Air, 100, 60
 | Damage Type    | Skill \(Nightsoul-aligned\)          | Skill \(Nightsoul-aligned\)   |
 | Interval       | 0.5s                                 | 2s                            |
 | CD             | 20s                                  | -                             |
-| Poise Damage   | 75                                   | 50                            |
-| Impulse Type   | 3                                    | 3                             |
 
 | Attribute                   | Nightsoul's Blessing                                                                                            |
 | :-------------------------- | :-------------------------------------------------------------------------------------------------------------- |
@@ -112,18 +108,16 @@ the wiki lists 100 poise damage / Air, 20, 600 for Mounted and 75 / Air, 100, 60
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute      | Burst         |
-| :------------- | :------------ |
-| DMG \(T9%\)    | 654.16% DEF   |
-| GU             | 1U            |
-| ICD            | None          |
-| Damage Element | Geo           |
-| Damage Type    | Burst         |
-| Energy Cost    | 70            |
-| Duration       | 12s           |
-| Cooldown       | 18s           |
-| Poise Damage   | 150           |
-| Impulse Type   | Air, 100, 700 |
+| Attribute      | Burst       |
+| :------------- | :---------- |
+| DMG \(T9%\)    | 654.16% DEF |
+| GU             | 1U          |
+| ICD            | None        |
+| Damage Element | Geo         |
+| Damage Type    | Burst       |
+| Energy Cost    | 70          |
+| Duration       | 12s         |
+| Cooldown       | 18s         |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

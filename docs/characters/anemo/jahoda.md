@@ -55,34 +55,32 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/18YvIoV1Ym1jDhlcTK_DOnKoKFRjkCyElpFCD8p8jncY/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Strike_While_the_Arrow's_Hot
-Coordinated Assistance Robot impulse type is 2 in the datamine and 3 on the wiki
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 76.56%    | 30     | 153.12%/s | 14.50        | 1            |
-| 2-Hit  | 35.33% ×2 | 48     | 88.32%/s  | 6.70 ×2      | 1            |
-| 3-Hit  | 94.06%    | 88     | 64.13%/s  | 17.90        | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 76.56%    | 30     | 153.12%/s |
+| 2-Hit  | 35.33% ×2 | 48     | 88.32%/s  |
+| 3-Hit  | 94.06%    | 88     | 64.13%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type                     | Talent 9% | Frames | MV/s      | GU  | ICD  | Poise Damage        | Impulse Type      |
-| :----------------------- | :-------- | :----- | :-------- | :-- | :--- | :------------------ | :---------------- |
-| Aimed Shot               | 80.58%    | 15     | 322.32%/s | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully-Charged Aimed Shot | 210.80%   | 85     | 148.80%/s | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Type                     | Talent 9% | Frames | MV/s      | GU  | ICD  |
+| :----------------------- | :-------- | :----- | :-------- | :-- | :--- |
+| Aimed Shot               | 80.58%    | 15     | 322.32%/s | -   | -    |
+| Fully-Charged Aimed Shot | 210.80%   | 85     | 148.80%/s | 1U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -108,8 +106,6 @@ Coordinated Assistance Robot impulse type is 2 in the datamine and 3 on the wiki
 | Interval       | -          | -              | -            | 1.93s                   |
 | Duration       | -          | -              | -            | 20s                     |
 | CD             | 15s        | -              | -            | -                       |
-| Poise Damage   | 80         | 80             | 120          | 35                      |
-| Impulse Type   | 3          | 3              | 3            | 2                       |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -137,8 +133,6 @@ Coordinated Assistance Robot impulse type is 2 in the datamine and 3 on the wiki
 | Energy Cost     | 70        | -                                                              |
 | Duration        | -         | 12s                                                            |
 | Cooldown        | 18s       | -                                                              |
-| Poise Damage    | 120       | 30                                                             |
-| Impulse Type    | 2         | 2                                                              |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

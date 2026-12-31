@@ -53,34 +53,33 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1iOPmOa6RcDB2yTt4lP2phoZ4gCHe0x217bP427Fl3vY/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Radiant_Wingslash
 Denial of Darkness ICD is 0.3s in KQMsim, standard in the datamine and on the wiki, the result is the same for one Skill use
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 83.87%    | 19     | 264.85%/s | 47.80        | 3            |
-| 2-Hit  | 75.33%    | 14     | 322.84%/s | 42.90        | 3            |
-| 3-Hit  | 53.58% ×2 | 48     | 133.95%/s | 30.50 ×2     | 3            |
-| 4-Hit  | 130.72%   | 66     | 118.84%/s | 74.50        | 3            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 83.87%    | 19     | 264.85%/s |
+| 2-Hit  | 75.33%    | 14     | 322.84%/s |
+| 3-Hit  | 53.58% ×2 | 48     | 133.95%/s |
+| 4-Hit  | 130.72%   | 66     | 118.84%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 208.40%   | 53     | 235.92%/s | 20           | 120          | 6            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost |
+| :----- | :-------- | :----- | :-------- | :----------- |
+| CA     | 208.40%   | 53     | 235.92%/s | 20           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -106,8 +105,6 @@ Denial of Darkness ICD is 0.3s in KQMsim, standard in the datamine and on the wi
 | Energy Regenerated | 30 \(6s CD\)           | 30 \(6s CD\)               |
 | Duration           | 30s                    | 30s                        |
 | CD                 | 12s                    | 12s                        |
-| Poise Damage       | 100                    | 40 + 30 + 30               |
-| Impulse Type       | Air, 0, 600            | 3                          |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -124,19 +121,17 @@ Denial of Darkness ICD is 0.3s in KQMsim, standard in the datamine and on the wi
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute      | Principle of Purity         | Dragon of White Flame | Principle of Darkness                         | Dragon of Dark Decay |
-| :------------- | :-------------------------- | :-------------------- | :-------------------------------------------- | :------------------- |
-| DMG \(T9%\)    | 202.23% + 163.88% + 190.13% | 160.89%               | 213.25% + 172.99% + 190.13%                   | 220.73%              |
-| GU             | 1U                          | 1U                    | 1U                                            | 1U                   |
-| ICD            | Standard                    | 1.5s                  | Standard                                      | 2s                   |
-| Damage Element | Pyro                        | Pyro                  | Pyro                                          | Pyro                 |
-| Damage Type    | Burst                       | Burst                 | Burst                                         | Burst                |
-| Interval       | -                           | 0.98s                 | -                                             | 1.23s                |
-| Energy Cost    | 70                          | -                     | 70                                            | -                    |
-| Duration       | -                           | 20s                   | -                                             | 20s                  |
-| Cooldown       | 18s                         | -                     | 18s                                           | -                    |
-| Poise Damage   | 30 + 20 + 20                | 20                    | 30 + 20 + 20                                  | 20                   |
-| Impulse Type   | 3                           | 3                     | 1st hit: Air, 0, 600 <br/> 2nd and 3rd hit: 3 | 3                    |
+| Attribute      | Principle of Purity         | Dragon of White Flame | Principle of Darkness       | Dragon of Dark Decay |
+| :------------- | :-------------------------- | :-------------------- | :-------------------------- | :------------------- |
+| DMG \(T9%\)    | 202.23% + 163.88% + 190.13% | 160.89%               | 213.25% + 172.99% + 190.13% | 220.73%              |
+| GU             | 1U                          | 1U                    | 1U                          | 1U                   |
+| ICD            | Standard                    | 1.5s                  | Standard                    | 2s                   |
+| Damage Element | Pyro                        | Pyro                  | Pyro                        | Pyro                 |
+| Damage Type    | Burst                       | Burst                 | Burst                       | Burst                |
+| Interval       | -                           | 0.98s                 | -                           | 1.23s                |
+| Energy Cost    | 70                          | -                     | 70                          | -                    |
+| Duration       | -                           | 20s                   | -                           | 20s                  |
+| Cooldown       | 18s                         | -                     | 18s                         | -                    |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

@@ -33,30 +33,30 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | GU  | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :-- | :----------- | :----------- |
-| 1-Hit  | 67.32%    | 30     | 134.64%/s | 1U  | 6.75         | 1            |
-| 2-Hit  | 61.06%    | 20     | 183.18%/s | 1U  | 6            | 1            |
-| 3-Hit  | 72.76%    | 34     | 128.40%/s | 1U  | 7.35         | 1            |
-| 4-Hit  | 93.43%    | 57     | 98.35%/s  | 1U  | 8.7          | 1            |
+| String | Talent 9% | Frames | MV/s      | GU  |
+| :----- | :-------- | :----- | :-------- | :-- |
+| 1-Hit  | 67.32%    | 30     | 134.64%/s | 1U  |
+| 2-Hit  | 61.06%    | 20     | 183.18%/s | 1U  |
+| 3-Hit  | 72.76%    | 34     | 128.40%/s | 1U  |
+| 4-Hit  | 93.43%    | 57     | 98.35%/s  | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String         | Talent 9% | Frames | MV/s      | GU  | ICD  | Poise Damage | Impulse Type |
-| :------------- | :-------- | :----- | :-------- | :-- | :--- | :----------- | :----------- |
-| Charged Attack | 301.1%    | 91     | 198.53%/s | 1U  | 0.5s | 15           | 3            |
+| String         | Talent 9% | Frames | MV/s      | GU  | ICD  |
+| :------------- | :-------- | :----- | :-------- | :-- | :--- |
+| Charged Attack | 301.1%    | 91     | 198.53%/s | 1U  | 0.5s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -83,8 +83,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Electro                           | Electro                                      |
 | Damage Type       | Skill                             | Skill                                        |
 | CD                | 1s                                | 16s                                          |
-| Poise Damage      | 18                                | 150 / 195 / 240 / 300                        |
-| Impulse Type      | 2                                 | 2 / 2 / 2 / 2                                |
 
 </div>
 
@@ -110,21 +108,19 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute             | Burst                        |
-| :-------------------- | :--------------------------- |
-| Summon DMG            | 10%                          |
-| Discharge DMG \(T9%\) | 62.15% \* 29                 |
-| Tick Rate             | 0.5s                         |
-| MV/s                  | 102.4%/s                     |
-| GU                    | 1U                           |
-| ICD                   | Standard                     |
-| Damage Element        | Electro                      |
-| Damage Type           | Burst                        |
-| Energy Cost           | 80                           |
-| Duration              | 15s                          |
-| CD                    | 20s                          |
-| Poise Damage          | 10                           |
-| Impulse Type          | Summon: 4 <br/> Discharge: 2 |
+| Attribute             | Burst        |
+| :-------------------- | :----------- |
+| Summon DMG            | 10%          |
+| Discharge DMG \(T9%\) | 62.15% \* 29 |
+| Tick Rate             | 0.5s         |
+| MV/s                  | 102.4%/s     |
+| GU                    | 1U           |
+| ICD                   | Standard     |
+| Damage Element        | Electro      |
+| Damage Type           | Burst        |
+| Energy Cost           | 80           |
+| Duration              | 15s          |
+| CD                    | 20s          |
 
 </div>
 

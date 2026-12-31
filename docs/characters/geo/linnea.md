@@ -53,34 +53,32 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Capture_Protocol
-Normal Attack poise damage and impulse type are not in any of these sources
 -->
 
-| String | Talent 9% | Poise Damage | Impulse Type |
-| :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 108.39%   | ?            | ?            |
-| 2-Hit  | 93.98%    | ?            | ?            |
-| 3-Hit  | 149.97%   | ?            | ?            |
+| String | Talent 9% |
+| :----- | :-------- |
+| 1-Hit  | 108.39%   |
+| 2-Hit  | 93.98%    |
+| 3-Hit  | 149.97%   |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type                     | Talent 9% | GU  | ICD  | Poise Damage        | Impulse Type      |
-| :----------------------- | :-------- | :-- | :--- | :------------------ | :---------------- |
-| Aimed Shot               | 80.58%    | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully-Charged Aimed Shot | 210.80%   | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Type                     | Talent 9% | GU  | ICD  |
+| :----------------------- | :-------- | :-- | :--- |
+| Aimed Shot               | 80.58%    | -   | -    |
+| Fully-Charged Aimed Shot | 210.80%   | 1U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -105,8 +103,6 @@ Normal Attack poise damage and impulse type are not in any of these sources
 | Damage Type    | Skill                | Lunar-Crystallize      | Lunar-Crystallize  |
 | Duration       | Lumi: 25s            | Lumi: 25s              | Lumi: 25s          |
 | CD             | 18s                  | 18s                    | 18s                |
-| Poise Damage   | 35                   | 70                     | 150                |
-| Impulse Type   | 3                    | 3                      | Air, 125, 700      |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

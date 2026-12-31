@@ -44,33 +44,32 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1JsbMbqBgV9vva05OGsY9-Wem_Y6_sbyKZZDd1IFpAIU/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Black_Pheasant_Strides_on_Water
 -->
 
-| String | Talent 9%       | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit  | 70.45%          | 20     | 211.35%/s | 1U  | Standard | 46.66        | 3            |
-| 2-Hit  | 34.70% + 42.41% | 46     | 100.58%/s | 1U  | Standard | 25.54 ×2     | 3            |
-| 3-Hit  | 45.76% ×2       | 53     | 103.61%/s | 1U  | Standard | 30.27 ×2     | 3            |
-| 4-Hit  | 109.75%         | 63     | 104.52%/s | 1U  | Standard | 72.59        | 5            |
+| String | Talent 9%       | Frames | MV/s      | GU  | ICD      |
+| :----- | :-------------- | :----- | :-------- | :-- | :------- |
+| 1-Hit  | 70.45%          | 20     | 211.35%/s | 1U  | Standard |
+| 2-Hit  | 34.70% + 42.41% | 46     | 100.58%/s | 1U  | Standard |
+| 3-Hit  | 45.76% ×2       | 53     | 103.61%/s | 1U  | Standard |
+| 4-Hit  | 109.75%         | 63     | 104.52%/s | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :-- | :------- | :----------- | :----------- |
-| CA     | 64.33% ×3 | 41     | 282.42%/s | 50           | 1U  | Standard | 40 ×3        | 3 + 3 + 4    |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD      |
+| :----- | :-------- | :----- | :-------- | :----------- | :-- | :------- |
+| CA     | 64.33% ×3 | 41     | 282.42%/s | 50           | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -96,8 +95,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Type               | Skill                                     |
 | Duration                  | Shield: 12.5s                             |
 | CD                        | 16s                                       |
-| Poise Damage              | 50                                        |
-| Impulse Type              | 3                                         |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -114,17 +111,15 @@ poise damage and impulse type are from datamined ability data and https://genshi
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute      | Burst                               |
-| :------------- | :---------------------------------- |
-| DMG \(T9%\)    | 409.81% ×3                          |
-| GU             | 2U                                  |
-| ICD            | Standard                            |
-| Damage Element | Anemo                               |
-| Damage Type    | Burst                               |
-| Energy Cost    | 60                                  |
-| Cooldown       | 15s                                 |
-| Poise Damage   | 70                                  |
-| Impulse Type   | 1st hit: 7 <br/> 2nd and 3rd hit: 0 |
+| Attribute      | Burst      |
+| :------------- | :--------- |
+| DMG \(T9%\)    | 409.81% ×3 |
+| GU             | 2U         |
+| ICD            | Standard   |
+| Damage Element | Anemo      |
+| Damage Type    | Burst      |
+| Energy Cost    | 60         |
+| Cooldown       | 15s        |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

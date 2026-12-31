@@ -28,30 +28,30 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 165.74%         | 54     | 184.16%/s | 95.22        | 3            |
-| 2-Hit  | 75.46 \+ 79.22% | 46     | 201.76%/s | 46.5175 ×2   | 3 ×2         |
-| 3-Hit  | 235.89%         | 117    | 120.97%/s | 127.42       | 5            |
+| String | Talent 9%       | Frames | MV/s      |
+| :----- | :-------------- | :----- | :-------- |
+| 1-Hit  | 165.74%         | 54     | 184.16%/s |
+| 2-Hit  | 75.46 \+ 79.22% | 46     | 201.76%/s |
+| 3-Hit  | 235.89%         | 117    | 120.97%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String       | Talent 9% | Frames | MV/s | Poise Damage | Impulse Type |
-| :----------- | :-------- | :----- | :--- | :----------- | :----------- |
-| Spinning DMG | 114.91%   | ?      | ?    | 60           | 2            |
-| Final DMG    | 207.77%   | ?      | ?    | 120          | 5            |
+| String       | Talent 9% | Frames | MV/s |
+| :----------- | :-------- | :----- | :--- |
+| Spinning DMG | 114.91%   | ?      | ?    |
+| Final DMG    | 207.77%   | ?      | ?    |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 137.03%   | 35           | 2            |
-| Low Plunge DMG  | 274.01%   | 150          | 4            |
-| High Plunge DMG | 342.25%   | 200          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 137.03%   |
+| Low Plunge DMG  | 274.01%   |
+| High Plunge DMG | 342.25%   |
 
 </div>
 
@@ -76,8 +76,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element | Electro  | Electro                   |
 | Damage Type    | Skill    | Skill                     |
 | CD             | 9s       | -                         |
-| Poise Damage   | 30       | 10                        |
-| Impulse Type   | 3        | 3                         |
 
 </div>
 
@@ -106,8 +104,6 @@ import Skill from '@site/src/components/char/Skill'
 | Energy Cost           | 80                   |
 | Duration              | 12s                  |
 | Cooldown              | 20s                  |
-| Poise Damage          | 8                    |
-| Impulse Type          | 0                    |
 
 </div>
 

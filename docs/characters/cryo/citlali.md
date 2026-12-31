@@ -44,33 +44,31 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1TmPZ9MxDZ9DJSr3MLkmO-ypbWmw-FlqSSpwlr_H6GPA/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Shadow-Stealing_Spirit_Vessel
-the wiki lists impulse type 4 for High Plunge DMG instead of 3
 -->
 
-| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit  | 73.79%    | 34     | 130.22%/s | 1U  | Standard | 8.2          | 2            |
-| 2-Hit  | 65.98%    | 37     | 106.99%/s | 1U  | Standard | 7.3          | 2            |
-| 3-Hit  | 91.41%    | 49     | 111.93%/s | 1U  | Standard | 10.1         | 2            |
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      |
+| :----- | :-------- | :----- | :-------- | :-- | :------- |
+| 1-Hit  | 73.79%    | 34     | 130.22%/s | 1U  | Standard |
+| 2-Hit  | 65.98%    | 37     | 106.99%/s | 1U  | Standard |
+| 3-Hit  | 91.41%    | 49     | 111.93%/s | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :-- | :--- | :----------- | :----------- |
-| CA     | 168.64%   | 49     | 206.50%/s | 50           | 1U  | None | 80           | 3            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost | GU  | ICD  |
+| :----- | :-------- | :----- | :-------- | :----------- | :-- | :--- |
+| CA     | 168.64%   | 49     | 206.50%/s | 50           | 1U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -97,8 +95,6 @@ the wiki lists impulse type 4 for High Plunge DMG instead of 3
 | Interval                  | -                                      | 1s                          |
 | Duration                  | Shield: 20s <br/> Itzpapa: 20s         | -                           |
 | CD                        | 16s                                    | -                           |
-| Poise Damage              | 75                                     | 35                          |
-| Impulse Type              | 3                                      | 1                           |
 
 | Attribute                   | Nightsoul's Blessing                                  |
 | :-------------------------- | :---------------------------------------------------- |
@@ -130,8 +126,6 @@ the wiki lists impulse type 4 for High Plunge DMG instead of 3
 | Nightsoul Points Gained | 24                          | 3                           |
 | Energy Cost             | 60                          | -                           |
 | Cooldown                | 15s                         | -                           |
-| Poise Damage            | 200                         | 50                          |
-| Impulse Type            | 3                           | 2                           |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

@@ -35,33 +35,33 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-hit  | 66.36%    | 30     | 132.72%/s | 12.6         | 1            |
-| 2-Hit  | 61.62%    | 21     | 176.06%/s | 11.7         | 1            |
-| 3-Hit  | 83.74%    | 44     | 114.19%/s | 15.9         | 1            |
-| 4-Hit  | 79%       | 21     | 225.71%/s | 15           | 1            |
-| 5-Hit  | 98.75%    | 73     | 81.16%/s  | 18.75        | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-hit  | 66.36%    | 30     | 132.72%/s |
+| 2-Hit  | 61.62%    | 21     | 176.06%/s |
+| 3-Hit  | 83.74%    | 44     | 114.19%/s |
+| 4-Hit  | 79%       | 21     | 225.71%/s |
+| 5-Hit  | 98.75%    | 73     | 81.16%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type             | Talent 9% | Frames | MV/s      | GU  | Poise Damage              | Impulse Type              |
-| :--------------- | :-------- | :----- | :-------- | :-- | :------------------------ | :------------------------ |
-| Aimed Shot       | 80.58%    | 23     | 210.21%/s | -   | 10 \(Headshot: 30\)       | 2                         |
-| Fully Charged    | 210.8%    | 94     | 134.55%/s | 1U  | 20 \(Headshot: 60\)       | 5                         |
-| C4 Fully Charged | 210.8%    | 58     | 218.07%/s | 1U  | <!--- not on the sheet--> | <!--- not on the sheet--> |
+| Type             | Talent 9% | Frames | MV/s      | GU  |
+| :--------------- | :-------- | :----- | :-------- | :-- |
+| Aimed Shot       | 80.58%    | 23     | 210.21%/s | -   |
+| Fully Charged    | 210.8%    | 94     | 134.55%/s | 1U  |
+| C4 Fully Charged | 210.8%    | 58     | 218.07%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -90,8 +90,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Cryo                      | Cryo                      |
 | Damage Type       | Skill                     | Skill                     |
 | CD                | 6s                        | 15s                       |
-| Poise Damage      | 30                        | 30                        |
-| Impulse Type      | 2                         | 2                         |
 
 </div>
 
@@ -124,8 +122,6 @@ import Skill from '@site/src/components/char/Skill'
 | GU                | 1U    |
 | CD                | 20s   |
 | Energy Cost       | 80    |
-| Poise Damage      | 50    |
-| Impulse Type      | 2     |
 
 </div>
 
@@ -138,8 +134,6 @@ import Skill from '@site/src/components/char/Skill'
 | Duration         | 12s                 |
 | Tick Rate        | 2s                  |
 | C6 Buff Duration | 2s                  |
-| Poise Damage     | 50                  |
-| Impulse Type     | 1                   |
 
 **Notes**
 

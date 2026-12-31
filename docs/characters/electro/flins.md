@@ -53,37 +53,35 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1OME_OLISjpiGhp2e2O-YpkGDyQT7amWxXA8V0LqOAY4/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Pocztowy_Demonspear
-Final Phase and Thunderous Symphony impulse type is Air, 0, 600 in the datamine, 7 and 4 on the wiki
 N5 to N1 is 68f and N5 to walk is 58f in KQMsim, the frame sheet has 58f and 68f
 KQMsim lists N4 to N5 as both 39f and 40f and has no CA, by the frame sheet 39f is N5 and 40f is CA
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 82.17%    | 14     | 352.16%/s | 46.00        | 3            |
-| 2-Hit  | 82.95%    | 16     | 311.06%/s | 45.00        | 3            |
-| 3-Hit  | 102.74%   | 23     | 268.02%/s | 55.60        | 3            |
-| 4-Hit  | 58.86% ×2 | 39     | 181.11%/s | 33.30 ×2     | 2            |
-| 5-Hit  | 141.09%   | 68     | 124.49%/s | 76.60        | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 82.17%    | 14     | 352.16%/s |
+| 2-Hit  | 82.95%    | 16     | 311.06%/s |
+| 3-Hit  | 102.74%   | 23     | 268.02%/s |
+| 4-Hit  | 58.86% ×2 | 39     | 181.11%/s |
+| 5-Hit  | 141.09%   | 68     | 124.49%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 189.28%   | 60     | 189.28%/s | 25           | 120          | 6            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost |
+| :----- | :-------- | :----- | :-------- | :----------- |
+| CA     | 189.28%   | 60     | 189.28%/s | 25           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -108,17 +106,15 @@ KQMsim lists N4 to N5 as both 39f and 40f and has no CA, by the frame sheet 39f 
 | Damage Type    | -                                                       | Skill                |
 | Duration       | Manifest Flame: 10s                                     | -                    |
 | CD             | 16s                                                     | 6s                   |
-| Poise Damage   | 120                                                     | 75                   |
-| Impulse Type   | 3                                                       | 3                    |
 
-| Manifest Flame | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
-| :------------- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit          | 99.02%    | 14     | 424.37%/s | 1U  | Standard | 46.00        | 3            |
-| 2-Hit          | 99.96%    | 16     | 374.85%/s | 1U  | Standard | 45.00        | 3            |
-| 3-Hit          | 123.80%   | 23     | 322.96%/s | 1U  | Standard | 55.60        | 3            |
-| 4-Hit          | 70.93% ×2 | 39     | 218.25%/s | 1U  | Standard | 33.30 ×2     | 2            |
-| 5-Hit          | 170.02%   | 68     | 150.02%/s | 1U  | Standard | 76.60        | 6            |
-| CA             | 195.43%   | 60     | 195.43%/s | 1U  | None     | 120          | 6            |
+| Manifest Flame | Talent 9% | Frames | MV/s      | GU  | ICD      |
+| :------------- | :-------- | :----- | :-------- | :-- | :------- |
+| 1-Hit          | 99.02%    | 14     | 424.37%/s | 1U  | Standard |
+| 2-Hit          | 99.96%    | 16     | 374.85%/s | 1U  | Standard |
+| 3-Hit          | 123.80%   | 23     | 322.96%/s | 1U  | Standard |
+| 4-Hit          | 70.93% ×2 | 39     | 218.25%/s | 1U  | Standard |
+| 5-Hit          | 170.02%   | 68     | 150.02%/s | 1U  | Standard |
+| CA             | 195.43%   | 60     | 195.43%/s | 1U  | None     |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -144,8 +140,6 @@ KQMsim lists N4 to N5 as both 39f and 40f and has no CA, by the frame sheet 39f 
 | Damage Type    | Burst             | Lunar-Charged                                                           | Lunar-Charged |
 | Energy Cost    | 80                | -                                                                       | -             |
 | Cooldown       | 20s               | -                                                                       | -             |
-| Poise Damage   | 75                | 25                                                                      | 100           |
-| Impulse Type   | 2                 | 2                                                                       | Air, 0, 600   |
 
 | Attribute      | Thunderous Symphony | Thunderous Symphony Additional DMG                                 |
 | :------------- | :------------------ | :----------------------------------------------------------------- |
@@ -155,8 +149,6 @@ KQMsim lists N4 to N5 as both 39f and 40f and has no CA, by the frame sheet 39f 
 | Damage Element | Electro             | Electro                                                            |
 | Damage Type    | Lunar-Charged       | Lunar-Charged                                                      |
 | Energy Cost    | 30                  | -                                                                  |
-| Poise Damage   | 50                  | 50                                                                 |
-| Impulse Type   | Air, 0, 600         | Air, 0, 600                                                        |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

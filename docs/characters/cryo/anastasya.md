@@ -53,37 +53,36 @@ import Skill from '@site/src/components/char/Skill'
 <!--
 frames and mv/s are left out: KQMsim does not have a published frame source yet
 everything else is from https://github.com/KQM-git/kqmsim
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Polestar's_Divine_Judgment
 Fully-Charged Aimed Shot ICD is standard in the datamine, one per 2.5s on the wiki and none in KQMsim
 Blessing of Honor ICD is 2.5s with every 2nd hit applying in the datamine and KQMsim, one per 2.5s on the wiki
 -->
 
-| Type  | Talent 9% | GU  | ICD | Poise Damage | Impulse Type |
-| :---- | :-------- | :-- | :-- | :----------- | :----------- |
-| 1-Hit | 72.79%    | -   | -   | 16.70        | 1            |
-| 2-Hit | 74.03%    | -   | -   | 16.70        | 1            |
-| 3-Hit | 46.38% ×2 | -   | -   | 10.40 ×2     | 1            |
-| 4-Hit | 33.65% ×3 | -   | -   | 7.40 ×3      | 1            |
-| 5-Hit | 120.73%   | -   | -   | 27.50        | 1            |
+| Type  | Talent 9% | GU  | ICD |
+| :---- | :-------- | :-- | :-- |
+| 1-Hit | 72.79%    | -   | -   |
+| 2-Hit | 74.03%    | -   | -   |
+| 3-Hit | 46.38% ×2 | -   | -   |
+| 4-Hit | 33.65% ×3 | -   | -   |
+| 5-Hit | 120.73%   | -   | -   |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type                     | Talent 9% | GU  | ICD      | Poise Damage        | Impulse Type      |
-| :----------------------- | :-------- | :-- | :------- | :------------------ | :---------------- |
-| Aimed Shot               | 80.58%    | -   | -        | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully-Charged Aimed Shot | 210.80%   | 1U  | Standard | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Type                     | Talent 9% | GU  | ICD      |
+| :----------------------- | :-------- | :-- | :------- |
+| Aimed Shot               | 80.58%    | -   | -        |
+| Fully-Charged Aimed Shot | 210.80%   | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -109,16 +108,14 @@ Blessing of Honor ICD is 2.5s with every 2nd hit applying in the datamine and KQ
 | Interval       | -                   | -                      | 2s             | 2s                                                        |
 | Duration       | -                   | Blessing of Honor: 15s | 20s            | 20s                                                       |
 | CD             | 15s                 | 15s                    | -              | -                                                         |
-| Poise Damage   | 50                  | 75                     | 15 ×2          | 15                                                        |
-| Impulse Type   | 3                   | 3                      | 1 + 3          | 3                                                         |
 
-| Blessing of Honor | Talent 9% | Stellar-Conduct | Stellar Swirl | Poise Damage | Impulse Type  |
-| :---------------- | :-------- | :-------------- | :------------ | :----------- | :------------ |
-| 1-Hit             | 106.59%   | 73.67%          | 110.51%       | 41.80        | 3             |
-| 2-Hit             | 55.84% ×2 | 77.20%          | 115.79%       | 21.90 ×2     | Heavy, 400, 0 |
-| 3-Hit             | 135.57%   | 93.71%          | 140.56%       | 53.20        | Heavy, 400, 0 |
-| 4-Hit             | 50.01% ×3 | 107.10%         | 160.66%       | 19.60 ×3     | Heavy, 400, 0 |
-| 5-Hit             | 60.24% ×3 | 130.68%         | 196.02%       | 23.60 ×3     | Heavy, 400, 0 |
+| Blessing of Honor | Talent 9% | Stellar-Conduct | Stellar Swirl |
+| :---------------- | :-------- | :-------------- | :------------ |
+| 1-Hit             | 106.59%   | 73.67%          | 110.51%       |
+| 2-Hit             | 55.84% ×2 | 77.20%          | 115.79%       |
+| 3-Hit             | 135.57%   | 93.71%          | 140.56%       |
+| 4-Hit             | 50.01% ×3 | 107.10%         | 160.66%       |
+| 5-Hit             | 60.24% ×3 | 130.68%         | 196.02%       |
 
 | Attribute      | Blessing of Honor   | Blessing of Honor \(Stellar Glimmer\) |
 | :------------- | :------------------ | :------------------------------------ |
@@ -153,8 +150,6 @@ Blessing of Honor ICD is 2.5s with every 2nd hit applying in the datamine and KQ
 | Energy Cost                                | 50               | -                                                         | 50                                                          |
 | Duration                                   | 20s              | 20s                                                       | 14s                                                         |
 | Cooldown                                   | 18s              | -                                                         | 18s                                                         |
-| Poise Damage                               | 100              | 15                                                        | 150                                                         |
-| Impulse Type                               | 7                | 3                                                         | Heavy, 400, 0                                               |
 
 | Attribute                   | Triumph                          | Doom 1-Hit \(Cryo\) | Doom 1-Hit                       | Doom 2-Hit                       | Doom 3-Hit                       |
 | :-------------------------- | :------------------------------- | :------------------ | :------------------------------- | :------------------------------- | :------------------------------- |
@@ -165,8 +160,6 @@ Blessing of Honor ICD is 2.5s with every 2nd hit applying in the datamine and KQ
 | ICD                         | None                             | Standard            | None                             | None                             | None                             |
 | Damage Element              | Cryo                             | Cryo                | Cryo                             | Cryo                             | Cryo                             |
 | Damage Type                 | Stellar-Conduct or Stellar Swirl | Skill               | Stellar-Conduct or Stellar Swirl | Stellar-Conduct or Stellar Swirl | Stellar-Conduct or Stellar Swirl |
-| Poise Damage                | 100                              | 10 ×5               | 75                               | 100                              | 125                              |
-| Impulse Type                | Heavy, 400, 0                    | 2                   | Heavy, 400, 0                    | Heavy, 400, 0                    | Heavy, 400, 0                    |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

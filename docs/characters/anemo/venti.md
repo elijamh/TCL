@@ -33,33 +33,33 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9%  | Frames | MV\s      | Poise Damage | Impulse Type |
-| :-------- | :--------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit DMG | 37.45% x 2 | 30     | 149.80%/s | 6 x2         | 1 x2         |
-| 2-Hit DMG | 81.53%     | 38     | 128.73%/s | 13.8         | 1            |
-| 3-Hit DMG | 96.22%     | 33     | 174.95%/s | 15.6         | 1            |
-| 4-Hit DMG | 47.87% x 2 | 31     | 185.30%/s | 7.68 x2      | 1 x2         |
-| 5-Hit DMG | 93.06%     | 22     | 253.80%/s | 15           | 1            |
-| 6-Hit DMG | 130.35%    | 98     | 79.81%/s  | 20.4         | 1            |
+| String    | Talent 9%  | Frames | MV\s      |
+| :-------- | :--------- | :----- | :-------- |
+| 1-Hit DMG | 37.45% x 2 | 30     | 149.80%/s |
+| 2-Hit DMG | 81.53%     | 38     | 128.73%/s |
+| 3-Hit DMG | 96.22%     | 33     | 174.95%/s |
+| 4-Hit DMG | 47.87% x 2 | 31     | 185.30%/s |
+| 5-Hit DMG | 93.06%     | 22     | 253.80%/s |
+| 6-Hit DMG | 130.35%    | 98     | 79.81%/s  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type          | Talent 9% | Frames | MV/s      | GU  | Poise Damage | Impulse Type      |
-| :------------ | :-------- | :----- | :-------- | :-- | :----------- | :---------------- |
-| Aimed Shot    | 80.58%    | 23     | 210.21%/s | -   | 10           | 2 \(Headshot: 5\) |
-| Fully Charged | 210.8%    | 94     | 134.55%/s | 1U  | 20           | 2 \(Headshot: 5\) |
+| Type          | Talent 9% | Frames | MV/s      | GU  |
+| :------------ | :-------- | :----- | :-------- | :-- |
+| Aimed Shot    | 80.58%    | 23     | 210.21%/s | -   |
+| Fully Charged | 210.8%    | 94     | 134.55%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -93,8 +93,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element  | Anemo   | Anemo    |
 | Damage Type     | Skill   | Skill    |
 | Cooldown        | 6s      | 15s      |
-| Poise Damage    | 150     | 150      |
-| Impulse Type    | 7       | 7        |
 
 </div>
 
@@ -123,8 +121,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type     | Burst        | Burst                          |
 | CD              | 15s          | -                              |
 | Energy Cost     | 60           | -                              |
-| Poise Damage    | 4            | 0                              |
-| Impulse Type    | 2            | 0                              |
 
 </div>
 
@@ -180,13 +176,6 @@ import Constellation from '@site/src/components/char/Constellation'
 <Tabs queryString="constellation">
 <TabItem value='c1' label='C1'>
 <Constellation buffedTitle="Hexerei" char={char} constellation={1} />
-
-| Attack                                 | Poise Damage | Impulse Type |
-| :------------------------------------- | :----------- | :----------- |
-| Aimed Shot Extra Arrow                 | 1            | 2            |
-| Aimed Shot Extra Arrow \(Headshot\)    | 3            | 5            |
-| Fully Charged Extra Arrow              | 2            | 2            |
-| Fully Charged Extra Arrow \(Headshot\) | 6            | 5            |
 
 **Notes**
 

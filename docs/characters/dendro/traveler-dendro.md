@@ -49,11 +49,11 @@ import AetherCA from '../_common/aether_ca.md'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -85,11 +85,11 @@ import LumineCA from '../_common/lumine_ca.md'
 <div class='talent-columns'>
 <Skill char={lumine} skill='na' sectionFilter='Plunging Attack' />
 
-| Type            | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Type            | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -114,8 +114,6 @@ import LumineCA from '../_common/lumine_ca.md'
 | Damage Element | Dendro      |
 | Damage Type    | Skill       |
 | CD             | 8s          |
-| Poise Damage   | 120         |
-| Impulse Type   | 4           |
 
 </div>
 
@@ -143,8 +141,6 @@ import LumineCA from '../_common/lumine_ca.md'
 | Energy Cost    | 80                   | -                    | -                    | -                                 |
 | Duration       | C0: 12s<br />C2: 15s | C0: 12s<br />C2: 15s | C0: 12s<br />C2: 15s | Depends on when it's transfigured |
 | Cooldown       | 20s                  | -                    | -                    | -                                 |
-| Poise Damage   | 30                   | 50                   | 30                   | 200                               |
-| Impulse Type   | 1                    | 1                    | 1                    | 1                                 |
 
 </div>
 

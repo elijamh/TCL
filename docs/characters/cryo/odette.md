@@ -52,34 +52,33 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1J1HoWicrDBr5rsnYc399OzKWH5V--1nC3LT8z_VGTEQ/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Odette
 -->
 
-| String | Talent 9%       | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 95.27%          | 17     | 336.25%/s | 54.27        | 3            |
-| 2-Hit  | 94.64%          | 19     | 298.86%/s | 53.91        | 3            |
-| 3-Hit  | 59.91% + 70.33% | 54     | 144.71%/s | 37.09 ×2     | 3            |
-| 4-Hit  | 137.01%         | 53     | 155.11%/s | 78.04        | 3            |
-| 5-Hit  | 165.74%         | 62     | 160.39%/s | 94.41        | 6            |
+| String | Talent 9%       | Frames | MV/s      |
+| :----- | :-------------- | :----- | :-------- |
+| 1-Hit  | 95.27%          | 17     | 336.25%/s |
+| 2-Hit  | 94.64%          | 19     | 298.86%/s |
+| 3-Hit  | 59.91% + 70.33% | 54     | 144.71%/s |
+| 4-Hit  | 137.01%         | 53     | 155.11%/s |
+| 5-Hit  | 165.74%         | 62     | 160.39%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 197.34%   | 83     | 142.66%/s | 20           | 120          | 4            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost |
+| :----- | :-------- | :----- | :-------- | :----------- |
+| CA     | 197.34%   | 83     | 142.66%/s | 20           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -103,8 +102,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Element | Cryo                | Cryo                       | Cryo                                                        |
 | Damage Type    | Skill               | Skill                      | Stellar-Conduct or Stellar Swirl                            |
 | CD             | 15s                 | 15s                        | -                                                           |
-| Poise Damage   | 20                  | 15                         | 35                                                          |
-| Impulse Type   | 1                   | Air, 5, 600                | Air, 20, 800                                                |
 
 | Attribute                   | "Plume" Dance Move                              | "Wing" Dance Move                               |
 | :-------------------------- | :---------------------------------------------- | :---------------------------------------------- |
@@ -116,8 +113,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Element              | Cryo                                            | Cryo                                            |
 | Damage Type                 | Skill, Stellar-Conduct or Stellar Swirl         | Skill, Stellar-Conduct or Stellar Swirl         |
 | Duration                    | Dance Double: 20s                               | Dance Double: 20s                               |
-| Poise Damage                | 15 \(10 for Stellar-Conduct and Stellar Swirl\) | 15 \(10 for Stellar-Conduct and Stellar Swirl\) |
-| Impulse Type                | 2                                               | 2                                               |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -145,8 +140,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Energy Cost                                | 60               | 60               |
 | Duration                                   | 20s              | 20s              |
 | Cooldown                                   | 15s              | 15s              |
-| Poise Damage                               | 30 ×3            | 40               |
-| Impulse Type                               | 2                | Air, 0, 600      |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

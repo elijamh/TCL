@@ -44,14 +44,13 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/1TUoz-kPRTnH2ShCxijokC46CBMjtYj5qRztgsd_QZR0/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Spiritvessel_Snapshot
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 93.04%    | 24     | 232.60%/s | 17.6         | 1            |
-| 2-Hit  | 81.52%    | 27     | 181.16%/s | 15.48        | 1            |
-| 3-Hit  | 128.28%   | 70     | 109.95%/s | 24.35        | 1            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 93.04%    | 24     | 232.60%/s |
+| 2-Hit  | 81.52%    | 27     | 181.16%/s |
+| 3-Hit  | 128.28%   | 70     | 109.95%/s |
 
 </div>
 <div class='talent-columns'>
@@ -59,20 +58,20 @@ poise damage and impulse type are from datamined ability data and https://genshi
 
 <!-- Aimed Shot frames are left out: the sheet does not have them, needs in-game testing -->
 
-| Type                     | Talent 9% | Frames | MV/s      | GU  | ICD  | Poise Damage        | Impulse Type      |
-| :----------------------- | :-------- | :----- | :-------- | :-- | :--- | :------------------ | :---------------- |
-| Aimed Shot               | 80.58%    | -      | -         | -   | -    | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully-Charged Aimed Shot | 210.80%   | 85     | 148.80%/s | 1U  | None | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Type                     | Talent 9% | Frames | MV/s      | GU  | ICD  |
+| :----------------------- | :-------- | :----- | :-------- | :-- | :--- |
+| Aimed Shot               | 80.58%    | -      | -         | -   | -    |
+| Fully-Charged Aimed Shot | 210.80%   | 85     | 148.80%/s | 1U  | None |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -96,8 +95,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Damage Element | Electro                     |
 | Damage Type    | Skill \(Nightsoul-aligned\) |
 | CD             | 15s                         |
-| Poise Damage   | 30                          |
-| Impulse Type   | 2                           |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -124,8 +121,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Energy Cost    | 60                          | -                           |
 | Duration       | -                           | 9s                          |
 | Cooldown       | 15s                         | -                           |
-| Poise Damage   | 100                         | 10                          |
-| Impulse Type   | 2                           | 2                           |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

@@ -37,12 +37,12 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  |  63.50%   |   22   | 173.18%/s |   7.2801     |     1        |
-| 2-Hit  |  61.90%   |   33   | 112.55%/s |   6.9396     |     1        |
-| 3-Hit  |  76.60%   |   40   | 114.9%/s  |   4.2913 x2  |     1 x2     |
-| 4-Hit  |  92.00%   |   67   | 82.39%/s  |   10.3056    |     3        |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 63.50%    | 22     | 173.18%/s |
+| 2-Hit  | 61.90%    | 33     | 112.55%/s |
+| 3-Hit  | 76.60%    | 40     | 114.9%/s  |
+| 4-Hit  | 92.00%    | 67     | 82.39%/s  |
 
 
 </div>
@@ -50,9 +50,9 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
 
-| String | Talent 9% | Frames | MV/s     | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :------- | :----------- | :----------- |
-| CA     |  205.80%  |   70   | 176.4%/s |              |      3       |
+| String | Talent 9% | Frames | MV/s     |
+| :----- | :-------- | :----- | :------- |
+| CA     | 205.80%   | 70     | 176.4%/s |
 
 
 </div>
@@ -60,11 +60,11 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |  104.4%   |     5        |      2       |
-| Low Plunge DMG  |  209%     |     50       |      3       |
-| High Plunge DMG |  261%     |    100       |      4       |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.4%    |
+| Low Plunge DMG  | 209%      |
+| High Plunge DMG | 261%      |
 
 
 </div>
@@ -82,18 +82,16 @@ import Skill from '@site/src/components/char/Skill'
 
 
 | Attribute      | Tap       |
-| :------------- | :-------- | 
-| DMG \(T9%\)    |  134.64%  |           
-| Particles      |  3~4 (1:1)|           
-| GU             |  1U       |           
-| ICD            |  2s       |           
-| Snapshot       |  Snapshot |           
-| Damage Element |  Dendro   |           
-| Damage Type    |  Skill    |           
-| Duration       |           |           
-| CD             |  10s      |           
-| Poise Damage   |  30       |           
-| Impulse Type   |  3        |           
+| :------------- | :-------- |
+| DMG \(T9%\)    | 134.64%   |
+| Particles      | 3~4 (1:1) |
+| GU             | 1U        |
+| ICD            | 2s        |
+| Snapshot       | Snapshot  |
+| Damage Element | Dendro    |
+| Damage Type    | Skill     |
+| Duration       |           |
+| CD             | 10s       |
 
 
 </div>
@@ -114,19 +112,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='q'/>
 
 
-| Attribute         | Burst                                            | 
+| Attribute | Burst |
 | :---------------- | :----------------------------------------------- |
-| DMG \(T9%\)       |  165.01%	                                       |           
-| GU                |  1U                                              |           
-| ICD               |  None                                            |           
-| Snapshot          |  Snapshot                                        |           
-| Damage Element    |  Dendro                                          |           
-| Damage Type       |  Burst                                           |           
-| Energy Cost       |  80                                              |           
-| Duration          |  Seamless Shield: 2.5s <br /> Pulsing Clarity: 14s |           
-| Cooldown          |  20s                                             |           
-| Poise Damage      |  50                                              |           
-| Impulse Type      |  1                                               |           
+| DMG \(T9%\) | 165.01% |
+| GU | 1U |
+| ICD | None |
+| Snapshot | Snapshot |
+| Damage Element | Dendro |
+| Damage Type | Burst |
+| Energy Cost | 80 |
+| Duration | Seamless Shield: 2.5s <br /> Pulsing Clarity: 14s |
+| Cooldown | 20s |
 
 
 </div>

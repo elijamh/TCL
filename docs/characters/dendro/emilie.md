@@ -37,33 +37,32 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://docs.google.com/spreadsheets/d/13BRInR8UcX7PAn4yj7sVx9OQo6IGgyO7lweNMdAfjpU/edit and https://github.com/KQM-git/kqmsim, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Shadow-Hunting_Spear_(Custom)
 -->
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  | 89.22%    | 20     | 267.66%/s | 46.9         | 3            |
-| 2-Hit  | 82.48%    | 19     | 260.46%/s | 43.3         | 3            |
-| 3-Hit  | 108.95%   | 40     | 163.43%/s | 59.2         | 3            |
-| 4-Hit  | 137.98%   | 70     | 118.27%/s | 72.7         | 6            |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 89.22%    | 20     | 267.66%/s |
+| 2-Hit  | 82.48%    | 19     | 260.46%/s |
+| 3-Hit  | 108.95%   | 40     | 163.43%/s |
+| 4-Hit  | 137.98%   | 70     | 118.27%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String | Talent 9% | Frames | MV/s      | Stamina Cost | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- | :----------- |
-| CA     | 167.80%   | 39     | 258.15%/s | 25           | 100          | 4            |
+| String | Talent 9% | Frames | MV/s      | Stamina Cost |
+| :----- | :-------- | :----- | :-------- | :----------- |
+| CA     | 167.80%   | 39     | 258.15%/s | 25           |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 117.46%   | 25           | 2            |
-| Low Plunge DMG  | 234.86%   | 100          | 4            |
-| High Plunge DMG | 293.36%   | 150          | 7            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 117.46%   |
+| Low Plunge DMG  | 234.86%   |
+| High Plunge DMG | 293.36%   |
 
 </div>
 
@@ -90,8 +89,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Interval       | -         | 1.5s                         | 1.5s                     | 10s                |
 | Duration       | -         | 22s                          | 22s                      | -                  |
 | CD             | 14s       | -                            | -                        | -                  |
-| Poise Damage   | 100       | 30                           | 30                       | 20                 |
-| Impulse Type   | 3         | 1                            | 1                        | 3                  |
 
 <!-- Snapshot of the Skill DMG and Spiritbreath Thorn is left out: no source has it confirmed, needs in-game testing -->
 
@@ -120,8 +117,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Energy Cost    | 50                       |
 | Duration       | 2.8s                     |
 | Cooldown       | 13.5s                    |
-| Poise Damage   | 40                       |
-| Impulse Type   | 3                        |
 
 </div>
 

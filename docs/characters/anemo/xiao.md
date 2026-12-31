@@ -33,37 +33,37 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String | Talent 9 DMG%         | Frames | MV/s      | Poise Damage \(no Q/with Q\) | Impulse Type |
-| :----- | :-------------------- | :----- | :-------- | :--------------------------- | :----------- |
-| 1-Hit  | 46.32% x2 \(92.64%\)  | 25     | 222.34%/s | 25.08 x2 / 37.62 x2          | 3 + 2        |
-| 2-Hit  | 95.76%                | 27     | 212.80%/s | 51.76 / 77.64                | 3            |
-| 3-Hit  | 115.29%               | 31     | 223.14%/s | 62.32 / 93.48                | 3            |
-| 4-Hit  | 63.34% x2 \(126.68%\) | 45     | 168.91%/s | 34.28 x2 / 51.42 x2          | 2 x2         |
-| 5-Hit  | 120.32%               | 29     | 248.94%/s | 65.05 / 97.56                | 3            |
-| 6-Hit  | 161.17%               | 86     | 112.44%/s | 87.12 / 130.68               | 6            |
+| String | Talent 9 DMG%         | Frames | MV/s      |
+| :----- | :-------------------- | :----- | :-------- |
+| 1-Hit  | 46.32% x2 \(92.64%\)  | 25     | 222.34%/s |
+| 2-Hit  | 95.76%                | 27     | 212.80%/s |
+| 3-Hit  | 115.29%               | 31     | 223.14%/s |
+| 4-Hit  | 63.34% x2 \(126.68%\) | 45     | 168.91%/s |
+| 5-Hit  | 120.32%               | 29     | 248.94%/s |
+| 6-Hit  | 161.17%               | 86     | 112.44%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String         | Talent 9 DMG% | Frames | MV/s      | Poise Damage \(no Q/with Q\) | Impulse Type |
-| :------------- | :------------ | :----- | :-------- | :--------------------------- | :----------- |
-| Charged Attack | 203.65%       | 51     | 239.59%/s | 120 / 180                    | 7            |
-| N1C            | 296.29%       | 77     | 230.88%/s | -                            | -            |
-| N2C            | 299.41%       | 108    | 217.81%/s | -                            | -            |
-| N3C            | 318.94%       | 146    | 208.50%/s | -                            | -            |
-| N4C            | 330.33%       | 182    | 209.02%/s | -                            | -            |
-| N5C            | 323.97%       | 215    | 210.51%/s | -                            | -            |
+| String         | Talent 9 DMG% | Frames | MV/s      |
+| :------------- | :------------ | :----- | :-------- |
+| Charged Attack | 203.65%       | 51     | 239.59%/s |
+| N1C            | 296.29%       | 77     | 230.88%/s |
+| N2C            | 299.41%       | 108    | 217.81%/s |
+| N3C            | 318.94%       | 146    | 208.50%/s |
+| N4C            | 330.33%       | 182    | 209.02%/s |
+| N5C            | 323.97%       | 215    | 210.51%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Plunge Type     | Talent 9 DMG% | Poise Damage \(no Q/with Q\) | Impulse Type |
-| :-------------- | :------------ | :--------------------------- | :----------- |
-| Plunge DMG      | 150.35%       | 25 / 37.5                    | 2            |
-| Low Plunge DMG  | 300.63%       | 100 / 150                    | 4            |
-| High Plunge DMG | 375.5%        | 150 / 225                    | 7            |
+| Plunge Type     | Talent 9 DMG% |
+| :-------------- | :------------ |
+| Plunge DMG      | 150.35%       |
+| Low Plunge DMG  | 300.63%       |
+| High Plunge DMG | 375.5%        |
 
 </div>
 
@@ -90,8 +90,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Element    | Anemo        |
 | Damage Type       | Skill        |
 | CD                | 10s          |
-| Poise Damage      | 100          |
-| Impulse Type      | 3            |
 
 </div>
 

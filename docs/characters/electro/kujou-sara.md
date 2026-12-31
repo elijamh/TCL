@@ -32,33 +32,33 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
-| String    | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :-------- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit DMG | 67.78%    | 25     | 162.67%/s | 12.17        | 1            |
-| 2-Hit DMG | 71.1%     | 28     | 152.36%/s | 13.5         | 1            |
-| 3-Hit DMG | 89.11%    | 37     | 144.50%/s | 16.92        | 1            |
-| 4-Hit DMG | 92.59%    | 38     | 146.19%/s | 17.58        | 1            |
-| 5-Hit DMG | 106.65%   | 45     | 142.20%/s | 20.25        | 1            |
+| String    | Talent 9% | Frames | MV/s      |
+| :-------- | :-------- | :----- | :-------- |
+| 1-Hit DMG | 67.78%    | 25     | 162.67%/s |
+| 2-Hit DMG | 71.1%     | 28     | 152.36%/s |
+| 3-Hit DMG | 89.11%    | 37     | 144.50%/s |
+| 4-Hit DMG | 92.59%    | 38     | 146.19%/s |
+| 5-Hit DMG | 106.65%   | 45     | 142.20%/s |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type             | Talent 9% | Frames | MV/s       | GU  | Poise Damage        | Impulse Type      |
-| :--------------- | :-------- | :----- | :--------- | :-- | :------------------ | :---------------- |
-| Aimed Shot       | 80.58%    | 55     | 193.39%/s  | -   | 10 \(Headshot: 30\) | 2 \(Headshot: 5\) |
-| Fully Charged    | 210.8%    | 96     | 131.75%/s  | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
-| A1 Fully Charged | 210.8%    | 60     | 210.80%/s  | 1U  | 20 \(Headshot: 60\) | 2 \(Headshot: 5\) |
+| Type             | Talent 9% | Frames | MV/s      | GU  |
+| :--------------- | :-------- | :----- | :-------- | :-- |
+| Aimed Shot       | 80.58%    | 55     | 193.39%/s | -   |
+| Fully Charged    | 210.8%    | 96     | 131.75%/s | 1U  |
+| A1 Fully Charged | 210.8%    | 60     | 210.80%/s | 1U  |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| String          | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 10           | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 2            |
-| High Plunge DMG | 260.76%   | 100          | 3            |
+| String          | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -88,8 +88,6 @@ import Skill from '@site/src/components/char/Skill'
 | Damage Type             | Skill    |
 | Duration                | 18s      |
 | CD                      | 10s      |
-| Poise Damage            | 100      |
-| Impulse Type            | 3        |
 
 </div>
 
@@ -117,19 +115,17 @@ import Skill from '@site/src/components/char/Skill'
 <div class='talent-columns'>
 <Skill char={char} skill='q'/>
 
-| Attribute                | Burst                                    |
-| :----------------------- | :--------------------------------------- |
-| Titanbreaker DMG \(T9%\) | 696.32%                                  |
-| Stormcluster DMG \(T9%\) | 58% (each)                               |
-| GU                       | 1U                                       |
-| ICD (hits/timer)         | 3 hit/2.5s                               |
-| Snapshot                 | Snapshot                                 |
-| Damage Element           | Electro                                  |
-| Damage Type              | Burst                                    |
-| Energy Cost              | 80                                       |
-| CD                       | 20s                                      |
-| Poise Damage             | Titanbreaker: 100 <br/> Stormcluster: 20 |
-| Impulse Type             | Titanbreaker: 5 <br/> Stormcluster: 2    |
+| Attribute                | Burst      |
+| :----------------------- | :--------- |
+| Titanbreaker DMG \(T9%\) | 696.32%    |
+| Stormcluster DMG \(T9%\) | 58% (each) |
+| GU                       | 1U         |
+| ICD (hits/timer)         | 3 hit/2.5s |
+| Snapshot                 | Snapshot   |
+| Damage Element           | Electro    |
+| Damage Type              | Burst      |
+| Energy Cost              | 80         |
+| CD                       | 20s        |
 
 </div>
 
@@ -190,13 +186,11 @@ import Constellation from '@site/src/components/char/Constellation'
 <TabItem value='c2' label='C2'>
 <Constellation char={char} constellation={2} />
 
-| Type         | Talent 9%       |
-| :----------- | :-------------- |
-| DMG          | 213.79% \* 0.3  |
-| GU           | 1U              |
-| Damage Type  | Elemental Skill |
-| Poise Damage | 30              |
-| Impulse Type | 3               |
+| Type        | Talent 9%       |
+| :---------- | :-------------- |
+| DMG         | 213.79% \* 0.3  |
+| GU          | 1U              |
+| Damage Type | Elemental Skill |
 
 **Notes**
 

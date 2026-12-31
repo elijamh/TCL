@@ -53,33 +53,32 @@ import Skill from '@site/src/components/char/Skill'
 
 <!--
 frames are from https://github.com/KQM-git/kqmsim, then https://docs.google.com/spreadsheets/d/1dS2l7jwSQYMs6U9D8fBrq-foG2k3s1QV0fIC16uYJU4/edit for what it does not have, mv/s is Talent 9% * 60 / frames
-poise damage and impulse type are from datamined ability data and https://genshin-impact.fandom.com/wiki/Moondew_Cascade
 -->
 
-| String | Talent 9% | Frames | MV/s      | GU  | ICD      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :-- | :------- | :----------- | :----------- |
-| 1-Hit  | 79.55%    | 26     | 183.58%/s | 1U  | Standard | 8.80         | 2            |
-| 2-Hit  | 62.26%    | 20     | 186.78%/s | 1U  | Standard | 6.90         | 2            |
-| 3-Hit  | 99.42%    | 74     | 80.61%/s  | 1U  | Standard | 11.00        | 3            |
+| String | Talent 9% | Frames | MV/s      | GU  | ICD      |
+| :----- | :-------- | :----- | :-------- | :-- | :------- |
+| 1-Hit  | 79.55%    | 26     | 183.58%/s | 1U  | Standard |
+| 2-Hit  | 62.26%    | 20     | 186.78%/s | 1U  | Standard |
+| 3-Hit  | 99.42%    | 74     | 80.61%/s  | 1U  | Standard |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| String          | Talent 9%       | Frames | MV/s           | Stamina Cost        | GU  | ICD  | Damage Type | Poise Damage | Impulse Type |
-| :-------------- | :-------------- | :----- | :------------- | :------------------ | :-- | :--- | :---------- | :----------- | :----------- |
-| CA              | 197.34%         | 94     | 125.96%/s      | 50                  | 1U  | None | Charged     | 100          | 3            |
-| Moondew Cleanse | 2.57% Max HP ×3 | 82     | 5.64%/s Max HP | 0 \(1 Verdant Dew\) | 0U  | None | Lunar-Bloom | 20           | 3            |
+| String          | Talent 9%       | Frames | MV/s           | Stamina Cost        | GU  | ICD  | Damage Type |
+| :-------------- | :-------------- | :----- | :------------- | :------------------ | :-- | :--- | :---------- |
+| CA              | 197.34%         | 94     | 125.96%/s      | 50                  | 1U  | None | Charged     |
+| Moondew Cleanse | 2.57% Max HP ×3 | 82     | 5.64%/s Max HP | 0 \(1 Verdant Dew\) | 0U  | None | Lunar-Bloom |
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      | 104.41%   | 5            | 2            |
-| Low Plunge DMG  | 208.77%   | 50           | 3            |
-| High Plunge DMG | 260.76%   | 100          | 4            |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 </div>
 
@@ -105,8 +104,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Interval       | -             | 1.95s                          |
 | Duration       | -             | 25s                            |
 | CD             | 17s           | -                              |
-| Poise Damage   | 50            | 30                             |
-| Impulse Type   | 3             | 2                              |
 
 | Attribute                        | Lunar-Charged                               | Lunar-Bloom                                 | Lunar-Crystallize                           |
 | :------------------------------- | :------------------------------------------ | :------------------------------------------ | :------------------------------------------ |
@@ -116,8 +113,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | ICD                              | None                                        | None                                        | None                                        |
 | Damage Element                   | Electro                                     | Dendro                                      | Geo                                         |
 | Damage Type                      | Lunar-Charged                               | Lunar-Bloom                                 | Lunar-Crystallize                           |
-| Poise Damage                     | 50                                          | 10                                          | 50                                          |
-| Impulse Type                     | 3                                           | 2                                           | 3                                           |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 
@@ -145,8 +140,6 @@ poise damage and impulse type are from datamined ability data and https://genshi
 | Energy Cost                      | 60            |
 | Duration                         | 20s           |
 | Cooldown                         | 15s           |
-| Poise Damage                     | 100           |
-| Impulse Type                     | 4             |
 
 <!-- Snapshot is left out: KQMsim does not have it confirmed, needs in-game testing -->
 

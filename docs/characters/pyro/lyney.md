@@ -39,34 +39,34 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='na' sectionFilter='Normal Attack' />
 
 
-| String | Talent 9% | Frames | MV/s      | Poise Damage | Impulse Type |
-| :----- | :-------- | :----- | :-------- | :----------- | :----------- |
-| 1-Hit  |   71.30%  |   22   | 194.45%/s |   13.537     |    1         |
-| 2-Hit  |   69.80%  |   24   | 174.5%/s  |   13.252     |    1         |
-| 3-Hit  |  50.1% *2 |   39   | 154.15%/s |   9.5085 *2  |    1 *2      |
-| 4-Hit  |  104.60%  |   59   | 106.37%/s |   19.872     |    1         |
+| String | Talent 9% | Frames | MV/s      |
+| :----- | :-------- | :----- | :-------- |
+| 1-Hit  | 71.30%    | 22     | 194.45%/s |
+| 2-Hit  | 69.80%    | 24     | 174.5%/s  |
+| 3-Hit  | 50.1% *2  | 39     | 154.15%/s |
+| 4-Hit  | 104.60%   | 59     | 106.37%/s |
  
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Charged Attack' />
 
-| Type                                                  | Talent 9%                 | Frames | MV/s      | GU         | Poise Damage        | Impulse Type      |
-| :---------------------------------------------------- | :------------------------ | :----- | :-------- | :--------- | :------------------ | :---------------- |
-| Aimed Shot                                            |  80.60%                   |   24   | 201.5%/s  | -          | 10 \(Headshot: 30\)         | 2 \(Headshot: 5\)       |
-| Fully Charged                                         | 210.80%                   |   80   | 158.1%/s  | 1U         | 20 \(Headshot: 60\)         | 2 \(Headshot: 5\)       |
-| Prop Arrow + Pyrotechnic Strike +  Spiritbreath Thorn | 293.76% + 360.4% + 46.84% |  111   | 378.94%/s | 1U, 1U, 0U | 60 \(Headshot: 60\), 30, 20 | 2 \(Headshot: 5\), 2, 2 | 
+| Type | Talent 9% | Frames | MV/s | GU |
+| :---------------------------------------------------- | :------------------------ | :----- | :-------- | :--------- |
+| Aimed Shot | 80.60% | 24 | 201.5%/s | - |
+| Fully Charged | 210.80% | 80 | 158.1%/s | 1U |
+| Prop Arrow + Pyrotechnic Strike +  Spiritbreath Thorn | 293.76% + 360.4% + 46.84% | 111 | 378.94%/s | 1U, 1U, 0U |
  
 
 </div>
 <div class='talent-columns'>
 <Skill char={char} skill='na' sectionFilter='Plunging Attack' />
 
-| Damage Type     | Talent 9% | Poise Damage | Impulse Type |
-| :-------------- | :-------- | :----------- | :----------- |
-| Plunge DMG      |  104.41%  |     50       |     2        |
-| Low Plunge DMG  |  208.77%  |    100       |     3        |
-| High Plunge DMG |  260.76%  |     20       |     2        |
+| Damage Type     | Talent 9% |
+| :-------------- | :-------- |
+| Plunge DMG      | 104.41%   |
+| Low Plunge DMG  | 208.77%   |
+| High Plunge DMG | 260.76%   |
 
 
 </div>
@@ -90,20 +90,18 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='e' />
 
 
-| Attribute      | Skill                                             | 
-| :------------- | :------------------------------------------------ | 
-| DMG \(T9%\)    |  284.24%                                          |           
-| Skill DMG Bonus| 90.44 ATK/Stack                                   |
-| Particles      |  5 \(-\)                                          |           
-| GU             |  1U                                               |           
-| ICD            | Skill: None, <br /> Grin-Malkin Hat Explosion: 1s |           
-| Snapshot       |  Dynamic                                          |           
-| Damage Element |  Pyro                                             |           
-| Damage Type    |  Skill                                            |          
-| Duration       |  -                                                |           
-| CD             |  15s                                              |           
-| Poise Damage   |  Skill: 60, <br />Grin-Malkin Hat Explosion: 90   |           
-| Impulse Type   |  Skill: 4, <br />Grin-Malkin Hat Explosion: 2     |           
+| Attribute       | Skill                                             |
+| :-------------- | :------------------------------------------------ |
+| DMG \(T9%\)     | 284.24%                                           |
+| Skill DMG Bonus | 90.44 ATK/Stack                                   |
+| Particles       | 5 \(-\)                                           |
+| GU              | 1U                                                |
+| ICD             | Skill: None, <br /> Grin-Malkin Hat Explosion: 1s |
+| Snapshot        | Dynamic                                           |
+| Damage Element  | Pyro                                              |
+| Damage Type     | Skill                                             |
+| Duration        | -                                                 |
+| CD              | 15s                                               |
 
 
 </div>
@@ -116,19 +114,17 @@ import Skill from '@site/src/components/char/Skill'
 <Skill char={char} skill='q'/>
 
 
-| Attribute         | Burst                                           | 
-| :---------------- | :---------------------------------------------- | 
-| DMG \(T9%\)       | Skill: 261.8% <br /> Explosive Firework: 703.8% |                    
-| GU                | 1U                                              |                    
-| ICD               | None                                            |                    
-| Snapshot          | Dynamic                                         |                    
-| Damage Element    | Pyro                                            |                    
-| Damage Type       | Burst                                           |                    
-| Energy Cost       | 60                                              |                    
-| Duration          | 3s                                              |                    
-| Cooldown          | 15s                                             |                    
-| Poise Damage      | Skill: 40 <br /> Explosive Firework: 120        |                    
-| Impulse Type      | Skill: 2 <br /> Explosive Firework: 7           |                    
+| Attribute      | Burst                                           |
+| :------------- | :---------------------------------------------- |
+| DMG \(T9%\)    | Skill: 261.8% <br /> Explosive Firework: 703.8% |
+| GU             | 1U                                              |
+| ICD            | None                                            |
+| Snapshot       | Dynamic                                         |
+| Damage Element | Pyro                                            |
+| Damage Type    | Burst                                           |
+| Energy Cost    | 60                                              |
+| Duration       | 3s                                              |
+| Cooldown       | 15s                                             |
 
 
 </div>
